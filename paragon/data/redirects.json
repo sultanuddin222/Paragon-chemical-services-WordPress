@@ -1,0 +1,17 @@
+{
+  "_note": "Permanent (301) redirects from old live URLs to their new pages. Paths are relative to the site root (they work on /dev too). A target may be a full URL. The query string (for example gclid from Google Ads) is kept. Pages listed here are also left out of the Yoast sitemap. Never list the ad landing pages here.",
+  "redirects": [
+    { "from": "/services/waterproofing-services/", "to": "/services/", "reason": "Old general services page; its keyword (waterproofing services) is now the Services hub keyword." },
+    { "from": "/services/water-tanks-leakage/", "to": "/services/water-tank-waterproofing/water-tank-leakage-repair/", "reason": "Same topic (water tank leakage), new URL." },
+    { "from": "/services/basement-waterproofing/", "to": "/services/basement-leakage-repair/basement-waterproofing/", "reason": "Same topic and same slug, now under the Basement Leakage Repair service." },
+    { "from": "/services/bathroom-leakage/", "to": "/services/bathroom-leak-repair/", "reason": "Same topic, new service slug." },
+    { "from": "/services/dampness/", "to": "/services/wall-seepage-control/wall-dampness-treatment/", "reason": "Same topic (dampness), now under Wall Seepage Control." },
+    { "from": "/services/expansion-joints/", "to": "/services/expansion-joint-repair/", "reason": "Same topic, new service slug." },
+    { "from": "/services/heat-proofing-services/", "to": "/services/roof-heat-proofing/", "reason": "Old heat proofing hub; Roof Heat Proofing is the new hub for all heat proofing pages." },
+    { "from": "/services/heat-insulation-services/", "to": "/services/roof-heat-proofing/roof-heat-insulation/", "reason": "Old heat insulation hub; closest new page is Roof Heat Insulation." },
+    { "from": "/services/roof-heat-insulation/", "to": "/services/roof-heat-proofing/roof-heat-insulation/", "reason": "Same topic and slug, now under Roof Heat Proofing." },
+    { "from": "/services/wall-heat-proofing/", "to": "/services/roof-heat-proofing/wall-heat-proofing/", "reason": "Same topic and slug, now under Roof Heat Proofing." },
+    { "from": "/services/wall-heat-insulation/", "to": "/services/roof-heat-proofing/wall-heat-insulation/", "reason": "Same topic and slug, now under Roof Heat Proofing." },
+    { "from": "/blog/", "to": "https://paragonchemicalservices.pk/blogs/", "reason": "The real blog (91 posts) is the separate WordPress at /blogs/. Pending Faraz's decision on the blog." }
+  ]
+}

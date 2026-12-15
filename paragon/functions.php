@@ -17,3 +17,4 @@ require PCS_DIR . '/inc/customizer.php';
 require PCS_DIR . '/inc/seo.php';
 require PCS_DIR . '/inc/schema.php';
 require PCS_DIR . '/inc/importer.php';
+require PCS_DIR . '/inc/redirects.php';

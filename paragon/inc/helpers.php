@@ -38,6 +38,7 @@ function pcs_opt( $key ) {
 		'address'       => 'G/50, AL HAQ Pride, Saba Akhtar Road, Block 13 D/1, Gulshan-e-Iqbal, Karachi',
 		'facebook'      => 'https://www.facebook.com/paragonchems.services/',
 		'maps'          => 'https://www.google.com/maps/search/?api=1&query=AL+HAQ+Pride+Saba+Akhtar+Road+Gulshan-e-Iqbal+Karachi',
+		'blog_url'      => 'https://paragonchemicalservices.pk/blogs/',
 	);
 	$value = get_theme_mod( 'pcs_' . $key, '' );
 	return '' !== $value ? $value : ( isset( $defaults[ $key ] ) ? $defaults[ $key ] : '' );
