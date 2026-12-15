@@ -1,0 +1,43 @@
+# Diagnostic, runs only on pushes to the diag/ftp-folders branch: lists folder
+# names on the FTP account so the deploy target can be checked. Read-only
+# (no uploads or deletes). Credentials come from repository secrets.
+name: Inspect FTP folders
+
+on:
+  push:
+    branches: [diag/ftp-folders]
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
+      - name: List folders
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_PORT: ${{ secrets.FTP_PORT }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          cat > /tmp/cmds.lftp <<'CMDS'
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set net:max-retries 2
+          set net:timeout 20
+          echo "== login folder"
+          pwd
+          echo "== login folder contents"
+          cls -1 --classify
+          echo "== wp-content/themes relative to login folder"
+          cls -1 --classify wp-content/themes/
+          echo "== wp-config.php and wp-content up to 3 levels deep"
+          find -d 3 . | grep -E '(wp-config\.php|/wp-content/)$'
+          echo "== folders named paragon up to 4 levels deep"
+          find -d 4 . | grep -E '/paragon/$'
+          bye
+          CMDS
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" -p "$FTP_PORT" -f /tmp/cmds.lftp "$FTP_SERVER"
