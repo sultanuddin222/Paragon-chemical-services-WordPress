@@ -1,7 +1,8 @@
 # Deploys the Paragon theme to the /dev WordPress site only.
 #
-# The FTP account is already rooted at the /dev install, so the target is
-# wp-content/themes/paragon/ relative to that account. Credentials come only
+# The FTP account is rooted at the main site's public_html, and the dev
+# WordPress lives in public_html/dev, so the target is
+# dev/wp-content/themes/paragon/ relative to that account. Credentials come only
 # from GitHub repository secrets: FTP_SERVER, FTP_PORT, FTP_USERNAME, FTP_PASSWORD.
 # This workflow never touches the live site.
 name: Deploy theme to /dev
@@ -45,7 +46,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./paragon/
-          server-dir: wp-content/themes/paragon/
+          server-dir: dev/wp-content/themes/paragon/
           exclude: |
             **/.git*
             **/.git*/**
