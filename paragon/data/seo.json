@@ -1,0 +1,482 @@
+{
+ "/": {
+  "name": "Home",
+  "focus": "roof waterproofing services",
+  "title": "Roof Waterproofing Services in Karachi | Paragon",
+  "desc": "Roof waterproofing services in Karachi and across Pakistan: leak repair, heat proofing and membranes with a 3-year warranty. Free quote on WhatsApp."
+ },
+ "/about-us/": {
+  "name": "About Us",
+  "focus": "roof waterproofing company",
+  "title": "About Our Roof Waterproofing Company | Paragon",
+  "desc": "Paragon Chemical Services is a roof waterproofing company in Karachi since 2016, protecting homes, factories and warehouses across Pakistan from leaks and heat."
+ },
+ "/services/": {
+  "name": "Services",
+  "focus": "waterproofing services",
+  "title": "Waterproofing Services in Karachi | Paragon Chemical",
+  "desc": "Waterproofing services for roofs, walls, tanks, basements and pools: 14 treatments for leaks, seepage, cracks and heat. Free inspection, quote on WhatsApp."
+ },
+ "/projects/": {
+  "name": "Projects",
+  "focus": "roof repair services",
+  "title": "Roof Repair Services and Projects | Paragon Chemical",
+  "desc": "See our roof repair services in action: roof waterproofing, heat proofing, membranes, tanks and pools in Karachi. Drag the before and after slider to compare."
+ },
+ "/contact-us/": {
+  "name": "Contact Us",
+  "focus": "roof specialist",
+  "title": "Contact a Roof Specialist in Karachi | Paragon",
+  "desc": "Talk to a roof specialist on WhatsApp at 0313-2012042, call or email. Office in Gulshan-e-Iqbal, Karachi, with site visits in every city of Pakistan."
+ },
+ "/faqs/": {
+  "name": "FAQs",
+  "focus": "roof service",
+  "title": "Roof Service FAQs: Cost, Warranty, Timing | Paragon",
+  "desc": "Answers about our roof service: waterproofing cost, warranty, how long the work takes, rainy season work, bathroom leaks and tank coatings. Ask us on WhatsApp."
+ },
+ "/blog/": {
+  "name": "Blog",
+  "focus": "roof waterproofing tips",
+  "title": "Roof Waterproofing Tips and Guides | Paragon Chemical",
+  "desc": "Roof waterproofing tips and guides from our team: leak repair, seepage, heat proofing, membranes and material prices in Pakistan, explained in plain words."
+ },
+ "/products/": {
+  "name": "Products",
+  "focus": "waterproofing products",
+  "title": "Waterproofing Products: Durovex and Flexora | Paragon",
+  "desc": "Waterproofing products for roofs, walls and tanks: Durovex acrylic polymer in 45 kg and 110 kg, and Flexora elastomeric coating in 18 kg. Order on WhatsApp."
+ },
+ "/products/durovex/": {
+  "name": "Durovex",
+  "focus": "acrylic waterproofing polymer",
+  "title": "Durovex Acrylic Waterproofing Polymer | Paragon",
+  "desc": "Durovex acrylic waterproofing polymer mixes into cement slurry, plaster and screed for waterproof, well-bonded work. 45 kg and 110 kg packs. Order on WhatsApp."
+ },
+ "/products/flexora/": {
+  "name": "Flexora",
+  "focus": "elastomeric waterproofing coating",
+  "title": "Flexora Elastomeric Waterproofing Coating | Paragon",
+  "desc": "Flexora elastomeric waterproofing coating dries into a flexible, seamless membrane that bridges hairline cracks on roofs and terraces. 18 kg pack on WhatsApp."
+ },
+ "/services/roof-waterproofing/": {
+  "name": "Roof Waterproofing",
+  "focus": "roof waterproofing",
+  "title": "Roof Waterproofing in Karachi | Paragon Chemical Services",
+  "desc": "Roof Waterproofing: stop roof leaks for good with a seamless waterproof layer, applied by trained teams and backed by a written warranty. Quote on WhatsApp."
+ },
+ "/services/roof-waterproofing/concrete-roof-waterproofing/": {
+  "name": "Concrete Roof Waterproofing",
+  "focus": "concrete roof waterproofing",
+  "title": "Concrete Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Concrete Roof Waterproofing: waterproofing made for concrete and RCC roofs, from new slabs to 30-year-old buildings. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-waterproofing/flat-roof-waterproofing/": {
+  "name": "Flat Roof Waterproofing",
+  "focus": "flat roof waterproofing",
+  "title": "Flat Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Flat Roof Waterproofing: flat roofs hold water. We correct slopes, clear drains and seal the surface so ponding stops causing leaks. Free quote on WhatsApp."
+ },
+ "/services/roof-waterproofing/terrace-waterproofing/": {
+  "name": "Terrace Waterproofing",
+  "focus": "terrace waterproofing",
+  "title": "Terrace Waterproofing in Karachi | Paragon Chemical Services",
+  "desc": "Terrace Waterproofing in Karachi and across Pakistan: keep the room under your terrace or balcony dry, with or without new tiles on top. Quote on WhatsApp."
+ },
+ "/services/roof-waterproofing/roof-waterproofing-coating/": {
+  "name": "Roof Waterproofing Coating",
+  "focus": "roof waterproofing paint",
+  "title": "Roof Waterproofing Paint in Karachi | Paragon Chemical",
+  "desc": "Roof Waterproofing Paint: a brush or roller-applied waterproof coating that seals the roof and can keep it cooler too. Free inspection, quote on WhatsApp."
+ },
+ "/services/roof-waterproofing/roof-waterproofing-chemical/": {
+  "name": "Roof Waterproofing Chemical",
+  "focus": "roof waterproofing chemical",
+  "title": "Roof Waterproofing Chemical in Karachi | Paragon Chemical",
+  "desc": "Roof Waterproofing Chemical in Karachi and across Pakistan: the right waterproofing chemical for your roof, applied by trained teams instead of guesswork."
+ },
+ "/services/roof-waterproofing/commercial-roof-waterproofing/": {
+  "name": "Commercial Roof Waterproofing",
+  "focus": "commercial roof waterproofing",
+  "title": "Commercial Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Commercial Roof Waterproofing: roof waterproofing for offices, banks, plazas, schools and hospitals, planned around your working hours. Quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/": {
+  "name": "Roof Heat Proofing",
+  "focus": "roof heat proofing",
+  "title": "Roof Heat Proofing in Karachi | Paragon Chemical Services",
+  "desc": "Roof Heat Proofing: cool your top floor with a white heat-reflective coating that keeps sunlight out of the slab and lowers cooling bills. Quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/roof-heat-insulation/": {
+  "name": "Roof Heat Insulation",
+  "focus": "roof heat insulation",
+  "title": "Roof Heat Insulation in Karachi | Paragon Chemical Services",
+  "desc": "Roof Heat Insulation by Paragon: add an insulating layer that slows heat moving through your roof, for the hottest top floors and sheds. Quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/heat-reflective-roof-coating/": {
+  "name": "Heat Reflective Roof Coating",
+  "focus": "heat reflective coating",
+  "title": "Heat Reflective Coating in Karachi | Paragon Chemical",
+  "desc": "Heat Reflective Coating: a bright white coating that reflects sunlight off the roof before it can heat the slab. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/roof-cooling-paint/": {
+  "name": "Roof Cooling Paint",
+  "focus": "roof cooling paint",
+  "title": "Roof Cooling Paint in Karachi | Paragon Chemical Services",
+  "desc": "Roof Cooling Paint in Karachi and across Pakistan: a simple, affordable way to make the top floor of your home cooler this summer. Free quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/wall-heat-proofing/": {
+  "name": "Wall Heat Proofing",
+  "focus": "wall heat proofing",
+  "title": "Wall Heat Proofing in Karachi | Paragon Chemical Services",
+  "desc": "Wall Heat Proofing in Karachi and across Pakistan: cool down rooms behind west and south-facing walls that heat up every afternoon. Free quote on WhatsApp."
+ },
+ "/services/roof-heat-proofing/wall-heat-insulation/": {
+  "name": "Wall Heat Insulation",
+  "focus": "wall heat insulation",
+  "title": "Wall Heat Insulation in Karachi | Paragon Chemical Services",
+  "desc": "Wall Heat Insulation in Karachi and across Pakistan: insulate hot walls to keep rooms cooler and reduce AC use. Free inspection and a quote on WhatsApp."
+ },
+ "/services/water-tank-waterproofing/": {
+  "name": "Water Tank Waterproofing",
+  "focus": "water tank waterproofing",
+  "title": "Water Tank Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Water Tank Waterproofing: stop water loss and seepage from overhead and underground tanks with coatings meant for drinking water. Free quote on WhatsApp."
+ },
+ "/services/water-tank-waterproofing/overhead-water-tank-waterproofing/": {
+  "name": "Overhead Water Tank Waterproofing",
+  "focus": "overhead water tank waterproofing",
+  "title": "Overhead Water Tank Waterproofing in Karachi | Paragon",
+  "desc": "Overhead Water Tank Waterproofing by Paragon: seal leaking roof tanks before they damage the roof and walls below. Free inspection and a quote on WhatsApp."
+ },
+ "/services/water-tank-waterproofing/underground-water-tank-waterproofing/": {
+  "name": "Underground Water Tank Waterproofing",
+  "focus": "underground water tank waterproofing",
+  "title": "Underground Water Tank Waterproofing in Karachi | Paragon",
+  "desc": "Underground Water Tank Waterproofing by Paragon: keep clean water in and dirty groundwater out of your underground tank. Free inspection, quote on WhatsApp."
+ },
+ "/services/water-tank-waterproofing/water-tank-leakage-repair/": {
+  "name": "Water Tank Leakage Repair",
+  "focus": "water tank leakage repair",
+  "title": "Water Tank Leakage Repair in Karachi | Paragon Chemical",
+  "desc": "Water Tank Leakage Repair in Karachi and across Pakistan: find and fix the exact point your tank is leaking from. Free inspection and a quote on WhatsApp."
+ },
+ "/services/water-tank-waterproofing/water-tank-coating/": {
+  "name": "Water Tank Coating",
+  "focus": "water tank coating",
+  "title": "Water Tank Coating in Karachi | Paragon Chemical Services",
+  "desc": "Water Tank Coating in Karachi and across Pakistan: a smooth coating that makes tanks easier to clean and keeps water cleaner. Free quote on WhatsApp."
+ },
+ "/services/expansion-joint-repair/": {
+  "name": "Expansion Joint Repair",
+  "focus": "expansion joint repair",
+  "title": "Expansion Joint Repair in Karachi | Paragon Chemical",
+  "desc": "Expansion Joint Repair: reseal cracked joints between slabs with flexible sealants that move with the building and keep water out. Free quote on WhatsApp."
+ },
+ "/services/expansion-joint-repair/expansion-joint-sealant/": {
+  "name": "Expansion Joint Sealant",
+  "focus": "expansion joint sealant",
+  "title": "Expansion Joint Sealant in Karachi | Paragon Chemical",
+  "desc": "Expansion Joint Sealant by Paragon: the right flexible sealant, applied at the right depth, so joints stay sealed. Free inspection and a quote on WhatsApp."
+ },
+ "/services/expansion-joint-repair/roof-joint-sealing/": {
+  "name": "Roof Joint Sealing",
+  "focus": "roof joint sealer",
+  "title": "Roof Joint Sealer in Karachi | Paragon Chemical Services",
+  "desc": "Roof Joint Sealer in Karachi and across Pakistan: seal joints on your roof where slabs meet, walls rise and pipes pass through. Free quote on WhatsApp."
+ },
+ "/services/expansion-joint-repair/building-expansion-joint-treatment/": {
+  "name": "Building Expansion Joint Treatment",
+  "focus": "building expansion joint",
+  "title": "Building Expansion Joint in Karachi | Paragon Chemical",
+  "desc": "Building Expansion Joint in Karachi and across Pakistan: seal and cover large joints between building blocks. Free inspection and a quote on WhatsApp."
+ },
+ "/services/expansion-joint-repair/parking-deck-joint-repair/": {
+  "name": "Parking Deck Joint Repair",
+  "focus": "parking deck waterproofing",
+  "title": "Parking Deck Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Parking Deck Waterproofing in Karachi and across Pakistan: stop water dripping through parking deck joints onto cars below. Free inspection, quote on WhatsApp."
+ },
+ "/services/wall-seepage-control/": {
+  "name": "Wall Seepage Control",
+  "focus": "wall seepage",
+  "title": "Wall Seepage in Karachi | Paragon Chemical Services",
+  "desc": "Wall Seepage in Karachi and across Pakistan: dry out damp walls, stop peeling paint and salt marks, and keep them from coming back. Free quote on WhatsApp."
+ },
+ "/services/wall-seepage-control/wall-dampness-treatment/": {
+  "name": "Wall Dampness Treatment",
+  "focus": "dampness treatment",
+  "title": "Dampness Treatment in Karachi | Paragon Chemical Services",
+  "desc": "Dampness Treatment in Karachi and across Pakistan: get rid of damp walls, salt marks and musty smells for good. Free inspection and a quote on WhatsApp."
+ },
+ "/services/wall-seepage-control/rising-damp-treatment/": {
+  "name": "Rising Damp Treatment",
+  "focus": "rising damp treatment",
+  "title": "Rising Damp Treatment in Karachi | Paragon Chemical Services",
+  "desc": "Rising Damp Treatment in Karachi and across Pakistan: stop ground moisture climbing up the bottom of your walls. Free inspection and a quote on WhatsApp."
+ },
+ "/services/wall-seepage-control/exterior-wall-waterproofing/": {
+  "name": "Exterior Wall Waterproofing",
+  "focus": "exterior wall waterproofing",
+  "title": "Exterior Wall Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Exterior Wall Waterproofing in Karachi and across Pakistan: keep rain out of your outside walls and protect the paint and plaster. Free quote on WhatsApp."
+ },
+ "/services/wall-seepage-control/wall-seepage-solution/": {
+  "name": "Wall Seepage Solution",
+  "focus": "wall seepage solution",
+  "title": "Wall Seepage Solution in Karachi | Paragon Chemical Services",
+  "desc": "Wall Seepage Solution in Karachi and across Pakistan: a complete fix for seepage from bathrooms, pipes and neighbouring walls. Free quote on WhatsApp."
+ },
+ "/services/bathroom-leak-repair/": {
+  "name": "Bathroom Leak Repair with Chemical",
+  "focus": "bathroom leak repair",
+  "title": "Bathroom Leak Repair in Karachi | Paragon Chemical Services",
+  "desc": "Bathroom Leak Repair in Karachi and across Pakistan: seal leaking bathroom floors and joints with chemical treatment, in many cases without breaking tiles."
+ },
+ "/services/bathroom-leak-repair/bathroom-waterproofing/": {
+  "name": "Bathroom Waterproofing",
+  "focus": "bathroom waterproofing",
+  "title": "Bathroom Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Bathroom Waterproofing in Karachi and across Pakistan: full waterproofing for new or renovated bathrooms, under the tiles. Free inspection, quote on WhatsApp."
+ },
+ "/services/bathroom-leak-repair/bathroom-floor-leakage-repair/": {
+  "name": "Bathroom Floor Leakage Repair",
+  "focus": "bathroom floor leakage",
+  "title": "Bathroom Floor Leakage in Karachi | Paragon Chemical",
+  "desc": "Bathroom Floor Leakage in Karachi and across Pakistan: stop water leaking through the bathroom floor into the room below. Free inspection, quote on WhatsApp."
+ },
+ "/services/bathroom-leak-repair/shower-waterproofing/": {
+  "name": "Shower Waterproofing",
+  "focus": "shower waterproofing",
+  "title": "Shower Waterproofing in Karachi | Paragon Chemical Services",
+  "desc": "Shower Waterproofing in Karachi and across Pakistan: seal the shower walls and floor, where most bathroom leaks begin. Free inspection, quote on WhatsApp."
+ },
+ "/services/bathroom-leak-repair/kitchen-leakage-repair/": {
+  "name": "Kitchen Leakage Repair",
+  "focus": "kitchen leakage repair",
+  "title": "Kitchen Leakage Repair in Karachi | Paragon Chemical",
+  "desc": "Kitchen Leakage Repair in Karachi and across Pakistan: fix leaks under sinks, kitchen floors and laundry areas. Free inspection and a quote on WhatsApp."
+ },
+ "/services/warehouse-waterproofing/": {
+  "name": "Warehouse Waterproofing",
+  "focus": "warehouse waterproofing",
+  "title": "Warehouse Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Warehouse Waterproofing by Paragon: protect stock and machinery with waterproofing and heat proofing for large warehouse and factory roofs. Quote on WhatsApp."
+ },
+ "/services/warehouse-waterproofing/factory-roof-waterproofing/": {
+  "name": "Factory Roof Waterproofing",
+  "focus": "factory roof waterproofing",
+  "title": "Factory Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Factory Roof Waterproofing in Karachi and across Pakistan: waterproofing for factory roofs over production lines and machinery. Free quote on WhatsApp."
+ },
+ "/services/warehouse-waterproofing/industrial-roof-waterproofing/": {
+  "name": "Industrial Roof Waterproofing",
+  "focus": "industrial roof waterproofing",
+  "title": "Industrial Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Industrial Roof Waterproofing by Paragon: heavy-duty waterproofing for industrial roofs that face heat, fumes and traffic. Free inspection, quote on WhatsApp."
+ },
+ "/services/warehouse-waterproofing/warehouse-roof-heat-proofing/": {
+  "name": "Warehouse Roof Heat Proofing",
+  "focus": "warehouse heat proofing",
+  "title": "Warehouse Heat Proofing in Karachi | Paragon Chemical",
+  "desc": "Warehouse Heat Proofing in Karachi and across Pakistan: keep warehouses cooler for workers and stock with reflective coatings. Free quote on WhatsApp."
+ },
+ "/services/warehouse-waterproofing/shed-roof-waterproofing/": {
+  "name": "Shed Roof Waterproofing",
+  "focus": "shed roof waterproofing",
+  "title": "Shed Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Shed Roof Waterproofing in Karachi and across Pakistan: stop leaks in sheds, godowns and workshops. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-crack-repair/": {
+  "name": "Roof Crack Repair",
+  "focus": "roof crack repair",
+  "title": "Roof Crack Repair in Karachi | Paragon Chemical Services",
+  "desc": "Roof Crack Repair in Karachi and across Pakistan: seal roof cracks before they turn into leaks, then protect the surface with a coating. Quote on WhatsApp."
+ },
+ "/services/roof-crack-repair/concrete-roof-repair/": {
+  "name": "Concrete Roof Repair",
+  "focus": "concrete roof repair",
+  "title": "Concrete Roof Repair in Karachi | Paragon Chemical Services",
+  "desc": "Concrete Roof Repair in Karachi and across Pakistan: repair damaged, cracked and spalling concrete roofs. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-crack-repair/hairline-crack-sealing/": {
+  "name": "Hairline Crack Sealing",
+  "focus": "hairline crack repair",
+  "title": "Hairline Crack Repair in Karachi | Paragon Chemical Services",
+  "desc": "Hairline Crack Repair in Karachi and across Pakistan: seal fine cracks before they open up. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-crack-repair/roof-crack-filler/": {
+  "name": "Roof Crack Filler",
+  "focus": "roof crack filler",
+  "title": "Roof Crack Filler in Karachi | Paragon Chemical Services",
+  "desc": "Roof Crack Filler in Karachi and across Pakistan: the right crack filler for your roof, properly applied. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-leakage-repair/": {
+  "name": "Roof Leakage Repair",
+  "focus": "roof leakage repair",
+  "title": "Roof Leakage Repair in Karachi | Paragon Chemical Services",
+  "desc": "Roof Leakage Repair in Karachi and across Pakistan: we trace where the water gets in, fix it and reseal the roof so the leak does not return next monsoon."
+ },
+ "/services/roof-leakage-repair/ceiling-leakage-repair/": {
+  "name": "Ceiling Leakage Repair",
+  "focus": "ceiling leakage repair",
+  "title": "Ceiling Leakage Repair in Karachi | Paragon Chemical",
+  "desc": "Ceiling Leakage Repair in Karachi and across Pakistan: stop water coming through your ceiling and repair the damage. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-leakage-repair/rainwater-leakage-repair/": {
+  "name": "Rainwater Leakage Repair",
+  "focus": "rain water leakage",
+  "title": "Rain Water Leakage in Karachi | Paragon Chemical Services",
+  "desc": "Rain Water Leakage in Karachi and across Pakistan: fix leaks that only show up during rain. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-leakage-repair/emergency-roof-leak-repair/": {
+  "name": "Emergency Roof Leak Repair",
+  "focus": "emergency roof leak repair",
+  "title": "Emergency Roof Leak Repair in Karachi | Paragon Chemical",
+  "desc": "Emergency Roof Leak Repair in Karachi and across Pakistan: fast help when water is coming in right now. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-leakage-repair/roof-seepage-treatment/": {
+  "name": "Roof Seepage Treatment",
+  "focus": "roof seepage",
+  "title": "Roof Seepage in Karachi | Paragon Chemical Services",
+  "desc": "Roof Seepage in Karachi and across Pakistan: treat slow seepage that leaves damp patches on your ceiling. Free inspection and a quote on WhatsApp."
+ },
+ "/services/basement-leakage-repair/": {
+  "name": "Basement Leakage Repair",
+  "focus": "basement leakage repair",
+  "title": "Basement Leakage Repair in Karachi | Paragon Chemical",
+  "desc": "Basement Leakage Repair in Karachi and across Pakistan: keep basements dry by sealing walls and floors against groundwater and seepage. Quote on WhatsApp."
+ },
+ "/services/basement-leakage-repair/basement-waterproofing/": {
+  "name": "Basement Waterproofing",
+  "focus": "basement waterproofing",
+  "title": "Basement Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Basement Waterproofing in Karachi and across Pakistan: full waterproofing for new and existing basements. Free inspection and a quote on WhatsApp."
+ },
+ "/services/basement-leakage-repair/basement-dampness-treatment/": {
+  "name": "Basement Dampness Treatment",
+  "focus": "basement dampness",
+  "title": "Basement Dampness in Karachi | Paragon Chemical Services",
+  "desc": "Basement Dampness in Karachi and across Pakistan: stop damp and mould in basements. Free inspection and a quote on WhatsApp."
+ },
+ "/services/basement-leakage-repair/retaining-wall-waterproofing/": {
+  "name": "Retaining Wall Waterproofing",
+  "focus": "retaining wall waterproofing",
+  "title": "Retaining Wall Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Retaining Wall Waterproofing in Karachi and across Pakistan: seal walls that hold back soil and water. Free inspection and a quote on WhatsApp."
+ },
+ "/services/basement-leakage-repair/lift-pit-waterproofing/": {
+  "name": "Lift Pit Waterproofing",
+  "focus": "lift pit waterproofing",
+  "title": "Lift Pit Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Lift Pit Waterproofing in Karachi and across Pakistan: keep lift pits dry and safe. Free inspection and a quote on WhatsApp."
+ },
+ "/services/swimming-pool-leakage-repair/": {
+  "name": "Swimming Pool Leakage Repair",
+  "focus": "swimming pool leakage repair",
+  "title": "Swimming Pool Leakage Repair in Karachi | Paragon Chemical",
+  "desc": "Swimming Pool Leakage Repair by Paragon: stop your pool losing water with waterproof coatings applied from inside. Free inspection and a quote on WhatsApp."
+ },
+ "/services/swimming-pool-leakage-repair/swimming-pool-waterproofing/": {
+  "name": "Swimming Pool Waterproofing",
+  "focus": "swimming pool waterproofing",
+  "title": "Swimming Pool Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Swimming Pool Waterproofing in Karachi and across Pakistan: waterproofing for new pools and pool renovations. Free inspection and a quote on WhatsApp."
+ },
+ "/services/swimming-pool-leakage-repair/swimming-pool-coating/": {
+  "name": "Swimming Pool Coating",
+  "focus": "swimming pool coating",
+  "title": "Swimming Pool Coating in Karachi | Paragon Chemical Services",
+  "desc": "Swimming Pool Coating in Karachi and across Pakistan: a waterproof coating that protects and refreshes your pool. Free inspection and a quote on WhatsApp."
+ },
+ "/services/swimming-pool-leakage-repair/fountain-waterproofing/": {
+  "name": "Fountain Waterproofing",
+  "focus": "fountain waterproofing",
+  "title": "Fountain Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Fountain Waterproofing in Karachi and across Pakistan: seal fountains, ponds and water features. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-repair-and-maintenance/": {
+  "name": "Roof Repair and Maintenance",
+  "focus": "roof repair",
+  "title": "Roof Repair in Karachi | Paragon Chemical Services",
+  "desc": "Roof Repair in Karachi and across Pakistan: keep your roof sound with repairs and regular checks that catch problems early. Free inspection, quote on WhatsApp."
+ },
+ "/services/roof-repair-and-maintenance/roofing-maintenance-services/": {
+  "name": "Roofing Maintenance Services",
+  "focus": "roofing maintenance services",
+  "title": "Roofing Maintenance Services in Karachi | Paragon Chemical",
+  "desc": "Roofing Maintenance Services in Karachi and across Pakistan: yearly roof care plans for homes and buildings. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-repair-and-maintenance/roof-inspection/": {
+  "name": "Roof Inspection Service",
+  "focus": "roof inspection",
+  "title": "Roof Inspection in Karachi | Paragon Chemical Services",
+  "desc": "Roof Inspection in Karachi and across Pakistan: know the real condition of your roof. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-repair-and-maintenance/pre-monsoon-roof-maintenance/": {
+  "name": "Pre-Monsoon Roof Maintenance",
+  "focus": "monsoon roof preparation",
+  "title": "Monsoon Roof Preparation in Karachi | Paragon Chemical",
+  "desc": "Monsoon Roof Preparation in Karachi and across Pakistan: get your roof ready before the rains. Free inspection and a quote on WhatsApp."
+ },
+ "/services/roof-repair-and-maintenance/roof-drain-repair/": {
+  "name": "Roof Drain Repair",
+  "focus": "roof drain repair",
+  "title": "Roof Drain Repair in Karachi | Paragon Chemical Services",
+  "desc": "Roof Drain Repair in Karachi and across Pakistan: fix blocked and leaking roof drains and gutters. Free inspection and a quote on WhatsApp."
+ },
+ "/services/metal-roof-repair/": {
+  "name": "Metal Roof Repair",
+  "focus": "metal roof repair",
+  "title": "Metal Roof Repair in Karachi | Paragon Chemical Services",
+  "desc": "Metal Roof Repair by Paragon: treat rust, seal leaks and coat G.I. and metal sheet roofs on homes, sheds and factories. Free inspection, quote on WhatsApp."
+ },
+ "/services/metal-roof-repair/metal-roof-maintenance/": {
+  "name": "Metal Roof Maintenance",
+  "focus": "metal roof maintenance",
+  "title": "Metal Roof Maintenance in Karachi | Paragon Chemical",
+  "desc": "Metal Roof Maintenance in Karachi and across Pakistan: regular care for metal roofs. Free inspection and a quote on WhatsApp."
+ },
+ "/services/metal-roof-repair/gi-sheet-roof-coating/": {
+  "name": "G.I. Sheet Roof Coating",
+  "focus": "roof sheet coating",
+  "title": "Roof Sheet Coating in Karachi | Paragon Chemical Services",
+  "desc": "Roof Sheet Coating in Karachi and across Pakistan: protect and cool G.I. sheet roofs. Free inspection and a quote on WhatsApp."
+ },
+ "/services/metal-roof-repair/asbestos-roof-waterproofing/": {
+  "name": "Asbestos Roof Waterproofing",
+  "focus": "asbestos roof waterproofing",
+  "title": "Asbestos Roof Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Asbestos Roof Waterproofing in Karachi and across Pakistan: seal and coat asbestos sheet roofs. Free inspection and a quote on WhatsApp."
+ },
+ "/services/metal-roof-repair/metal-roof-rust-treatment/": {
+  "name": "Metal Roof Rust Treatment",
+  "focus": "roof rust treatment",
+  "title": "Roof Rust Treatment in Karachi | Paragon Chemical Services",
+  "desc": "Roof Rust Treatment in Karachi and across Pakistan: stop rust before it eats through. Free inspection and a quote on WhatsApp."
+ },
+ "/services/bitumen-membrane-waterproofing/": {
+  "name": "Bitumen Membrane Waterproofing",
+  "focus": "bitumen membrane waterproofing",
+  "title": "Bitumen Membrane Waterproofing in Karachi | Paragon Chemical",
+  "desc": "Bitumen Membrane Waterproofing in Karachi and across Pakistan: torch-applied bitumen membranes that form a thick, durable waterproof layer on flat roofs."
+ },
+ "/services/bitumen-membrane-waterproofing/torch-on-membrane-waterproofing/": {
+  "name": "Torch-On Membrane Waterproofing",
+  "focus": "torch on membrane",
+  "title": "Torch On Membrane in Karachi | Paragon Chemical Services",
+  "desc": "Torch On Membrane in Karachi and across Pakistan: torch-applied membranes for flat roofs. Free inspection and a quote on WhatsApp."
+ },
+ "/services/bitumen-membrane-waterproofing/waterproofing-membrane-sheet/": {
+  "name": "Waterproofing Membrane Sheet",
+  "focus": "waterproofing membrane sheet",
+  "title": "Waterproofing Membrane Sheet in Karachi | Paragon Chemical",
+  "desc": "Waterproofing Membrane Sheet in Karachi and across Pakistan: supply and installation of membrane sheets. Free inspection and a quote on WhatsApp."
+ },
+ "/services/bitumen-membrane-waterproofing/liquid-waterproofing-membrane/": {
+  "name": "Liquid Waterproofing Membrane",
+  "focus": "liquid membrane",
+  "title": "Liquid Membrane in Karachi | Paragon Chemical Services",
+  "desc": "Liquid Membrane in Karachi and across Pakistan: a seamless liquid membrane. Applied by trained teams with a written warranty. Free quote on WhatsApp."
+ }
+}

@@ -1,0 +1,52 @@
+# Deploys the Paragon theme to the /dev WordPress site only.
+#
+# The FTP account is already rooted at the /dev install, so the target is
+# wp-content/themes/paragon/ relative to that account. Credentials come only
+# from GitHub repository secrets: FTP_SERVER, FTP_PORT, FTP_USERNAME, FTP_PASSWORD.
+# This workflow never touches the live site.
+name: Deploy theme to /dev
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'paragon/**'
+      - '.github/workflows/deploy-dev.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-dev
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Check PHP syntax
+        run: |
+          find paragon -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Check data files are valid JSON
+        run: |
+          for f in paragon/data/*.json; do python3 -m json.tool "$f" > /dev/null; done
+
+      - name: Upload theme over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          port: ${{ secrets.FTP_PORT }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./paragon/
+          server-dir: wp-content/themes/paragon/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
