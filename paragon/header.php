@@ -21,7 +21,10 @@ $pcs_nav = array(
 	array( 'FAQs', pcs_page_url( 'faqs' ), is_page( 'faqs' ) ),
 	array( 'Contact', pcs_page_url( 'contact-us' ), is_page( 'contact-us' ) ),
 );
-$pcs_in_services = is_page( 'services' ) || ( is_page() && pcs_current_service_page() );
+$pcs_cur_page    = is_page() ? pcs_current_service_page() : null;
+$pcs_cur_si      = $pcs_cur_page ? (int) $pcs_cur_page['si'] : -1;
+$pcs_cur_url     = $pcs_cur_page ? $pcs_cur_page['url'] : '';
+$pcs_in_services = is_page( 'services' ) || $pcs_cur_page;
 ?><!doctype html>
 <html <?php language_attributes(); ?>>
 <head>
@@ -59,7 +62,7 @@ $pcs_in_services = is_page( 'services' ) || ( is_page() && pcs_current_service_p
 												}
 											}
 											?>
-											<a href="<?php echo esc_url( pcs_service_url( $si ) ); ?>" class="mmi">
+											<a href="<?php echo esc_url( pcs_service_url( $si ) ); ?>" class="mmi<?php echo $si === $pcs_cur_si ? ' is-on' : ''; ?>"<?php echo $si === $pcs_cur_si ? ' aria-current="true"' : ''; ?>>
 												<?php pcs_img( $s['menu_img'], array( 'alt' => '', 'size' => 'pcs-thumb', 'sizes' => '52px' ) ); ?>
 												<span class="mmi-t"><span class="mmi-n"><?php echo esc_html( $s['n'] ); ?></span><span class="mmv"><?php echo esc_html( implode( ' · ', array_slice( $subs, 0, 3 ) ) . ( count( $subs ) > 3 ? ' +' . ( count( $subs ) - 3 ) : '' ) ); ?></span></span>
 											</a>
@@ -88,18 +91,18 @@ $pcs_in_services = is_page( 'services' ) || ( is_page() && pcs_current_service_p
 	<nav id="mobile-menu" class="mobp" aria-label="<?php esc_attr_e( 'Mobile', 'paragon' ); ?>" hidden>
 		<?php foreach ( $pcs_nav as $item ) : ?>
 			<?php if ( 'Services' === $item[0] ) : ?>
-				<details>
+				<details<?php echo $pcs_in_services ? ' open' : ''; ?>>
 					<summary>Services<?php echo pcs_icon( 'down', 18 ); // phpcs:ignore ?></summary>
 					<div class="mob-sub">
 						<a href="<?php echo esc_url( $item[1] ); ?>"><?php esc_html_e( 'All services', 'paragon' ); ?></a>
 						<?php foreach ( $pcs_svcs as $si => $s ) : ?>
-							<details>
-								<summary><?php echo esc_html( $s['n'] ); ?><?php echo pcs_icon( 'down', 16 ); // phpcs:ignore ?></summary>
+							<details<?php echo $si === $pcs_cur_si ? ' open' : ''; ?>>
+								<summary<?php echo $si === $pcs_cur_si ? ' class="is-on"' : ''; ?>><?php echo esc_html( $s['n'] ); ?><?php echo pcs_icon( 'down', 16 ); // phpcs:ignore ?></summary>
 								<div class="mob-sub2">
 									<a href="<?php echo esc_url( pcs_service_url( $si ) ); ?>"><?php echo esc_html( $s['n'] ); ?></a>
 									<?php foreach ( $pcs_data['pages'] as $p ) : ?>
 										<?php if ( (int) $p['si'] === $si && $p['v'] >= 0 ) : ?>
-											<a href="<?php echo esc_url( pcs_url( $p['url'] ) ); ?>"><?php echo esc_html( $p['n'] ); ?></a>
+											<a href="<?php echo esc_url( pcs_url( $p['url'] ) ); ?>"<?php echo $p['url'] === $pcs_cur_url ? ' class="is-on" aria-current="page"' : ''; ?>><?php echo esc_html( $p['n'] ); ?></a>
 										<?php endif; ?>
 									<?php endforeach; ?>
 								</div>

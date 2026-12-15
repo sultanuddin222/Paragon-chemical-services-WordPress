@@ -335,6 +335,11 @@ function pcs_import_finish() {
 		update_option( 'page_for_posts', $blog->ID );
 		$log[] = 'Blog set as the posts page.';
 	}
+	$hello = get_page_by_path( 'hello-world', OBJECT, 'post' );
+	if ( $hello && 'publish' === $hello->post_status && $hello->post_date === $hello->post_modified ) {
+		wp_trash_post( $hello->ID );
+		$log[] = 'Moved the sample "Hello world!" post to the trash.';
+	}
 	if ( '' === (string) get_option( 'permalink_structure' ) ) {
 		update_option( 'permalink_structure', '/%postname%/' );
 		$log[] = 'Permalinks set to post name.';

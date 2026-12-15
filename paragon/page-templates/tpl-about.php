@@ -28,7 +28,7 @@ $pcs_values = array(
 	array( 'shield', 'Warranty backed', 'A 3-year warranty on our roof waterproofing work.' ),
 	array( 'pin', 'Every city', 'Karachi home base, projects all over Pakistan and abroad.' ),
 );
-$pcs_team = array( 'paragon-applicators-at-work-on-a-roof-waterproofing.webp', 'team-laying-membrane-rolls.webp', 'applying-a-white-heat-proofing-coating.webp', 'paragon-applicators-at-work-on-a-roof-waterproofing-4.webp', 'paragon-team-applying-roof-waterproofing-coating-in-karachi.webp', 'paragon-applicator-coating-a-roof-during-roof-repair.webp', 'team-applying-roof-leakage-repair-coating.webp', 'membrane-work-on-a-residential-roof.webp' );
+$pcs_team = array( 'paragon-applicators-at-work-on-a-roof-waterproofing.webp', 'paragon-applicators-at-work-on-a-roof-waterproofing-2.webp', 'worker-applying-heat-proofing-coating.webp', 'paragon-applicators-at-work-on-a-roof-waterproofing-4.webp', 'paragon-team-applying-roof-waterproofing-coating-in-karachi.webp', 'paragon-applicator-coating-a-roof-during-roof-repair.webp', 'team-applying-roof-leakage-repair-coating.webp', 'paragon-applicators-at-work-on-a-roof-waterproofing-3.webp' );
 ?>
 <section class="wrap section split">
 	<div class="split-media rv">
@@ -67,7 +67,7 @@ $pcs_team = array( 'paragon-applicators-at-work-on-a-roof-waterproofing.webp', '
 	<div class="wrap section-head center rv"><span class="eyebrow">Our team</span><h2>Our Applicators at Work</h2><p>Real photos from our roof waterproofing projects. Hover to pause.</p></div>
 	<div class="marqwrap"><div class="marq">
 		<?php foreach ( array_merge( $pcs_team, $pcs_team ) as $k => $f ) : ?>
-			<div class="zoom gal-item"<?php echo $k >= count( $pcs_team ) ? ' aria-hidden="true"' : ''; ?>><?php pcs_img( $f, array( 'alt' => $k >= count( $pcs_team ) ? '' : 'Paragon applicators at work on a roof waterproofing project', 'size' => 'pcs-card', 'sizes' => '320px' ) ); ?></div>
+			<div class="zoom gal-item"<?php echo $k >= count( $pcs_team ) ? ' aria-hidden="true"' : ''; ?>><?php pcs_img( $f, array( 'alt' => $k >= count( $pcs_team ) ? '' : null, 'size' => 'pcs-card', 'sizes' => '320px' ) ); ?></div>
 		<?php endforeach; ?>
 	</div></div>
 </section>
