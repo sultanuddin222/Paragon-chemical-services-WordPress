@@ -40,4 +40,4 @@ jobs:
           find -d 4 . | grep -E '/paragon/$'
           bye
           CMDS
-          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" -p "$FTP_PORT" -f /tmp/cmds.lftp "$FTP_SERVER"
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" -p "$FTP_PORT" -e "source /tmp/cmds.lftp" "$FTP_SERVER"
