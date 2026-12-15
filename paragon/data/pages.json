@@ -1,0 +1,515 @@
+{
+ "projects": [
+  {
+   "file": "finished-white-roof-coating.webp",
+   "c": "Finished white roof coating",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "grey-base-coat-going-down-on-a-roof.webp",
+   "c": "Grey base coat going down on a roof",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "membrane-fabric-laid-on-a-roof.webp",
+   "c": "Membrane fabric laid on a roof",
+   "cat": "Membranes"
+  },
+  {
+   "file": "large-commercial-roof-being-coated.webp",
+   "c": "Large commercial roof being coated",
+   "cat": "Commercial"
+  },
+  {
+   "file": "swimming-pool-waterproofed-in-blue.webp",
+   "c": "Swimming pool waterproofed in blue",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "metal-sheet-roof-coated-white.webp",
+   "c": "Metal sheet roof coated white",
+   "cat": "Commercial"
+  },
+  {
+   "file": "applicator-brushing-white-roof-coating.webp",
+   "c": "Applicator brushing white roof coating",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "waterproofed-roof-under-solar-panels.webp",
+   "c": "Waterproofed roof under solar panels",
+   "cat": "Commercial"
+  },
+  {
+   "file": "applicator-coating-inside-a-water-tank.webp",
+   "c": "Applicator coating inside a water tank",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "roof-joints-marked-out-for-sealing.webp",
+   "c": "Roof joints marked out for sealing",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "large-white-membrane-roof.webp",
+   "c": "Large white membrane roof",
+   "cat": "Membranes"
+  },
+  {
+   "file": "metal-roof-with-blue-coating.webp",
+   "c": "Metal roof with blue coating",
+   "cat": "Commercial"
+  },
+  {
+   "file": "applicator-coating-a-roof-between-columns.webp",
+   "c": "Applicator coating a roof between columns",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "crack-strips-on-a-roof-before-coating.webp",
+   "c": "Crack strips on a roof before coating",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "coating-a-roof-walkway-between-solar-panels.webp",
+   "c": "Coating a roof walkway between solar panels",
+   "cat": "Commercial"
+  },
+  {
+   "file": "pool-shell-after-waterproofing.webp",
+   "c": "Pool shell after waterproofing",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "roof-waterproofing-membrane-applied-on-a-flat-roof-2.webp",
+   "c": "Roof waterproofing membrane on a flat roof",
+   "cat": "Membranes"
+  },
+  {
+   "file": "paragon-applicators-at-work-on-a-roof-waterproofing-4.webp",
+   "c": "Torching a bitumen membrane on a roof",
+   "cat": "Membranes"
+  },
+  {
+   "file": "white-roof-heat-proofing-coating-on-a-rooftop.webp",
+   "c": "White roof heat proofing coating",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "tile-roof-coated-against-leaks.webp",
+   "c": "Tile roof coated against leaks",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "industrial-vaulted-roof-coating.webp",
+   "c": "Industrial vaulted roof coating",
+   "cat": "Commercial"
+  },
+  {
+   "file": "swimming-pool-steps-after-waterproofing.webp",
+   "c": "Swimming pool steps after waterproofing",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "paragon-applicators-at-work-on-a-roof-waterproofing-2.webp",
+   "c": "Membrane work on a residential roof",
+   "cat": "Membranes"
+  },
+  {
+   "file": "finished-rooftop-waterproofing-coating.webp",
+   "c": "Finished rooftop heat proofing coat",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "metal-roof-repair-and-coating.webp",
+   "c": "Metal roof repair and coating",
+   "cat": "Commercial"
+  },
+  {
+   "file": "water-tank-top-waterproofing.webp",
+   "c": "Water tank top waterproofing",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "grey-tile-roof-after-treatment.webp",
+   "c": "Grey tile roof after treatment",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "membrane-edge-detail-at-a-parapet.webp",
+   "c": "Membrane edge detail at a parapet",
+   "cat": "Membranes"
+  },
+  {
+   "file": "cool-roof-finish-on-a-terrace.webp",
+   "c": "Cool roof finish on a terrace",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "warehouse-roof-waterproofing-beside-shipping-containers.webp",
+   "c": "Warehouse roof next to shipping containers",
+   "cat": "Commercial"
+  },
+  {
+   "file": "pool-house-roof-and-pool.webp",
+   "c": "Pool house roof and pool",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "blue-membrane-roof-finished-by-paragon.webp",
+   "c": "Blue membrane roof in Karachi",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "membrane-roof-beside-water-tanks.webp",
+   "c": "Membrane roof beside water tanks",
+   "cat": "Membranes"
+  },
+  {
+   "file": "paragon-applicators-at-work-on-a-roof-waterproofing-5.webp",
+   "c": "Applying white heat proofing coat",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "asbestos-sheet-roof-coating.webp",
+   "c": "Asbestos sheet roof coating",
+   "cat": "Commercial"
+  },
+  {
+   "file": "pool-deck-waterproofing-coat.webp",
+   "c": "Pool deck waterproofing coat",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "black-waterproof-base-coat-on-a-roof.webp",
+   "c": "Black waterproof base coat on a roof",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "paragon-applicators-at-work-on-a-roof-waterproofing-3.webp",
+   "c": "Team laying membrane rolls",
+   "cat": "Membranes"
+  },
+  {
+   "file": "white-roof-coating-with-water-tank.webp",
+   "c": "White roof coating with water tank",
+   "cat": "Heat proofing"
+  },
+  {
+   "file": "warehouse-roof-waterproofing.webp",
+   "c": "Commercial roof waterproofing team",
+   "cat": "Commercial"
+  },
+  {
+   "file": "inside-of-a-water-tank-after-waterproofing.webp",
+   "c": "Inside a waterproofed water tank",
+   "cat": "Tanks and pools"
+  },
+  {
+   "file": "paragon-applicators-at-work-on-a-roof-waterproofing.webp",
+   "c": "Applicators coating a large roof",
+   "cat": "Roof waterproofing"
+  },
+  {
+   "file": "bitumen-membrane-roof-waterproofing-with-water-tank.webp",
+   "c": "Membrane roof with blue water tank",
+   "cat": "Membranes"
+  },
+  {
+   "file": "finished-white-roof-in-karachi.webp",
+   "c": "Finished white roof in Karachi",
+   "cat": "Heat proofing"
+  }
+ ],
+ "faqs": [
+  {
+   "cat": "General",
+   "q": "What does Paragon Chemical Services do?",
+   "a": "We apply waterproofing and heat proofing chemicals and membranes on roofs, walls, tanks, basements and pools, and we repair leaks, cracks and joints."
+  },
+  {
+   "cat": "General",
+   "q": "Which cities do you work in?",
+   "a": "Our office is in Karachi, and we take projects in every city of Pakistan. We also take projects abroad on request."
+  },
+  {
+   "cat": "General",
+   "q": "How do I book a roof service?",
+   "a": "Message us on WhatsApp with a few photos and your location. We reply with advice and arrange a visit or a quote."
+  },
+  {
+   "cat": "Pricing",
+   "q": "How much does roof waterproofing cost?",
+   "a": "It depends on roof size, condition and the system used. Send photos and the rough size on WhatsApp for a quick estimate, then we confirm after a visit."
+  },
+  {
+   "cat": "Pricing",
+   "q": "Do you charge for a site visit?",
+   "a": "Send photos first and we will tell you if a visit is needed. Ask our team about visit charges for your city."
+  },
+  {
+   "cat": "Pricing",
+   "q": "Is there a warranty?",
+   "a": "Yes. Our roof waterproofing work comes with a warranty, and the exact period is written on your quote."
+  },
+  {
+   "cat": "Process",
+   "q": "How long does the work take?",
+   "a": "Most house roofs are finished in one to three days. Large commercial roofs are planned in phases around your work."
+  },
+  {
+   "cat": "Process",
+   "q": "Do I need to empty the rooms or roof?",
+   "a": "Only the roof surface needs to be clear. You can stay in the house while we work."
+  },
+  {
+   "cat": "Process",
+   "q": "Can you work during the rainy season?",
+   "a": "Coatings need a dry surface, so we work between showers or plan around the forecast. For active leaks we can do an emergency repair first."
+  },
+  {
+   "cat": "Services",
+   "q": "Can you fix bathroom leaks without breaking tiles?",
+   "a": "In many cases, yes. Our chemical treatment seals joints and gaps from above. Some leaks still need tiles lifted, and we will tell you before we start."
+  },
+  {
+   "cat": "Services",
+   "q": "What is the difference between waterproofing and heat proofing?",
+   "a": "Waterproofing stops water getting in. Heat proofing reflects sunlight to keep rooms cooler. Many of our coatings do both."
+  },
+  {
+   "cat": "Services",
+   "q": "Do you repair metal and asbestos roofs?",
+   "a": "Yes. We treat rust, seal leaks and coat G.I., metal and asbestos sheet roofs on homes, sheds and factories."
+  },
+  {
+   "cat": "Services",
+   "q": "Are your tank coatings safe for drinking water?",
+   "a": "We use coatings intended for potable water inside tanks. Ask us for the product details for your tank."
+  }
+ ],
+ "products": {
+  "durovex": {
+   "name": "Durovex",
+   "type": "Acrylic Waterproofing Polymer",
+   "tag": "Cement mixing waterproofing additive",
+   "accent": "#0071BC",
+   "lead": "Durovex is an acrylic polymer that you mix into cement slurry, plaster and screed. It turns ordinary cement work into a cementitious waterproofing system that keeps water out and holds on to concrete.",
+   "card": "An acrylic polymer you mix into cement to make waterproof slurries, plasters and screeds that hold better and crack less.",
+   "card_points": [
+    "Mixes with cement and sand",
+    "For roofs, walls, tanks and bathrooms",
+    "Improves bonding and flexibility"
+   ],
+   "home": "An acrylic polymer you mix into cement slurry, plaster and screed. It makes cementitious waterproofing more water-resistant and helps it bond to concrete.",
+   "home_tag": "Cement mixing additive",
+   "home_ben": [
+    "Enhances waterproofing",
+    "Improves bond strength",
+    "Reduces water permeability",
+    "For roofs, walls and concrete"
+   ],
+   "sizes": [
+    "45 kg",
+    "110 kg"
+   ],
+   "default": "110 kg",
+   "imgs": [
+    {
+     "file": "durovex-acrylic-waterproofing-polymer-110-kg-drum.webp",
+     "alt": "Durovex acrylic waterproofing polymer 110 kg drum"
+    },
+    {
+     "file": "durovex-cementitious-waterproofing-liquid-drum-in-a-warehouse.webp",
+     "alt": "Durovex cementitious waterproofing liquid drum in a warehouse"
+    },
+    {
+     "file": "durovex-and-flexora-waterproofing-product-packs.webp",
+     "alt": "Durovex and Flexora waterproofing products on a rooftop"
+    }
+   ],
+   "benefits": [
+    [
+     "Enhances waterproofing",
+     "Makes cement coatings and plaster far more resistant to water."
+    ],
+    [
+     "Improves bond strength",
+     "Helps new cement work grip old concrete and stay in place."
+    ],
+    [
+     "Reduces water permeability",
+     "Fewer paths for water to soak through the slab or wall."
+    ],
+    [
+     "For roofs, walls and concrete",
+     "Use it wherever cement meets water: roofs, walls, tanks, basements."
+    ]
+   ],
+   "uses": [
+    [
+     "roof-waterproofing-membrane-applied-on-a-flat-roof-2.webp",
+     "Roof waterproofing slurry made with Durovex",
+     "Roofs"
+    ],
+    [
+     "damp-wall-being-treated-for-seepage.webp",
+     "Wall seepage treatment with polymer-modified plaster",
+     "Walls"
+    ],
+    [
+     "inside-of-a-water-tank-after-waterproofing.webp",
+     "Water tank coated with cementitious waterproofing",
+     "Water tanks"
+    ],
+    [
+     "basement-walls-coated-with-waterproofing.webp",
+     "Basement walls with cementitious waterproofing",
+     "Basements"
+    ]
+   ],
+   "steps": [
+    [
+     "Prepare",
+     "Clean the surface of dust, oil and loose material, then dampen it."
+    ],
+    [
+     "Mix",
+     "Mix Durovex with cement and water at the ratio printed on the pack."
+    ],
+    [
+     "Apply",
+     "Brush or trowel the mix onto the surface in coats as directed."
+    ],
+    [
+     "Cure",
+     "Keep the coating moist while it cures so it reaches full strength."
+    ]
+   ],
+   "pair": "flexora",
+   "pair_text": "Top-coat your roof with a flexible, seamless membrane.",
+   "faq": [
+    [
+     "What is Durovex used for?",
+     "Durovex is mixed into cement slurry, plaster and screed to make them waterproof and improve their bond to concrete. It is used on roofs, walls, water tanks and basements."
+    ],
+    [
+     "Which pack size should I buy?",
+     "The 45 kg pack suits homes and small jobs. The 110 kg drum suits large roofs, contractors and ongoing projects. Send us your area on WhatsApp and we will suggest the right quantity."
+    ],
+    [
+     "Can Paragon apply it for me?",
+     "Yes. Our team can apply Durovex as part of our roof waterproofing services, with a free inspection first."
+    ]
+   ]
+  },
+  "flexora": {
+   "name": "Flexora",
+   "type": "Elastomeric Waterproofing Coating",
+   "tag": "Flexible waterproofing membrane",
+   "accent": "#C8202A",
+   "lead": "Flexora is a liquid elastomeric coating that you roll or brush onto the roof. It dries into a flexible, seamless membrane that stretches with the surface as it heats and cools, so hairline cracks stay sealed.",
+   "card": "A ready-to-use elastomeric coating, applied by roller or brush, that stretches with the roof and seals hairline cracks.",
+   "card_points": [
+    "Ready to use, no mixing",
+    "Stretches over hairline cracks",
+    "Light colour reflects heat"
+   ],
+   "home": "A liquid elastomeric coating, applied by roller or brush, that dries into a flexible, seamless waterproof membrane over roofs, terraces and wet areas.",
+   "home_tag": "Flexible membrane",
+   "home_ben": [
+    "Flexible and durable",
+    "Seamless waterproofing",
+    "Bridges hairline cracks",
+    "For roofs, terraces and wet areas"
+   ],
+   "sizes": [
+    "18 kg"
+   ],
+   "default": "18 kg",
+   "imgs": [
+    {
+     "file": "flexora-elastomeric-waterproofing-coating-18-kg-bucket.webp",
+     "alt": "Flexora elastomeric waterproofing coating 18 kg bucket"
+    },
+    {
+     "file": "flexora-and-durovex-waterproofing-products-on-a-roof.webp",
+     "alt": "Flexora and Durovex waterproofing products on a roof"
+    },
+    {
+     "file": "durovex-and-flexora-waterproofing-product-packs.webp",
+     "alt": "Flexora 18 kg bucket next to a Durovex drum"
+    }
+   ],
+   "benefits": [
+    [
+     "Flexible and durable",
+     "Moves with the roof in Karachi heat instead of cracking."
+    ],
+    [
+     "Seamless waterproofing",
+     "One continuous membrane with no joints for water to find."
+    ],
+    [
+     "Crack bridging",
+     "Spans hairline cracks in the slab and keeps them sealed."
+    ],
+    [
+     "For roofs, terraces and wet areas",
+     "Works on exposed roofs, terraces, balconies and bathrooms."
+    ]
+   ],
+   "uses": [
+    [
+     "white-heat-proofing-coating-on-a-roof-2.webp",
+     "Roof coated with an elastomeric waterproofing membrane",
+     "Roofs"
+    ],
+    [
+     "finished-rooftop-waterproofing-coating.webp",
+     "Terrace with a seamless waterproof coating",
+     "Terraces"
+    ],
+    [
+     "worker-applying-chemical-leak-treatment-indoors.webp",
+     "Bathroom and wet area waterproofing",
+     "Wet areas"
+    ]
+   ],
+   "steps": [
+    [
+     "Prepare",
+     "Clean and dry the surface. Repair cracks and remove loose material."
+    ],
+    [
+     "Prime",
+     "Prime the surface if the pack instructions call for it."
+    ],
+    [
+     "Coat",
+     "Roll or brush Flexora on evenly, letting each coat dry before the next."
+    ],
+    [
+     "Finish",
+     "Check corners, joints and drains so the membrane is fully sealed."
+    ]
+   ],
+   "pair": "durovex",
+   "pair_text": "Make cement slurry and plaster waterproof underneath.",
+   "faq": [
+    [
+     "What is Flexora used for?",
+     "Flexora waterproofs roofs, terraces and wet areas with a flexible, seamless membrane that bridges hairline cracks."
+    ],
+    [
+     "How much do I need?",
+     "It depends on your roof area and the number of coats. Send us your roof size on WhatsApp and we will tell you how many 18 kg buckets to order."
+    ],
+    [
+     "Can Paragon apply it for me?",
+     "Yes. Our applicators can apply Flexora as part of our roof waterproofing services, with a free inspection first."
+    ]
+   ]
+  }
+ }
+}

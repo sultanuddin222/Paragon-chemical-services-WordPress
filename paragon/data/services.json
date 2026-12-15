@@ -1,0 +1,3718 @@
+{
+ "groups": {
+  "Roofs": [
+   "Roof Waterproofing",
+   "Roof Heat Proofing",
+   "Roof Leakage Repair",
+   "Bitumen Membrane Waterproofing"
+  ],
+  "Repairs": [
+   "Roof Crack Repair",
+   "Roof Repair and Maintenance",
+   "Expansion Joint Repair",
+   "Metal Roof Repair"
+  ],
+  "Walls, wet areas and tanks": [
+   "Wall Seepage Control",
+   "Bathroom Leak Repair with Chemical",
+   "Water Tank Waterproofing",
+   "Basement Leakage Repair",
+   "Swimming Pool Leakage Repair"
+  ],
+  "Commercial": [
+   "Warehouse Waterproofing"
+  ]
+ },
+ "services": [
+  {
+   "n": "Roof Waterproofing",
+   "slug": "roof-waterproofing",
+   "cat": "Waterproofing",
+   "sys": "Our Roof Waterproofing System",
+   "probs": [
+    {
+     "t": "Leaks during rain",
+     "d": "Water dripping from the ceiling or light fittings every time it rains."
+    },
+    {
+     "t": "Ceiling seepage",
+     "d": "Damp patches, bubbling paint and stains that spread after the monsoon."
+    },
+    {
+     "t": "Standing water",
+     "d": "Ponding in low spots that slowly soaks into the slab."
+    },
+    {
+     "t": "Cracked roof surface",
+     "d": "Hairline and wide cracks that open a path for water."
+    },
+    {
+     "t": "Failed old treatment",
+     "d": "Brick tiles, mud phuska or old coatings that no longer hold water."
+    },
+    {
+     "t": "Rusting steel",
+     "d": "Brown stains and spalling concrete where water has reached the rebar."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Surface preparation",
+     "d": "Cleaning, removing loose material, opening and filling cracks, and fixing slopes and drains."
+    },
+    {
+     "t": "Primer coat",
+     "d": "A penetrating primer that seals the pores and helps the main coat grip the slab."
+    },
+    {
+     "t": "Waterproof membrane",
+     "d": "Two coats of flexible waterproofing, with fabric reinforcement at corners, joints and drains."
+    },
+    {
+     "t": "Protective top coat",
+     "d": "A UV-resistant top coat that protects the membrane and, in white, reflects heat."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "A seamless layer with no joints for water to find",
+    "Flexible coating that moves with heat and cold",
+    "Protects the steel and concrete inside the slab",
+    "Optional white finish that keeps rooms cooler"
+   ],
+   "faq": [
+    {
+     "q": "Which is the best roof waterproofing for Pakistan's weather?",
+     "a": "For most flat concrete roofs, a flexible liquid-applied coating or a bitumen membrane works best, because both stretch as the roof heats up and cools down. We recommend the system after we see your roof."
+    },
+    {
+     "q": "How much does roof waterproofing cost?",
+     "a": "It depends on the roof area, its condition and the system. Send photos and the rough size on WhatsApp and we reply with a free estimate, then confirm after a visit."
+    },
+    {
+     "q": "How long does roof waterproofing last?",
+     "a": "A properly applied system lasts many years, and it lasts longest when it is inspected and touched up before each monsoon. Your warranty period is written on your quote."
+    },
+    {
+     "q": "Do I need to remove the old brick tiles?",
+     "a": "Not always. If the tiles are sound we can treat over them. If they are loose or holding water underneath, we remove them first."
+    },
+    {
+     "q": "Can you waterproof a roof during the monsoon?",
+     "a": "Coatings need a dry surface, so we work between rain spells. For an active leak we can do an emergency repair first."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why flat roofs leak",
+     "d": "Most roofs here are flat RCC slabs. Water that cannot drain quickly sits on the surface and finds every crack, joint and weak spot. Heat makes the slab expand in the day and shrink at night, which opens small cracks wider every season."
+    },
+    {
+     "t": "Coating, membrane or cementitious?",
+     "d": "Liquid coatings are seamless and work well on roofs with many corners and pipes. Bitumen membranes give a thick, tough layer for flat roofs with foot traffic. Cementitious systems suit tanks, wet areas and surfaces that will be tiled. Many roofs use a mix."
+    },
+    {
+     "t": "How to keep your roof waterproof",
+     "d": "Keep drains clear, avoid dragging heavy items across the roof and get a quick check before the monsoon. Small repairs done early cost far less than fixing a ceiling later."
+    }
+   ],
+   "imgs": [
+    "paragon-chemical-services-project-photo-2.webp",
+    "paragon-chemical-services-project-photo-4.webp",
+    "paragon-chemical-services-project-photo.webp"
+   ],
+   "gal": [
+    "roof-waterproofing-membrane-applied-on-a-flat-roof.webp",
+    "roof-waterproofing-work-photo-2.webp",
+    "finished-white-roof-coating.webp",
+    "roof-waterproofing-work-photo-4.webp",
+    "concrete-roof-waterproofing-project-in-karachi.webp",
+    "concrete-roof-waterproofing-work-photo-2.webp",
+    "concrete-roof-waterproofing-work-photo-3.webp",
+    "concrete-roof-waterproofing-work-photo-4.webp",
+    "flat-roof-waterproofing-project-in-karachi.webp",
+    "flat-roof-waterproofing-work-photo-2.webp",
+    "flat-roof-waterproofing-work-photo-3.webp",
+    "flat-roof-waterproofing-work-photo-4.webp"
+   ],
+   "card": "roof-waterproofing-membrane-applied-on-a-flat-roof.webp",
+   "card_alt": "Roof waterproofing membrane applied on a flat roof",
+   "d": "A seamless waterproof layer over your roof slab that stops rain from soaking into the rooms below. We choose the system to suit your roof type and budget.",
+   "menu_img": "roof-waterproofing-membrane-applied-on-a-flat-roof.webp"
+  },
+  {
+   "n": "Roof Heat Proofing",
+   "slug": "roof-heat-proofing",
+   "cat": "Heat proofing",
+   "sys": "Our Roof Heat Proofing System",
+   "probs": [
+    {
+     "t": "Oven-hot top floor",
+     "d": "Rooms under the roof that stay hot late into the night."
+    },
+    {
+     "t": "High electricity bills",
+     "d": "AC on the top floor running all day in summer."
+    },
+    {
+     "t": "Hot metal sheds",
+     "d": "Factories and stores under sheets that trap heat."
+    },
+    {
+     "t": "Cracks from heat",
+     "d": "Daily heating and cooling that cracks the roof surface."
+    },
+    {
+     "t": "Faded old coating",
+     "d": "Old white paint that has turned grey and stopped working."
+    },
+    {
+     "t": "Heat-damaged stock",
+     "d": "Goods and machinery that suffer under a hot roof."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Cleaning and repair",
+     "d": "Washing, removing flaking paint and sealing cracks so the coating bonds properly."
+    },
+    {
+     "t": "Primer",
+     "d": "A primer suited to concrete, metal or asbestos."
+    },
+    {
+     "t": "Reflective base coat",
+     "d": "A thick reflective coat that reflects much of the sunlight hitting the roof."
+    },
+    {
+     "t": "Reflective top coat",
+     "d": "A second coat for full coverage and a long-lasting white finish."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "Cooler rooms under the roof",
+    "Less load on air conditioners",
+    "Works on concrete, metal and asbestos",
+    "Many coatings also block water"
+   ],
+   "faq": [
+    {
+     "q": "How much cooler will my room be?",
+     "a": "It depends on your roof, shade and insulation, but most people feel the difference on the top floor from the first hot day. We do not promise exact degrees without seeing the roof."
+    },
+    {
+     "q": "Is heat proofing the same as heat insulation?",
+     "a": "No. Heat proofing reflects sunlight from the surface. Insulation adds a layer that slows heat moving through the roof. They can be combined for very hot roofs."
+    },
+    {
+     "q": "How long does a heat proofing coating last?",
+     "a": "A good coating lasts several years. Keeping the roof clean helps it stay white and reflective for longer."
+    },
+    {
+     "q": "Can you heat proof a metal or asbestos roof?",
+     "a": "Yes. Metal and asbestos sheds often gain the most, because thin sheets pass heat straight through."
+    },
+    {
+     "q": "When is the best time to do it?",
+     "a": "Before summer, on a dry day. A typical house roof is finished in one to two days."
+    }
+   ],
+   "guide": [
+    {
+     "t": "How heat gets into your home",
+     "d": "A dark concrete roof absorbs sunlight all day and keeps releasing that heat into the rooms below into the night. That is why the top floor is always the hottest."
+    },
+    {
+     "t": "Reflect, then insulate",
+     "d": "A reflective coating stops heat at the surface. On very hot roofs or sheds, adding insulation under or over the slab slows the rest. We recommend the mix that suits your budget."
+    },
+    {
+     "t": "Keep it white",
+     "d": "Dust and pollution dull the coating over time. Washing the roof once or twice a year keeps it reflective."
+    }
+   ],
+   "imgs": [
+    "wall-heat-insulation-work-photo-2.webp",
+    "wall-heat-insulation-work-photo-3.webp",
+    "wall-heat-insulation-work-photo-4.webp"
+   ],
+   "gal": [
+    "white-heat-proofing-coating-on-a-roof.webp",
+    "roof-heat-proofing-work-photo-2.webp",
+    "roof-heat-proofing-work-photo-3.webp",
+    "applicator-brushing-white-roof-coating.webp",
+    "roof-heat-insulation-project-in-karachi.webp",
+    "roof-heat-insulation-work-photo-2.webp",
+    "roof-heat-insulation-work-photo-3.webp",
+    "roof-heat-insulation-work-photo-4.webp",
+    "heat-reflective-coating-project-in-karachi.webp",
+    "heat-reflective-coating-work-photo-2.webp",
+    "heat-reflective-coating-work-photo-3.webp",
+    "heat-reflective-coating-work-photo-4.webp"
+   ],
+   "card": "white-heat-proofing-coating-on-a-roof.webp",
+   "card_alt": "White heat proofing coating on a roof",
+   "d": "A white heat-reflective coating that bounces sunlight off the roof, so the top floor stays cooler and the AC works less.",
+   "menu_img": "white-heat-proofing-coating-on-a-roof.webp"
+  },
+  {
+   "n": "Water Tank Waterproofing",
+   "slug": "water-tank-waterproofing",
+   "cat": "Waterproofing",
+   "sys": "Our Water Tank Waterproofing System",
+   "probs": [
+    {
+     "t": "Water loss",
+     "d": "Tank level dropping with no tap open."
+    },
+    {
+     "t": "Wet walls around the tank",
+     "d": "Damp and peeling paint next to the tank."
+    },
+    {
+     "t": "Cracks inside",
+     "d": "Cracked plaster and joints inside the tank."
+    },
+    {
+     "t": "Dirty, rough walls",
+     "d": "Rough surfaces where dirt and algae collect."
+    },
+    {
+     "t": "Pipe entry leaks",
+     "d": "Water escaping around inlet and outlet pipes."
+    },
+    {
+     "t": "Underground seepage",
+     "d": "Groundwater getting into underground tanks."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Empty and clean",
+     "d": "Draining, scrubbing and removing loose plaster."
+    },
+    {
+     "t": "Crack and joint repair",
+     "d": "Filling cracks and sealing corners and pipe entries."
+    },
+    {
+     "t": "Waterproof lining",
+     "d": "Coats of waterproofing intended for drinking water."
+    },
+    {
+     "t": "Cure and refill",
+     "d": "Proper curing time before the tank is refilled."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Overhead tanks",
+     "d": "Roof tanks on homes and buildings."
+    },
+    {
+     "t": "Underground tanks",
+     "d": "Sumps and storage tanks below ground."
+    },
+    {
+     "t": "Commercial and industrial tanks",
+     "d": "Large tanks for buildings and factories."
+    }
+   ],
+   "ben": [
+    "Stops water loss",
+    "Coatings intended for drinking water",
+    "Smooth, easy-to-clean finish",
+    "Protects surrounding walls"
+   ],
+   "faq": [
+    {
+     "q": "Is the coating safe for drinking water?",
+     "a": "We use coatings intended for potable water inside tanks. Ask us for the product details for your tank."
+    },
+    {
+     "q": "How long will the tank be out of use?",
+     "a": "Usually a few days, including curing time. We plan the job so you have water storage in the meantime where possible."
+    },
+    {
+     "q": "Can you fix a tank without breaking it?",
+     "a": "In most cases, yes. We repair from inside and line the tank."
+    },
+    {
+     "q": "Do you treat plastic tanks?",
+     "a": "We mainly treat concrete and masonry tanks. Ask us about your tank."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "It depends on the tank size and condition. Send photos and the size for a free estimate."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why tanks leak",
+     "d": "Concrete and plaster crack over time, and joints and pipe entries are weak points. Water under pressure finds these gaps quickly."
+    },
+    {
+     "t": "Overhead vs underground",
+     "d": "Overhead tanks leak outward and stain walls. Underground tanks can leak both ways, letting dirty groundwater in."
+    },
+    {
+     "t": "Keep it clean",
+     "d": "Clean the tank regularly and check the lid and vents so the lining lasts."
+    }
+   ],
+   "imgs": [
+    "inside-of-a-water-tank-after-waterproofing.webp",
+    "membrane-roof-beside-water-tanks.webp",
+    "water-tank-leakage-repair-work-photo-2.webp"
+   ],
+   "gal": [
+    "inside-of-a-water-tank-after-waterproofing-2.webp",
+    "water-tank-waterproofing-work-photo-2.webp",
+    "applicator-coating-inside-a-water-tank.webp",
+    "water-tank-waterproofing-work-photo-4.webp",
+    "overhead-water-tank-waterproofing-work-photo-4.webp",
+    "underground-water-tank-waterproofing-project-in-karachi.webp",
+    "underground-water-tank-waterproofing-work-photo-2.webp",
+    "overhead-water-tank-waterproofing-project-in-karachi.webp",
+    "overhead-water-tank-waterproofing-work-photo-2.webp",
+    "underground-water-tank-waterproofing-work-photo-3.webp",
+    "water-tank-top-waterproofing.webp",
+    "inside-of-a-water-tank-after-waterproofing.webp"
+   ],
+   "card": "inside-of-a-water-tank-after-waterproofing-2.webp",
+   "card_alt": "Inside of a water tank after waterproofing",
+   "d": "Overhead and underground tanks that lose water through cracks are cleaned, repaired and sealed with coatings that are safe for drinking water.",
+   "menu_img": "inside-of-a-water-tank-after-waterproofing-2.webp"
+  },
+  {
+   "n": "Expansion Joint Repair",
+   "slug": "expansion-joint-repair",
+   "cat": "Repair",
+   "sys": "Our Expansion Joint Repair System",
+   "probs": [
+    {
+     "t": "Leaks along a straight line",
+     "d": "Water marks following the joint on the ceiling below."
+    },
+    {
+     "t": "Cracked joint filler",
+     "d": "Old filler that has dried, cracked or fallen out."
+    },
+    {
+     "t": "Plants in joints",
+     "d": "Grass or plants growing in roof joints."
+    },
+    {
+     "t": "Parking deck leaks",
+     "d": "Water dripping through deck joints onto cars."
+    },
+    {
+     "t": "Broken joint edges",
+     "d": "Crumbling concrete along the joint."
+    },
+    {
+     "t": "Gaps between buildings",
+     "d": "Open gaps where two buildings meet."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Cut out old filler",
+     "d": "Removing the failed filler and cleaning the joint."
+    },
+    {
+     "t": "Repair edges",
+     "d": "Rebuilding broken concrete edges."
+    },
+    {
+     "t": "Backer rod and primer",
+     "d": "Setting the right depth and priming the sides."
+    },
+    {
+     "t": "Flexible sealant",
+     "d": "Applying a flexible sealant, then covering it on roofs."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Roofs",
+     "d": "Joints between roof slabs."
+    },
+    {
+     "t": "Parking decks",
+     "d": "Joints on basement and multi-storey parking."
+    },
+    {
+     "t": "Buildings",
+     "d": "Joints between blocks and wings."
+    }
+   ],
+   "ben": [
+    "Moves with the building",
+    "Stops leaks along joints",
+    "Neat, long-lasting finish",
+    "For roofs, decks and walls"
+   ],
+   "faq": [
+    {
+     "q": "Why can't you just fill the joint with cement?",
+     "a": "Cement is rigid and cracks as soon as the building moves. Joints need a flexible sealant."
+    },
+    {
+     "q": "How long does a joint sealant last?",
+     "a": "A good sealant lasts several years and lasts longer when protected from sun and traffic."
+    },
+    {
+     "q": "Can you repair joints on a busy parking deck?",
+     "a": "Yes. We work in sections so parking stays open."
+    },
+    {
+     "q": "Do you also waterproof the roof around the joint?",
+     "a": "Yes, and it is often a good idea to do both together."
+    },
+    {
+     "q": "How is it priced?",
+     "a": "Usually by running length of joint. Send photos and lengths for an estimate."
+    }
+   ],
+   "guide": [
+    {
+     "t": "What an expansion joint does",
+     "d": "It is a planned gap that lets the building move without cracking. It must stay flexible and sealed."
+    },
+    {
+     "t": "Why joints fail",
+     "d": "Sun, traffic and the wrong filler. Rigid fillers crack and fall out."
+    },
+    {
+     "t": "Signs to watch",
+     "d": "A straight line of damp on the ceiling usually means a joint leak."
+    }
+   ],
+   "imgs": [
+    "worker-sealing-roof-expansion-joints-2.webp",
+    "membrane-edge-detail-at-a-parapet.webp",
+    "parking-deck-waterproofing-work-photo-3.webp"
+   ],
+   "gal": [
+    "worker-sealing-roof-expansion-joints.webp",
+    "expansion-joint-repair-work-photo-2.webp",
+    "roof-joints-marked-out-for-sealing.webp",
+    "expansion-joint-repair-work-photo-4.webp",
+    "crack-strips-on-a-roof-before-coating.webp",
+    "expansion-joint-sealant-work-photo-2.webp",
+    "expansion-joint-sealant-work-photo-3.webp",
+    "expansion-joint-sealant-work-photo-4.webp",
+    "roof-joint-sealer-project-in-karachi.webp",
+    "roof-joint-sealer-work-photo-2.webp",
+    "roof-joint-sealer-work-photo-3.webp",
+    "roof-joint-sealer-work-photo-4.webp"
+   ],
+   "card": "worker-sealing-roof-expansion-joints.webp",
+   "card_alt": "Worker sealing roof expansion joints",
+   "d": "Cracked joints between slabs let water straight through. We clean them out and reseal them with a flexible sealant that moves with the building.",
+   "menu_img": "worker-sealing-roof-expansion-joints.webp"
+  },
+  {
+   "n": "Wall Seepage Control",
+   "slug": "wall-seepage-control",
+   "cat": "Waterproofing",
+   "sys": "Our Wall Seepage Treatment System",
+   "probs": [
+    {
+     "t": "Peeling paint",
+     "d": "Paint that bubbles and flakes off the wall."
+    },
+    {
+     "t": "White salt marks",
+     "d": "Powdery white deposits on plaster."
+    },
+    {
+     "t": "Damp patches",
+     "d": "Dark patches that grow after rain."
+    },
+    {
+     "t": "Mould and smell",
+     "d": "Black spots and a musty smell."
+    },
+    {
+     "t": "Damp near the floor",
+     "d": "Damp rising from the bottom of the wall."
+    },
+    {
+     "t": "Seepage from neighbours",
+     "d": "Water coming through a shared wall."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Find the source",
+     "d": "Checking for rain, pipes, bathrooms or rising damp."
+    },
+    {
+     "t": "Remove damaged plaster",
+     "d": "Taking off salt-damaged plaster."
+    },
+    {
+     "t": "Waterproof treatment",
+     "d": "Applying a waterproof treatment on the right side."
+    },
+    {
+     "t": "Re-plaster and finish",
+     "d": "Plaster and paint over a dry, sealed wall."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Basements and ground floors",
+     "d": "Walls in contact with the ground."
+    }
+   ],
+   "ben": [
+    "Dry walls that hold paint",
+    "Stops mould and smell",
+    "Treats the cause, not just the stain",
+    "Inside or outside treatment"
+   ],
+   "faq": [
+    {
+     "q": "Why does my paint keep peeling?",
+     "a": "Because water is still coming through the wall. Paint alone will not fix it."
+    },
+    {
+     "q": "Can you treat from inside only?",
+     "a": "Sometimes. If the water comes from outside, the outside usually needs treatment too."
+    },
+    {
+     "q": "What is rising damp?",
+     "a": "Ground moisture rising up the wall, often on ground floors without a damp barrier."
+    },
+    {
+     "q": "How long until I can paint?",
+     "a": "The wall needs to dry after treatment. We tell you the timing for your wall."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "It depends on the area and cause. Send photos for an estimate."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Where seepage comes from",
+     "d": "Rain, pipes, bathrooms and the ground. The fix depends on which one."
+    },
+    {
+     "t": "Why paint is not enough",
+     "d": "Water pushes salts to the surface, which lifts paint. You have to stop the water first."
+    },
+    {
+     "t": "Prevention",
+     "d": "Keep exterior walls sealed and fix plumbing leaks quickly."
+    }
+   ],
+   "imgs": [
+    "exterior-wall-waterproofing-project-in-karachi.webp",
+    "exterior-wall-waterproofing-work-photo-2.webp",
+    "exterior-wall-waterproofing-work-photo-3.webp"
+   ],
+   "gal": [
+    "wall-seepage-work-photo-2.webp",
+    "wall-seepage-work-photo-3.webp",
+    "wall-seepage-work-photo-4.webp",
+    "dampness-treatment-project-in-karachi.webp",
+    "dampness-treatment-work-photo-3.webp",
+    "dampness-treatment-work-photo-4.webp",
+    "rising-damp-treatment-project-in-karachi.webp",
+    "rising-damp-treatment-work-photo-2.webp",
+    "rising-damp-treatment-work-photo-3.webp",
+    "damp-wall-being-treated-for-seepage.webp",
+    "exterior-wall-waterproofing-project-in-karachi.webp",
+    "exterior-wall-waterproofing-work-photo-2.webp"
+   ],
+   "card": "stock-man-painting-a-wall.webp",
+   "card_alt": "Damp wall being treated for seepage",
+   "d": "Treatment for damp walls, peeling paint and salt marks caused by rising damp or water coming in from outside.",
+   "menu_img": "stock-man-painting-a-wall.webp"
+  },
+  {
+   "n": "Bathroom Leak Repair with Chemical",
+   "slug": "bathroom-leak-repair",
+   "cat": "Repair",
+   "sys": "Our Bathroom Leak Repair System",
+   "probs": [
+    {
+     "t": "Ceiling leak below",
+     "d": "Water marks on the ceiling under the bathroom."
+    },
+    {
+     "t": "Damp walls",
+     "d": "Damp walls next to the shower."
+    },
+    {
+     "t": "Cracked grout",
+     "d": "Open joints between tiles."
+    },
+    {
+     "t": "Drain leaks",
+     "d": "Water escaping around floor drains."
+    },
+    {
+     "t": "Pipe leaks",
+     "d": "Hidden pipe leaks in walls."
+    },
+    {
+     "t": "Bad smell",
+     "d": "A musty smell from trapped water."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Leak test",
+     "d": "Finding whether it is the floor, a drain or a pipe."
+    },
+    {
+     "t": "Joint cleaning",
+     "d": "Opening and cleaning tile joints."
+    },
+    {
+     "t": "Chemical sealing",
+     "d": "Applying the chemical treatment into joints and gaps."
+    },
+    {
+     "t": "Water test",
+     "d": "Testing before handing over."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Hotels and hospitals",
+     "d": "Many bathrooms treated with little disruption."
+    }
+   ],
+   "ben": [
+    "Less breakage and mess",
+    "Protects the ceiling below",
+    "Quick turnaround",
+    "Tested before handover"
+   ],
+   "faq": [
+    {
+     "q": "Do you have to break the tiles?",
+     "a": "Often not. We tell you after the leak test if any tiles must come up."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "Usually one or two days per bathroom."
+    },
+    {
+     "q": "Can I use the bathroom the same day?",
+     "a": "Usually after the treatment cures. We tell you the timing."
+    },
+    {
+     "q": "What if the leak is a pipe?",
+     "a": "We tell you, and the pipe needs a plumber's repair first."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "Per bathroom, depending on size and cause."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Floor or pipe?",
+     "d": "A leak test shows whether water comes from the floor, a drain or a pipe."
+    },
+    {
+     "t": "Why chemical sealing works",
+     "d": "It fills joints and tiny gaps that grout alone cannot seal."
+    },
+    {
+     "t": "Keep it sealed",
+     "d": "Reseal joints when grout starts to crack."
+    }
+   ],
+   "imgs": [
+    "worker-applying-chemical-leak-treatment-indoors.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp"
+   ],
+   "gal": [
+    "worker-applying-chemical-leak-treatment-indoors.webp"
+   ],
+   "card": "stock-white-bathroom.webp",
+   "card_alt": "Worker applying chemical leak treatment indoors",
+   "d": "A chemical treatment that seals leaks from bathroom floors, joints and pipes, in many cases without breaking the tiles.",
+   "menu_img": "stock-white-bathroom.webp"
+  },
+  {
+   "n": "Warehouse Waterproofing",
+   "slug": "warehouse-waterproofing",
+   "cat": "Commercial",
+   "sys": "Our Warehouse Waterproofing System",
+   "probs": [
+    {
+     "t": "Leaks over stock",
+     "d": "Water damaging goods and packaging."
+    },
+    {
+     "t": "Rusting sheets",
+     "d": "Metal sheets rusting at laps and bolts."
+    },
+    {
+     "t": "Hot sheds",
+     "d": "Sheds too hot for workers and goods."
+    },
+    {
+     "t": "Gutter overflow",
+     "d": "Blocked or leaking gutters."
+    },
+    {
+     "t": "Skylight leaks",
+     "d": "Leaks around skylights and vents."
+    },
+    {
+     "t": "Joint leaks",
+     "d": "Leaks at slab and sheet joints."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Roof survey",
+     "d": "Mapping leaks, rust and drainage."
+    },
+    {
+     "t": "Repairs",
+     "d": "Rust treatment, fixings and joint sealing."
+    },
+    {
+     "t": "Waterproof coating",
+     "d": "A coating suited to metal or concrete."
+    },
+    {
+     "t": "Reflective top coat",
+     "d": "Optional heat-reflective finish."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    },
+    {
+     "t": "Cold stores and food plants",
+     "d": "Roofs over sensitive stock."
+    },
+    {
+     "t": "Logistics and retail stores",
+     "d": "Large stores and depots."
+    }
+   ],
+   "ben": [
+    "Protects stock and machinery",
+    "Large areas finished quickly",
+    "Work planned around operations",
+    "Optional heat proofing"
+   ],
+   "faq": [
+    {
+     "q": "Can you work while we operate?",
+     "a": "Yes. We work in phases and agree access with you."
+    },
+    {
+     "q": "Do you work on metal and concrete?",
+     "a": "Yes, both."
+    },
+    {
+     "q": "Can you add heat proofing?",
+     "a": "Yes, a reflective top coat can be added."
+    },
+    {
+     "q": "Do you work outside Karachi?",
+     "a": "Yes, across Pakistan."
+    },
+    {
+     "q": "How is it priced?",
+     "a": "Per square foot after a survey."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why big roofs leak",
+     "d": "Many joints, fixings and gutters, and a lot of movement from heat."
+    },
+    {
+     "t": "Plan the work",
+     "d": "Phased work protects operations and stock."
+    },
+    {
+     "t": "Maintain it",
+     "d": "An inspection each year catches problems early."
+    }
+   ],
+   "imgs": [
+    "paragon-chemical-services-project-photo-3.webp",
+    "warehouse-roof-waterproofing.webp",
+    "warehouse-roof-waterproofing-beside-shipping-containers.webp"
+   ],
+   "gal": [
+    "large-commercial-roof-being-coated.webp",
+    "warehouse-waterproofing-work-photo-2.webp",
+    "warehouse-waterproofing-work-photo-3.webp",
+    "warehouse-waterproofing-work-photo-4.webp",
+    "warehouse-heat-proofing-project-in-karachi.webp",
+    "warehouse-heat-proofing-work-photo-2.webp",
+    "warehouse-heat-proofing-work-photo-3.webp",
+    "warehouse-heat-proofing-work-photo-4.webp",
+    "shed-roof-waterproofing-project-in-karachi.webp",
+    "shed-roof-waterproofing-work-photo-2.webp",
+    "shed-roof-waterproofing-work-photo-3.webp",
+    "shed-roof-waterproofing-work-photo-4.webp"
+   ],
+   "card": "large-commercial-roof-being-coated.webp",
+   "card_alt": "Warehouse roof waterproofing",
+   "d": "Waterproofing and heat proofing for large warehouse and factory roofs, on metal sheets and concrete alike.",
+   "menu_img": "large-commercial-roof-being-coated.webp"
+  },
+  {
+   "n": "Roof Crack Repair",
+   "slug": "roof-crack-repair",
+   "cat": "Repair",
+   "sys": "Our Roof Crack Repair System",
+   "probs": [
+    {
+     "t": "Hairline cracks",
+     "d": "Thin cracks across the roof surface."
+    },
+    {
+     "t": "Wide cracks",
+     "d": "Cracks you can fit a coin into."
+    },
+    {
+     "t": "Cracks at parapets",
+     "d": "Cracks where the roof meets walls."
+    },
+    {
+     "t": "Cracks around pipes",
+     "d": "Gaps around pipes and drains."
+    },
+    {
+     "t": "Damp under cracks",
+     "d": "Damp patches on the ceiling below."
+    },
+    {
+     "t": "Growing cracks",
+     "d": "Cracks that get longer each year."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Open the crack",
+     "d": "Widening and cleaning so filler can grip."
+    },
+    {
+     "t": "Prime",
+     "d": "Priming the crack faces."
+    },
+    {
+     "t": "Flexible filler",
+     "d": "Filling with a flexible crack filler."
+    },
+    {
+     "t": "Protective coat",
+     "d": "Covering with a waterproof coating."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "Stops cracks becoming leaks",
+    "Flexible repair that lasts",
+    "Strengthens the surface",
+    "Finished with protection"
+   ],
+   "faq": [
+    {
+     "q": "Can I just fill cracks with cement?",
+     "a": "Cement cracks again. Flexible fillers move with the roof."
+    },
+    {
+     "q": "Do I need full waterproofing?",
+     "a": "If cracks are few, a repair may be enough. If many, full waterproofing is better."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "Usually a day for a house roof."
+    },
+    {
+     "q": "Will cracks come back?",
+     "a": "Sealed cracks should not, but new ones can form elsewhere over time."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "Depends on length and number of cracks."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why roofs crack",
+     "d": "Heat movement, settlement and age."
+    },
+    {
+     "t": "Hairline vs structural",
+     "d": "Hairline cracks are surface. Wide or growing cracks may need an engineer."
+    },
+    {
+     "t": "Act early",
+     "d": "Small cracks are cheap to fix."
+    }
+   ],
+   "imgs": [
+    "hairline-crack-repair-work-photo-4.webp",
+    "cracked-roof-that-needs-roof-crack-repair.webp",
+    "roof-crack-filler-work-photo-2.webp"
+   ],
+   "gal": [
+    "cracked-roof-surface-before-repair.webp",
+    "roof-crack-repair-work-photo-2.webp",
+    "roof-crack-repair-work-photo-3.webp",
+    "roof-crack-repair-work-photo-4.webp",
+    "concrete-roof-repair-project-in-karachi.webp",
+    "concrete-roof-repair-work-photo-2.webp",
+    "concrete-roof-repair-work-photo-3.webp",
+    "concrete-roof-repair-work-photo-4.webp",
+    "hairline-crack-repair-project-in-karachi.webp",
+    "hairline-crack-repair-work-photo-2.webp",
+    "hairline-crack-repair-work-photo-3.webp",
+    "hairline-crack-repair-work-photo-4.webp"
+   ],
+   "card": "cracked-roof-surface-before-repair.webp",
+   "card_alt": "Cracked roof surface before repair",
+   "d": "Cracks are opened, filled and sealed before they turn into leaks, then covered with a protective coating.",
+   "menu_img": "cracked-roof-surface-before-repair.webp"
+  },
+  {
+   "n": "Roof Leakage Repair",
+   "slug": "roof-leakage-repair",
+   "cat": "Repair",
+   "sys": "Our Roof Leakage Repair System",
+   "probs": [
+    {
+     "t": "Drips during rain",
+     "d": "Water dripping from ceiling or fans."
+    },
+    {
+     "t": "Ceiling stains",
+     "d": "Brown water stains on the ceiling."
+    },
+    {
+     "t": "Leaks near walls",
+     "d": "Leaks where roof meets wall."
+    },
+    {
+     "t": "Leaks at drains",
+     "d": "Water around roof drains."
+    },
+    {
+     "t": "Leaks around tanks",
+     "d": "Leaks near water tank bases."
+    },
+    {
+     "t": "Recurring leaks",
+     "d": "Leaks that come back every year."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Leak tracing",
+     "d": "Finding the real entry point."
+    },
+    {
+     "t": "Repair",
+     "d": "Fixing cracks, joints, drains or tank bases."
+    },
+    {
+     "t": "Reseal",
+     "d": "Waterproofing the repaired area."
+    },
+    {
+     "t": "Water test",
+     "d": "Testing before handover."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "Finds the real cause",
+    "Fast repair before rains",
+    "Tested before handover",
+    "Warranty on the work"
+   ],
+   "faq": [
+    {
+     "q": "Why does my leak keep coming back?",
+     "a": "Usually because the real entry point was never fixed."
+    },
+    {
+     "q": "Can you come during rain?",
+     "a": "For emergencies we do temporary repairs, then permanent work when dry."
+    },
+    {
+     "q": "Do I need full waterproofing?",
+     "a": "Not always. Sometimes a targeted repair is enough."
+    },
+    {
+     "q": "How fast can you come?",
+     "a": "Message on WhatsApp and we arrange a visit."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "Depends on the cause. We quote after tracing."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Leaks travel",
+     "d": "Water moves along the slab before dripping."
+    },
+    {
+     "t": "Common entry points",
+     "d": "Cracks, joints, drains, parapets and tank bases."
+    },
+    {
+     "t": "Fix before monsoon",
+     "d": "Book repairs before the rain."
+    }
+   ],
+   "imgs": [
+    "roof-seepage-work-photo-2.webp",
+    "roof-seepage-work-photo-3.webp",
+    "roof-seepage-work-photo-4.webp"
+   ],
+   "gal": [
+    "team-applying-roof-leakage-repair-coating-2.webp",
+    "roof-leakage-repair-work-photo-2.webp",
+    "roof-leakage-repair-work-photo-3.webp",
+    "grey-base-coat-going-down-on-a-roof.webp",
+    "ceiling-leakage-repair-project-in-karachi.webp",
+    "ceiling-leakage-repair-work-photo-2.webp",
+    "ceiling-leakage-repair-work-photo-3.webp",
+    "ceiling-leakage-repair-work-photo-4.webp",
+    "rain-water-leakage-project-in-karachi.webp",
+    "rain-water-leakage-work-photo-2.webp",
+    "rain-water-leakage-work-photo-3.webp",
+    "rain-water-leakage-work-photo-4.webp"
+   ],
+   "card": "team-applying-roof-leakage-repair-coating-2.webp",
+   "card_alt": "Team applying roof leakage repair coating",
+   "d": "We trace where the water gets in, repair the damaged area and reseal the roof so the leak does not come back next monsoon.",
+   "menu_img": "team-applying-roof-leakage-repair-coating-2.webp"
+  },
+  {
+   "n": "Basement Leakage Repair",
+   "slug": "basement-leakage-repair",
+   "cat": "Waterproofing",
+   "sys": "Our Basement Waterproofing System",
+   "probs": [
+    {
+     "t": "Wet basement walls",
+     "d": "Damp or dripping walls."
+    },
+    {
+     "t": "Water on the floor",
+     "d": "Water collecting on the floor."
+    },
+    {
+     "t": "Leaking joints",
+     "d": "Leaks at wall-floor joints."
+    },
+    {
+     "t": "Damp smell",
+     "d": "Musty smell and mould."
+    },
+    {
+     "t": "Lift pit water",
+     "d": "Water in lift pits."
+    },
+    {
+     "t": "Salt marks",
+     "d": "White salts on walls."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Find entry points",
+     "d": "Checking walls, floor and joints."
+    },
+    {
+     "t": "Seal leaks",
+     "d": "Plugging active leaks."
+    },
+    {
+     "t": "Waterproof coating",
+     "d": "Cementitious coating on walls and floor."
+    },
+    {
+     "t": "Protection",
+     "d": "Finish suited to the use."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Parking basements",
+     "d": "Basement car parks."
+    }
+   ],
+   "ben": [
+    "Keeps basements dry",
+    "Protects foundations",
+    "Usable storage space",
+    "Resists water pressure"
+   ],
+   "faq": [
+    {
+     "q": "Can you fix it from inside?",
+     "a": "Yes, we use systems that work from inside."
+    },
+    {
+     "q": "What about active leaks?",
+     "a": "We plug them before coating."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "Depends on size."
+    },
+    {
+     "q": "Do you do lift pits?",
+     "a": "Yes."
+    },
+    {
+     "q": "Price?",
+     "a": "After survey."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why basements leak",
+     "d": "Water pressure from soil."
+    },
+    {
+     "t": "Inside vs outside",
+     "d": "New buildings can be treated outside; existing from inside."
+    },
+    {
+     "t": "Keep it dry",
+     "d": "Ventilate and fix leaks early."
+    }
+   ],
+   "imgs": [
+    "basement-waterproofing-project-in-karachi.webp",
+    "basement-waterproofing-work-photo-2.webp",
+    "basement-waterproofing-work-photo-3.webp"
+   ],
+   "gal": [
+    "basement-walls-coated-with-waterproofing.webp",
+    "water-tank-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-3.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing.webp",
+    "underground-water-tank-waterproofing-project-in-karachi.webp",
+    "underground-water-tank-waterproofing-work-photo-2.webp",
+    "basement-waterproofing-project-in-karachi.webp",
+    "basement-waterproofing-work-photo-2.webp",
+    "basement-waterproofing-work-photo-3.webp"
+   ],
+   "card": "basement-walls-coated-with-waterproofing.webp",
+   "card_alt": "Basement walls coated with waterproofing",
+   "d": "Basement walls and floors are sealed against groundwater and seepage with cementitious coatings and membranes.",
+   "menu_img": "basement-walls-coated-with-waterproofing.webp"
+  },
+  {
+   "n": "Swimming Pool Leakage Repair",
+   "slug": "swimming-pool-leakage-repair",
+   "cat": "Waterproofing",
+   "sys": "Our Pool Waterproofing System",
+   "probs": [
+    {
+     "t": "Water level dropping",
+     "d": "Losing water faster than evaporation."
+    },
+    {
+     "t": "Wet ground around pool",
+     "d": "Damp soil or walls nearby."
+    },
+    {
+     "t": "Cracked shell",
+     "d": "Cracks in the pool walls or floor."
+    },
+    {
+     "t": "Tile joint leaks",
+     "d": "Leaks at tile joints."
+    },
+    {
+     "t": "Fitting leaks",
+     "d": "Leaks at lights and inlets."
+    },
+    {
+     "t": "Balance tank leaks",
+     "d": "Leaks in the balance tank."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Drain and inspect",
+     "d": "Emptying and checking the shell."
+    },
+    {
+     "t": "Repair cracks",
+     "d": "Sealing cracks and fittings."
+    },
+    {
+     "t": "Waterproof coating",
+     "d": "Coating suited to submerged use."
+    },
+    {
+     "t": "Finish",
+     "d": "Tiles or paint."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Hotels and clubs",
+     "d": "Commercial pools."
+    },
+    {
+     "t": "Fountains",
+     "d": "Water features."
+    }
+   ],
+   "ben": [
+    "Stops water loss",
+    "Protects the structure",
+    "Ready for tiles or paint",
+    "Saves chemicals"
+   ],
+   "faq": [
+    {
+     "q": "How do I know my pool leaks?",
+     "a": "Do a bucket test; we can help."
+    },
+    {
+     "q": "Must the pool be emptied?",
+     "a": "Usually yes."
+    },
+    {
+     "q": "How long?",
+     "a": "Depends on size and curing."
+    },
+    {
+     "q": "Do you re-tile?",
+     "a": "We can arrange it."
+    },
+    {
+     "q": "Price?",
+     "a": "After inspection."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Evaporation or leak?",
+     "d": "A bucket test tells."
+    },
+    {
+     "t": "Common leak points",
+     "d": "Cracks, joints and fittings."
+    },
+    {
+     "t": "Maintain it",
+     "d": "Check joints yearly."
+    }
+   ],
+   "imgs": [
+    "swimming-pool-steps-after-leakage-repair.webp",
+    "swimming-pool-steps-after-waterproofing.webp",
+    "pool-deck-waterproofing-coat.webp"
+   ],
+   "gal": [
+    "swimming-pool-waterproofed-in-blue.webp",
+    "swimming-pool-leakage-repair-work-photo-2.webp",
+    "swimming-pool-leakage-repair-work-photo-3.webp",
+    "pool-shell-after-waterproofing.webp",
+    "swimming-pool-waterproofing-project-in-karachi.webp",
+    "swimming-pool-waterproofing-work-photo-2.webp",
+    "swimming-pool-waterproofing-work-photo-3.webp",
+    "swimming-pool-waterproofing-work-photo-4.webp",
+    "swimming-pool-steps-after-leakage-repair.webp",
+    "swimming-pool-steps-after-waterproofing.webp",
+    "pool-deck-waterproofing-coat.webp"
+   ],
+   "card": "swimming-pool-waterproofed-in-blue.webp",
+   "card_alt": "Swimming pool steps after leakage repair",
+   "d": "Pools that lose water are sealed from inside with waterproof coatings, ready for tiles or paint.",
+   "menu_img": "swimming-pool-waterproofed-in-blue.webp"
+  },
+  {
+   "n": "Roof Repair and Maintenance",
+   "slug": "roof-repair-and-maintenance",
+   "cat": "Repair",
+   "sys": "Our Roof Maintenance Plan",
+   "probs": [
+    {
+     "t": "Blocked drains",
+     "d": "Drains clogged with debris."
+    },
+    {
+     "t": "Worn coating",
+     "d": "Old coating wearing thin."
+    },
+    {
+     "t": "Loose tiles",
+     "d": "Broken or loose roof tiles."
+    },
+    {
+     "t": "Small cracks",
+     "d": "New cracks forming."
+    },
+    {
+     "t": "Damaged parapets",
+     "d": "Cracked parapet walls."
+    },
+    {
+     "t": "Old repairs failing",
+     "d": "Patch repairs coming apart."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Inspection",
+     "d": "A full roof check with photos."
+    },
+    {
+     "t": "Cleaning",
+     "d": "Clearing drains and debris."
+    },
+    {
+     "t": "Repairs",
+     "d": "Fixing cracks, joints and coating."
+    },
+    {
+     "t": "Report",
+     "d": "A short report and next steps."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "Catches problems early",
+    "Extends roof life",
+    "Yearly or seasonal visits",
+    "Photo report"
+   ],
+   "faq": [
+    {
+     "q": "How often should a roof be checked?",
+     "a": "At least once a year, before the monsoon."
+    },
+    {
+     "q": "What does a visit include?",
+     "a": "Inspection, cleaning and small repairs."
+    },
+    {
+     "q": "Do you offer contracts?",
+     "a": "Yes, yearly plans."
+    },
+    {
+     "q": "Is it worth it?",
+     "a": "It costs far less than fixing leaks."
+    },
+    {
+     "q": "Price?",
+     "a": "Depends on size."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why maintain",
+     "d": "Small fixes stop big repairs."
+    },
+    {
+     "t": "What we check",
+     "d": "Drains, cracks, joints, coating."
+    },
+    {
+     "t": "When",
+     "d": "Before monsoon and after summer."
+    }
+   ],
+   "imgs": [
+    "roof-drain-repair-work-photo-4.webp",
+    "paragon-chemical-services-project-photo-5.webp",
+    "old-roof-layer-removed-during-roof-repair-2.webp"
+   ],
+   "gal": [
+    "old-roof-layer-removed-during-roof-repair.webp",
+    "roof-repair-work-photo-2.webp",
+    "roof-repair-work-photo-3.webp",
+    "roof-repair-work-photo-4.webp",
+    "roofing-maintenance-services-project-in-karachi.webp",
+    "roofing-maintenance-services-work-photo-2.webp",
+    "roofing-maintenance-services-work-photo-3.webp",
+    "roofing-maintenance-services-work-photo-4.webp",
+    "roof-inspection-project-in-karachi.webp",
+    "roof-inspection-work-photo-2.webp",
+    "roof-inspection-work-photo-3.webp",
+    "roof-inspection-work-photo-4.webp"
+   ],
+   "card": "old-roof-layer-removed-during-roof-repair.webp",
+   "card_alt": "Old roof layer removed during roof repair",
+   "d": "Regular checks and repairs that keep your roof sound: clearing drains, fixing damaged areas and renewing tired coatings.",
+   "menu_img": "old-roof-layer-removed-during-roof-repair.webp"
+  },
+  {
+   "n": "Metal Roof Repair",
+   "slug": "metal-roof-repair",
+   "cat": "Commercial",
+   "sys": "Our Metal Roof Repair System",
+   "probs": [
+    {
+     "t": "Rust",
+     "d": "Rust on sheets and bolts."
+    },
+    {
+     "t": "Leaking laps",
+     "d": "Leaks where sheets overlap."
+    },
+    {
+     "t": "Loose bolts",
+     "d": "Leaks around fixings."
+    },
+    {
+     "t": "Hot sheds",
+     "d": "Heat through thin sheets."
+    },
+    {
+     "t": "Gutter leaks",
+     "d": "Leaking gutters."
+    },
+    {
+     "t": "Noise",
+     "d": "Rain noise on bare metal."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Rust treatment",
+     "d": "Removing and treating rust."
+    },
+    {
+     "t": "Seal fixings",
+     "d": "Sealing bolts and laps."
+    },
+    {
+     "t": "Primer",
+     "d": "Metal primer."
+    },
+    {
+     "t": "Reflective coating",
+     "d": "Waterproof, reflective top coat."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    },
+    {
+     "t": "Sheds and godowns",
+     "d": "Storage sheds."
+    }
+   ],
+   "ben": [
+    "Treats rust",
+    "Stops leaks",
+    "Cooler sheds",
+    "Longer roof life"
+   ],
+   "faq": [
+    {
+     "q": "Can rusty sheets be saved?",
+     "a": "Often, if not rusted through."
+    },
+    {
+     "q": "Does coating reduce heat?",
+     "a": "Yes, reflective coatings help."
+    },
+    {
+     "q": "Asbestos too?",
+     "a": "Yes."
+    },
+    {
+     "q": "How long?",
+     "a": "Depends on size."
+    },
+    {
+     "q": "Price?",
+     "a": "Per sq ft."
+    }
+   ],
+   "guide": [
+    {
+     "t": "Why metal roofs leak",
+     "d": "Laps, bolts and rust."
+    },
+    {
+     "t": "Coat early",
+     "d": "Before rust goes through."
+    },
+    {
+     "t": "Add reflectivity",
+     "d": "Cooler interiors."
+    }
+   ],
+   "imgs": [
+    "asbestos-roof-waterproofing-work-photo-2.webp",
+    "coated-metal-sheet-roof-on-a-commercial-building.webp",
+    "asbestos-sheet-roof-coating.webp"
+   ],
+   "gal": [
+    "coated-metal-sheet-roof.webp",
+    "metal-roof-repair-work-photo-2.webp",
+    "metal-sheet-roof-coated-white.webp",
+    "metal-roof-repair-work-photo-4.webp",
+    "metal-roof-maintenance-project-in-karachi.webp",
+    "metal-roof-maintenance-work-photo-2.webp",
+    "metal-roof-maintenance-work-photo-3.webp",
+    "metal-roof-maintenance-work-photo-4.webp",
+    "roof-sheet-coating-project-in-karachi.webp",
+    "roof-sheet-coating-work-photo-2.webp",
+    "roof-sheet-coating-work-photo-3.webp",
+    "roof-sheet-coating-work-photo-4.webp"
+   ],
+   "card": "coated-metal-sheet-roof.webp",
+   "card_alt": "Coated metal sheet roof",
+   "d": "Rust treatment, leak sealing and protective coating for G.I. and metal sheet roofs on homes, sheds and factories.",
+   "menu_img": "coated-metal-sheet-roof.webp"
+  },
+  {
+   "n": "Bitumen Membrane Waterproofing",
+   "slug": "bitumen-membrane-waterproofing",
+   "cat": "Waterproofing",
+   "sys": "Our Membrane System",
+   "probs": [
+    {
+     "t": "Flat roof leaks",
+     "d": "Leaks on large flat roofs."
+    },
+    {
+     "t": "Ponding",
+     "d": "Standing water."
+    },
+    {
+     "t": "Foot traffic",
+     "d": "Roofs people walk on."
+    },
+    {
+     "t": "Old membrane failing",
+     "d": "Peeling old membranes."
+    },
+    {
+     "t": "Edge leaks",
+     "d": "Leaks at parapets."
+    },
+    {
+     "t": "Cracking surface",
+     "d": "Cracked roof surface."
+    }
+   ],
+   "layers": [
+    {
+     "t": "Preparation",
+     "d": "Cleaning and repair."
+    },
+    {
+     "t": "Primer",
+     "d": "Bitumen primer."
+    },
+    {
+     "t": "Membrane",
+     "d": "Torch-applied sheets with sealed laps."
+    },
+    {
+     "t": "Protection",
+     "d": "Reflective coating."
+    }
+   ],
+   "apps": [
+    {
+     "t": "Homes and apartments",
+     "d": "Top-floor flats, bungalows and townhouses, finished quickly with as little mess as possible."
+    },
+    {
+     "t": "Offices, banks and shops",
+     "d": "Work planned around your opening hours, with clean edges and a neat finish."
+    },
+    {
+     "t": "Factories and warehouses",
+     "d": "Large areas handled by bigger crews, in phases, so your operations keep running."
+    }
+   ],
+   "ben": [
+    "Thick, tough layer",
+    "Handles ponding",
+    "Walkable",
+    "Long life"
+   ],
+   "faq": [
+    {
+     "q": "Membrane or coating?",
+     "a": "Depends on the roof."
+    },
+    {
+     "q": "Is torching safe?",
+     "a": "Done by trained crews."
+    },
+    {
+     "q": "How long?",
+     "a": "Many years with care."
+    },
+    {
+     "q": "Can it be coated white?",
+     "a": "Yes."
+    },
+    {
+     "q": "Price?",
+     "a": "Per sq ft."
+    }
+   ],
+   "guide": [
+    {
+     "t": "What it is",
+     "d": "Bitumen sheets."
+    },
+    {
+     "t": "Laps matter",
+     "d": "Sealing laps is key."
+    },
+    {
+     "t": "Protect it",
+     "d": "A top coat helps."
+    }
+   ],
+   "imgs": [
+    "bitumen-membrane-waterproofing-being-torched-onto-a-roof.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing-4.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing-2.webp"
+   ],
+   "gal": [
+    "bitumen-membrane-torched-onto-a-roof.webp",
+    "bitumen-membrane-waterproofing-work-photo-2.webp",
+    "membrane-fabric-laid-on-a-roof.webp",
+    "bitumen-membrane-waterproofing-work-photo-4.webp",
+    "torch-on-membrane-project-in-karachi.webp",
+    "torch-on-membrane-work-photo-2.webp",
+    "torch-on-membrane-work-photo-3.webp",
+    "torch-on-membrane-work-photo-4.webp",
+    "large-white-membrane-roof.webp",
+    "waterproofing-membrane-sheet-work-photo-2.webp",
+    "waterproofing-membrane-sheet-work-photo-3.webp",
+    "waterproofing-membrane-sheet-work-photo-4.webp"
+   ],
+   "card": "bitumen-membrane-torched-onto-a-roof.webp",
+   "card_alt": "Bitumen membrane torched onto a roof",
+   "d": "Torch-applied bitumen membrane sheets that form a thick, durable waterproof layer on flat roofs.",
+   "menu_img": "bitumen-membrane-torched-onto-a-roof.webp"
+  }
+ ],
+ "pages": [
+  {
+   "si": 0,
+   "v": -1,
+   "n": "Roof Waterproofing",
+   "kw": "roof waterproofing",
+   "h1": "Roof Waterproofing in Karachi and Across Pakistan",
+   "lead": "Stop roof leaks for good with a seamless waterproof layer, applied by trained teams and backed by a written warranty.",
+   "intro": [
+    "Paragon Chemical Services is a roof waterproofing specialist for homes, commercial buildings and industrial sites. We protect RCC slabs, pre-cast roofs, tiled roofs and metal sheets with coatings and membranes chosen for your roof, your budget and the local weather.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Stops leaks and seepage at the source",
+    "Protects the steel and concrete in your slab",
+    "3-year warranty on the work",
+    "Free site inspection"
+   ],
+   "img": "roof-waterproofing-membrane-applied-on-a-flat-roof.webp",
+   "ims": [
+    "roof-waterproofing-membrane-applied-on-a-flat-roof.webp",
+    "roof-waterproofing-work-photo-2.webp",
+    "finished-white-roof-coating.webp",
+    "roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/"
+  },
+  {
+   "si": 0,
+   "v": 0,
+   "n": "Concrete Roof Waterproofing",
+   "kw": "concrete roof waterproofing",
+   "h1": "Concrete Roof Waterproofing for RCC Slabs",
+   "lead": "Waterproofing made for concrete and RCC roofs, from new slabs to 30-year-old buildings.",
+   "intro": [
+    "Concrete roofs crack as they age and as they heat and cool every day. We seal those cracks first, then add a flexible waterproof layer that bonds to concrete and moves with it, so water stays out of the slab and away from the steel inside.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "RCC and pre-cast slabs",
+    "Crack sealing before coating",
+    "Bonds directly to concrete",
+    "Protects the steel inside"
+   ],
+   "img": "concrete-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "concrete-roof-waterproofing-project-in-karachi.webp",
+    "concrete-roof-waterproofing-work-photo-2.webp",
+    "concrete-roof-waterproofing-work-photo-3.webp",
+    "concrete-roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/concrete-roof-waterproofing/"
+  },
+  {
+   "si": 0,
+   "v": 1,
+   "n": "Flat Roof Waterproofing",
+   "kw": "flat roof waterproofing",
+   "h1": "Flat Roof Waterproofing That Handles Standing Water",
+   "lead": "Flat roofs hold water. We correct slopes, clear drains and seal the surface so ponding stops causing leaks.",
+   "intro": [
+    "A flat roof is only as good as its drainage. We find the low spots where water ponds, correct slopes where needed, open up blocked drains and then apply a waterproof system that can handle water sitting on it after heavy rain.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Slope and drain correction",
+    "Ponding-resistant systems",
+    "Treated around tanks and pipes",
+    "Walkable finish options"
+   ],
+   "img": "flat-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "flat-roof-waterproofing-project-in-karachi.webp",
+    "flat-roof-waterproofing-work-photo-2.webp",
+    "flat-roof-waterproofing-work-photo-3.webp",
+    "flat-roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/flat-roof-waterproofing/"
+  },
+  {
+   "si": 0,
+   "v": 2,
+   "n": "Terrace Waterproofing",
+   "kw": "terrace waterproofing",
+   "h1": "Terrace and Balcony Waterproofing",
+   "lead": "Keep the room under your terrace or balcony dry, with or without new tiles on top.",
+   "intro": [
+    "Terraces and balconies sit directly over living space, so even a small leak shows on the ceiling below. We treat the slab, the edges and the door thresholds, and we can finish with a coating you walk on or a layer ready for new tiles.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Terraces and balconies",
+    "Door threshold detailing",
+    "Tile-ready or walkable finish",
+    "Fast, clean work at home"
+   ],
+   "img": "terrace-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "terrace-waterproofing-project-in-karachi.webp",
+    "terrace-waterproofing-work-photo-2.webp",
+    "terrace-waterproofing-work-photo-3.webp",
+    "terrace-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/terrace-waterproofing/"
+  },
+  {
+   "si": 0,
+   "v": 3,
+   "n": "Roof Waterproofing Coating",
+   "kw": "roof waterproofing paint",
+   "h1": "Roof Waterproofing Paint and Coating",
+   "lead": "A brush or roller-applied waterproof coating that seals the roof and can keep it cooler too.",
+   "intro": [
+    "Roof waterproofing paint is a liquid coating that dries into a rubber-like skin. It is fast to apply, has no joints and reaches around pipes and corners easily. In white, it also reflects sunlight and lowers the heat coming through the roof.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Seamless, no joints",
+    "White heat-reflective option",
+    "Applied by roller or brush",
+    "Good for roofs with many pipes"
+   ],
+   "img": "roof-waterproofing-paint-project-in-karachi.webp",
+   "ims": [
+    "roof-waterproofing-paint-project-in-karachi.webp",
+    "roof-waterproofing-paint-work-photo-2.webp",
+    "roof-waterproofing-paint-work-photo-3.webp",
+    "roof-waterproofing-paint-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/roof-waterproofing-coating/"
+  },
+  {
+   "si": 0,
+   "v": 4,
+   "n": "Roof Waterproofing Chemical",
+   "kw": "roof waterproofing chemical",
+   "h1": "Roof Waterproofing Chemical Treatment",
+   "lead": "The right waterproofing chemical for your roof, applied by trained teams instead of guesswork.",
+   "intro": [
+    "Not every waterproofing chemical suits every roof. We choose between acrylic, polyurethane, cementitious and bitumen-based products based on the roof surface, its condition and how it is used, then apply it to the right thickness so it actually performs.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Acrylic, PU and cementitious options",
+    "Chosen for your roof surface",
+    "Applied to the right thickness",
+    "Supplied and applied by us"
+   ],
+   "img": "roof-waterproofing-chemical-project-in-karachi.webp",
+   "ims": [
+    "roof-waterproofing-chemical-project-in-karachi.webp",
+    "roof-waterproofing-chemical-work-photo-2.webp",
+    "roof-waterproofing-chemical-work-photo-3.webp",
+    "roof-waterproofing-chemical-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/roof-waterproofing-chemical/"
+  },
+  {
+   "si": 0,
+   "v": 5,
+   "n": "Commercial Roof Waterproofing",
+   "kw": "commercial roof waterproofing",
+   "h1": "Commercial Roof Waterproofing for Offices and Plazas",
+   "lead": "Roof waterproofing for offices, banks, plazas, schools and hospitals, planned around your working hours.",
+   "intro": [
+    "Commercial roofs carry AC units, water tanks, cables and foot traffic. We plan the work in sections, protect equipment and finish around every base and pipe, so the building stays open and the roof stays dry.",
+    "A waterproof roof does more than stop drips. It keeps water away from the steel inside your slab, stops plaster from peeling and protects everything in the rooms below. Every job starts with a free inspection, so you know the real cause and the full cost before any work begins."
+   ],
+   "focus": [
+    "Work in phases and after hours",
+    "Details around AC units and tanks",
+    "Documented handover",
+    "Maintenance plans available"
+   ],
+   "img": "commercial-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "commercial-roof-waterproofing-project-in-karachi.webp",
+    "waterproofed-roof-under-solar-panels.webp",
+    "commercial-roof-waterproofing-work-photo-3.webp",
+    "coating-a-roof-walkway-between-solar-panels.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-waterproofing/commercial-roof-waterproofing/"
+  },
+  {
+   "si": 1,
+   "v": -1,
+   "n": "Roof Heat Proofing",
+   "kw": "roof heat proofing",
+   "h1": "Roof Heat Proofing in Karachi and Across Pakistan",
+   "lead": "Cool your top floor with a white heat-reflective coating that keeps sunlight out of the slab and lowers cooling bills.",
+   "intro": [
+    "Paragon Chemical Services applies roof heat proofing on homes, offices, factories and warehouses. A light, reflective coating bounces sunlight off the roof before it heats the slab, so less heat reaches the rooms below and the air conditioning works less.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "Cooler top-floor rooms",
+    "Lower cooling bills in summer",
+    "For RCC, G.I. and asbestos roofs",
+    "Free site inspection"
+   ],
+   "img": "white-heat-proofing-coating-on-a-roof.webp",
+   "ims": [
+    "white-heat-proofing-coating-on-a-roof.webp",
+    "roof-heat-proofing-work-photo-2.webp",
+    "roof-heat-proofing-work-photo-3.webp",
+    "applicator-brushing-white-roof-coating.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/"
+  },
+  {
+   "si": 1,
+   "v": 0,
+   "n": "Roof Heat Insulation",
+   "kw": "roof heat insulation",
+   "h1": "Roof Heat Insulation for Very Hot Roofs",
+   "lead": "Add an insulating layer that slows heat moving through your roof, for the hottest top floors and sheds.",
+   "intro": [
+    "Insulation adds a layer that heat finds hard to pass through. Combined with a reflective top coat, it gives the biggest drop in heat for top-floor rooms and sheds that bake all summer.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "Insulating layer plus reflective coat",
+    "For RCC roofs and sheds",
+    "Biggest drop in heat",
+    "Quote after site visit"
+   ],
+   "img": "roof-heat-insulation-project-in-karachi.webp",
+   "ims": [
+    "roof-heat-insulation-project-in-karachi.webp",
+    "roof-heat-insulation-work-photo-2.webp",
+    "roof-heat-insulation-work-photo-3.webp",
+    "roof-heat-insulation-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/roof-heat-insulation/"
+  },
+  {
+   "si": 1,
+   "v": 1,
+   "n": "Heat Reflective Roof Coating",
+   "kw": "heat reflective coating",
+   "h1": "Heat Reflective Roof Coating",
+   "lead": "A bright white coating that reflects sunlight off the roof before it can heat the slab.",
+   "intro": [
+    "Heat reflective coatings use white pigments that bounce much of the sun's energy back into the sky. Applied in two coats, they keep the roof surface far cooler than bare concrete.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "Bright white finish",
+    "Two-coat application",
+    "Also seals hairline cracks",
+    "Low maintenance"
+   ],
+   "img": "heat-reflective-coating-project-in-karachi.webp",
+   "ims": [
+    "heat-reflective-coating-project-in-karachi.webp",
+    "heat-reflective-coating-work-photo-2.webp",
+    "heat-reflective-coating-work-photo-3.webp",
+    "heat-reflective-coating-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/heat-reflective-roof-coating/"
+  },
+  {
+   "si": 1,
+   "v": 2,
+   "n": "Roof Cooling Paint",
+   "kw": "roof cooling paint",
+   "h1": "Roof Cooling Paint for Homes",
+   "lead": "A simple, affordable way to make the top floor of your home cooler this summer.",
+   "intro": [
+    "Roof cooling paint is the quickest way to cut heat at home. We clean the roof, seal cracks and apply a white cooling paint that also protects the roof from rain.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "Quick home job",
+    "Affordable option",
+    "Also protects from rain",
+    "Done in one or two days"
+   ],
+   "img": "applicator-coating-a-roof-between-columns.webp",
+   "ims": [
+    "applicator-coating-a-roof-between-columns.webp",
+    "roof-cooling-paint-work-photo-2.webp",
+    "roof-cooling-paint-work-photo-3.webp",
+    "roof-cooling-paint-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/roof-cooling-paint/"
+  },
+  {
+   "si": 1,
+   "v": 3,
+   "n": "Wall Heat Proofing",
+   "kw": "wall heat proofing",
+   "h1": "Wall Heat Proofing for Sun-Facing Walls",
+   "lead": "Cool down rooms behind west and south-facing walls that heat up every afternoon.",
+   "intro": [
+    "Walls that face the afternoon sun can make a room as hot as the top floor. A reflective exterior coating keeps those walls cooler and also protects them from rain.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "West and south-facing walls",
+    "Reflective exterior coating",
+    "Also waterproofs the wall",
+    "Choice of light colours"
+   ],
+   "img": "wall-heat-proofing-project-in-karachi.webp",
+   "ims": [
+    "wall-heat-proofing-project-in-karachi.webp",
+    "wall-heat-proofing-work-photo-2.webp",
+    "wall-heat-proofing-work-photo-3.webp",
+    "wall-heat-proofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/wall-heat-proofing/"
+  },
+  {
+   "si": 1,
+   "v": 4,
+   "n": "Wall Heat Insulation",
+   "kw": "wall heat insulation",
+   "h1": "Wall Heat Insulation",
+   "lead": "Insulate hot walls to keep rooms cooler and reduce AC use.",
+   "intro": [
+    "For rooms where a coating is not enough, wall insulation slows heat passing through the wall. We advise on the right option after checking the wall.",
+    "Heat proofing works on RCC roofs, G.I. and metal sheets and asbestos sheets. Many of the coatings we use are also waterproof, so one job can handle both summer heat and small roof leaks."
+   ],
+   "focus": [
+    "For very hot rooms",
+    "Inside or outside options",
+    "Pairs with reflective coating",
+    "Advice after site visit"
+   ],
+   "img": "wall-heat-insulation-project-in-karachi.webp",
+   "ims": [
+    "wall-heat-insulation-project-in-karachi.webp",
+    "wall-heat-insulation-work-photo-2.webp",
+    "wall-heat-insulation-work-photo-3.webp",
+    "wall-heat-insulation-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-heat-proofing/wall-heat-insulation/"
+  },
+  {
+   "si": 2,
+   "v": -1,
+   "n": "Water Tank Waterproofing",
+   "kw": "water tank waterproofing",
+   "h1": "Water Tank Waterproofing in Karachi and Across Pakistan",
+   "lead": "Stop water loss and seepage from overhead and underground tanks with coatings meant for drinking water.",
+   "intro": [
+    "Paragon Chemical Services waterproofs overhead and underground water tanks for homes, buildings and factories. Leaking tanks waste water you have paid for and push damp into the walls around them.",
+    "We empty and clean the tank, repair cracks and joints, then line it with a waterproof coating intended for drinking water. The result is a smooth, easy-to-clean surface that holds water."
+   ],
+   "focus": [
+    "Stops water loss and seepage",
+    "Safe for drinking water",
+    "Smooth, easy-to-clean finish",
+    "Free site inspection"
+   ],
+   "img": "inside-of-a-water-tank-after-waterproofing-2.webp",
+   "ims": [
+    "inside-of-a-water-tank-after-waterproofing-2.webp",
+    "water-tank-waterproofing-work-photo-2.webp",
+    "applicator-coating-inside-a-water-tank.webp",
+    "water-tank-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/water-tank-waterproofing/"
+  },
+  {
+   "si": 2,
+   "v": 0,
+   "n": "Overhead Water Tank Waterproofing",
+   "kw": "overhead water tank waterproofing",
+   "h1": "Overhead Water Tank Waterproofing",
+   "lead": "Seal leaking roof tanks before they damage the roof and walls below.",
+   "intro": [
+    "Overhead tanks sit on your roof, so a leak there soaks the slab and walls under it. We line the tank inside and seal the base and outlets.",
+    "We empty and clean the tank, repair cracks and joints, then line it with a waterproof coating intended for drinking water. The result is a smooth, easy-to-clean surface that holds water."
+   ],
+   "focus": [
+    "Roof tanks",
+    "Seals base and outlets",
+    "Protects the roof below",
+    "Inside lining"
+   ],
+   "img": "overhead-water-tank-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "overhead-water-tank-waterproofing-project-in-karachi.webp",
+    "overhead-water-tank-waterproofing-work-photo-2.webp",
+    "water-tank-top-waterproofing.webp",
+    "overhead-water-tank-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/water-tank-waterproofing/overhead-water-tank-waterproofing/"
+  },
+  {
+   "si": 2,
+   "v": 1,
+   "n": "Underground Water Tank Waterproofing",
+   "kw": "underground water tank waterproofing",
+   "h1": "Underground Water Tank Waterproofing",
+   "lead": "Keep clean water in and dirty groundwater out of your underground tank.",
+   "intro": [
+    "Underground tanks can leak in both directions. We seal walls, floors and joints so clean water stays in and groundwater stays out.",
+    "We empty and clean the tank, repair cracks and joints, then line it with a waterproof coating intended for drinking water. The result is a smooth, easy-to-clean surface that holds water."
+   ],
+   "focus": [
+    "Sumps and underground tanks",
+    "Seals against groundwater",
+    "Wall and floor joints",
+    "Inside lining"
+   ],
+   "img": "underground-water-tank-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "underground-water-tank-waterproofing-project-in-karachi.webp",
+    "underground-water-tank-waterproofing-work-photo-2.webp",
+    "underground-water-tank-waterproofing-work-photo-3.webp",
+    "inside-of-a-water-tank-after-waterproofing.webp"
+   ],
+   "stock": false,
+   "url": "/services/water-tank-waterproofing/underground-water-tank-waterproofing/"
+  },
+  {
+   "si": 2,
+   "v": 2,
+   "n": "Water Tank Leakage Repair",
+   "kw": "water tank leakage repair",
+   "h1": "Water Tank Leakage Repair",
+   "lead": "Find and fix the exact point your tank is leaking from.",
+   "intro": [
+    "Sometimes a tank only needs a targeted repair. We find the leak, whether at a crack, joint or pipe entry, and repair it properly.",
+    "We empty and clean the tank, repair cracks and joints, then line it with a waterproof coating intended for drinking water. The result is a smooth, easy-to-clean surface that holds water."
+   ],
+   "focus": [
+    "Leak tracing",
+    "Crack and pipe entry repair",
+    "Faster than full lining",
+    "Free assessment"
+   ],
+   "img": "membrane-roof-beside-water-tanks.webp",
+   "ims": [
+    "membrane-roof-beside-water-tanks.webp",
+    "water-tank-leakage-repair-work-photo-2.webp",
+    "inside-of-a-water-tank-after-waterproofing-2.webp",
+    "water-tank-waterproofing-work-photo-2.webp"
+   ],
+   "stock": false,
+   "url": "/services/water-tank-waterproofing/water-tank-leakage-repair/"
+  },
+  {
+   "si": 2,
+   "v": 3,
+   "n": "Water Tank Coating",
+   "kw": "water tank coating",
+   "h1": "Water Tank Coating for Clean Storage",
+   "lead": "A smooth coating that makes tanks easier to clean and keeps water cleaner.",
+   "intro": [
+    "A coated tank has a smooth surface where dirt and algae find it harder to grow. It is easier to clean and protects the concrete from water.",
+    "We empty and clean the tank, repair cracks and joints, then line it with a waterproof coating intended for drinking water. The result is a smooth, easy-to-clean surface that holds water."
+   ],
+   "focus": [
+    "Smooth, cleanable surface",
+    "Intended for drinking water",
+    "Protects the concrete",
+    "For new and old tanks"
+   ],
+   "img": "applicator-coating-inside-a-water-tank.webp",
+   "ims": [
+    "applicator-coating-inside-a-water-tank.webp",
+    "water-tank-waterproofing-work-photo-4.webp",
+    "inside-of-a-water-tank-after-waterproofing-2.webp",
+    "water-tank-waterproofing-work-photo-2.webp"
+   ],
+   "stock": false,
+   "url": "/services/water-tank-waterproofing/water-tank-coating/"
+  },
+  {
+   "si": 3,
+   "v": -1,
+   "n": "Expansion Joint Repair",
+   "kw": "expansion joint repair",
+   "h1": "Expansion Joint Repair in Karachi and Across Pakistan",
+   "lead": "Reseal cracked joints between slabs with flexible sealants that move with the building and keep water out.",
+   "intro": [
+    "Expansion joints let a building move as it heats, cools and settles. When the filler in those joints cracks or falls out, water runs straight through into the floors below.",
+    "Paragon Chemical Services cleans out failed joints, adds a backer rod where needed and reseals them with a flexible sealant that stretches and squeezes with the building."
+   ],
+   "focus": [
+    "Flexible, long-lasting seal",
+    "Stops leaks along joints",
+    "For roofs, parking decks and buildings",
+    "Free site inspection"
+   ],
+   "img": "worker-sealing-roof-expansion-joints.webp",
+   "ims": [
+    "worker-sealing-roof-expansion-joints.webp",
+    "expansion-joint-repair-work-photo-2.webp",
+    "roof-joints-marked-out-for-sealing.webp",
+    "expansion-joint-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/expansion-joint-repair/"
+  },
+  {
+   "si": 3,
+   "v": 0,
+   "n": "Expansion Joint Sealant",
+   "kw": "expansion joint sealant",
+   "h1": "Expansion Joint Sealant Application",
+   "lead": "The right flexible sealant, applied at the right depth, so joints stay sealed.",
+   "intro": [
+    "Sealant only works when it is the right type and the right depth. We choose and apply it so it can stretch and squeeze without tearing.",
+    "Paragon Chemical Services cleans out failed joints, adds a backer rod where needed and reseals them with a flexible sealant that stretches and squeezes with the building."
+   ],
+   "focus": [
+    "Flexible sealants",
+    "Correct depth with backer rod",
+    "Neat finish",
+    "Roofs and floors"
+   ],
+   "img": "crack-strips-on-a-roof-before-coating.webp",
+   "ims": [
+    "crack-strips-on-a-roof-before-coating.webp",
+    "expansion-joint-sealant-work-photo-2.webp",
+    "expansion-joint-sealant-work-photo-3.webp",
+    "expansion-joint-sealant-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/expansion-joint-repair/expansion-joint-sealant/"
+  },
+  {
+   "si": 3,
+   "v": 1,
+   "n": "Roof Joint Sealing",
+   "kw": "roof joint sealer",
+   "h1": "Roof Joint Sealer Service",
+   "lead": "Seal joints on your roof where slabs meet, walls rise and pipes pass through.",
+   "intro": [
+    "Roof joints are where most leaks start. We seal slab joints, wall-to-roof joints and pipe entries with flexible sealers.",
+    "Paragon Chemical Services cleans out failed joints, adds a backer rod where needed and reseals them with a flexible sealant that stretches and squeezes with the building."
+   ],
+   "focus": [
+    "Slab and parapet joints",
+    "Pipe entries",
+    "Flexible sealers",
+    "Covered with coating"
+   ],
+   "img": "roof-joint-sealer-project-in-karachi.webp",
+   "ims": [
+    "roof-joint-sealer-project-in-karachi.webp",
+    "roof-joint-sealer-work-photo-2.webp",
+    "roof-joint-sealer-work-photo-3.webp",
+    "roof-joint-sealer-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/expansion-joint-repair/roof-joint-sealing/"
+  },
+  {
+   "si": 3,
+   "v": 2,
+   "n": "Building Expansion Joint Treatment",
+   "kw": "building expansion joint",
+   "h1": "Building Expansion Joint Treatment",
+   "lead": "Seal and cover large joints between building blocks.",
+   "intro": [
+    "Large joints between buildings need sealing and often a cover. We treat both, keeping rain out and letting the buildings move.",
+    "Paragon Chemical Services cleans out failed joints, adds a backer rod where needed and reseals them with a flexible sealant that stretches and squeezes with the building."
+   ],
+   "focus": [
+    "Joints between blocks",
+    "Sealing and covers",
+    "Walls and roofs",
+    "Commercial buildings"
+   ],
+   "img": "building-expansion-joint-project-in-karachi.webp",
+   "ims": [
+    "building-expansion-joint-project-in-karachi.webp",
+    "building-expansion-joint-work-photo-2.webp",
+    "building-expansion-joint-work-photo-3.webp",
+    "building-expansion-joint-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/expansion-joint-repair/building-expansion-joint-treatment/"
+  },
+  {
+   "si": 3,
+   "v": 3,
+   "n": "Parking Deck Joint Repair",
+   "kw": "parking deck waterproofing",
+   "h1": "Parking Deck Joint Repair and Waterproofing",
+   "lead": "Stop water dripping through parking deck joints onto cars below.",
+   "intro": [
+    "Parking decks take traffic, water and oil. We repair joint edges, reseal joints and can coat the deck so water stops reaching the level below.",
+    "Paragon Chemical Services cleans out failed joints, adds a backer rod where needed and reseals them with a flexible sealant that stretches and squeezes with the building."
+   ],
+   "focus": [
+    "Joint edge repair",
+    "Traffic-resistant sealants",
+    "Deck coating option",
+    "Work in sections"
+   ],
+   "img": "worker-sealing-roof-expansion-joints-2.webp",
+   "ims": [
+    "worker-sealing-roof-expansion-joints-2.webp",
+    "membrane-edge-detail-at-a-parapet.webp",
+    "parking-deck-waterproofing-work-photo-3.webp",
+    "worker-sealing-roof-expansion-joints.webp"
+   ],
+   "stock": false,
+   "url": "/services/expansion-joint-repair/parking-deck-joint-repair/"
+  },
+  {
+   "si": 4,
+   "v": -1,
+   "n": "Wall Seepage Control",
+   "kw": "wall seepage",
+   "h1": "Wall Seepage Control and Dampness Treatment",
+   "lead": "Dry out damp walls, stop peeling paint and salt marks, and keep them from coming back.",
+   "intro": [
+    "Wall seepage shows up as damp patches, peeling paint, white salt marks and a musty smell. It can come from rain on the outside wall, a leaking pipe, a bathroom next door or rising damp from the ground.",
+    "Paragon Chemical Services finds the source first, then treats the wall from the right side, so the paint holds and the damp does not return."
+   ],
+   "focus": [
+    "Dry walls that hold paint",
+    "Stops mould and bad smell",
+    "Inside or outside treatment",
+    "Free site inspection"
+   ],
+   "img": "stock-man-painting-a-wall.webp",
+   "ims": [
+    "stock-man-painting-a-wall.webp",
+    "wall-seepage-work-photo-2.webp",
+    "wall-seepage-work-photo-3.webp",
+    "wall-seepage-work-photo-4.webp"
+   ],
+   "stock": true,
+   "url": "/services/wall-seepage-control/"
+  },
+  {
+   "si": 4,
+   "v": 0,
+   "n": "Wall Dampness Treatment",
+   "kw": "dampness treatment",
+   "h1": "Wall Dampness Treatment",
+   "lead": "Get rid of damp walls, salt marks and musty smells for good.",
+   "intro": [
+    "Dampness is water trapped in the wall. We find where it comes from, remove salt-damaged plaster and treat the wall so it can dry out and stay dry.",
+    "Paragon Chemical Services finds the source first, then treats the wall from the right side, so the paint holds and the damp does not return."
+   ],
+   "focus": [
+    "Salt and damp removal",
+    "Source tracing",
+    "Breathable finishes",
+    "Homes and offices"
+   ],
+   "img": "dampness-treatment-project-in-karachi.webp",
+   "ims": [
+    "dampness-treatment-project-in-karachi.webp",
+    "stock-room-under-renovation.webp",
+    "dampness-treatment-work-photo-3.webp",
+    "dampness-treatment-work-photo-4.webp"
+   ],
+   "stock": true,
+   "url": "/services/wall-seepage-control/wall-dampness-treatment/"
+  },
+  {
+   "si": 4,
+   "v": 1,
+   "n": "Rising Damp Treatment",
+   "kw": "rising damp treatment",
+   "h1": "Rising Damp Treatment for Ground Floors",
+   "lead": "Stop ground moisture climbing up the bottom of your walls.",
+   "intro": [
+    "Rising damp marks the lower part of ground-floor walls. We treat the base of the wall to block moisture rising from the ground.",
+    "Paragon Chemical Services finds the source first, then treats the wall from the right side, so the paint holds and the damp does not return."
+   ],
+   "focus": [
+    "Ground-floor walls",
+    "Damp barrier treatment",
+    "Salt-resistant plaster",
+    "Long-lasting results"
+   ],
+   "img": "rising-damp-treatment-project-in-karachi.webp",
+   "ims": [
+    "rising-damp-treatment-project-in-karachi.webp",
+    "rising-damp-treatment-work-photo-2.webp",
+    "rising-damp-treatment-work-photo-3.webp",
+    "damp-wall-being-treated-for-seepage.webp"
+   ],
+   "stock": false,
+   "url": "/services/wall-seepage-control/rising-damp-treatment/"
+  },
+  {
+   "si": 4,
+   "v": 2,
+   "n": "Exterior Wall Waterproofing",
+   "kw": "exterior wall waterproofing",
+   "h1": "Exterior Wall Waterproofing",
+   "lead": "Keep rain out of your outside walls and protect the paint and plaster.",
+   "intro": [
+    "Rain on outside walls soaks into plaster and comes through inside. A clear or coloured waterproof coating outside stops it at the surface.",
+    "Paragon Chemical Services finds the source first, then treats the wall from the right side, so the paint holds and the damp does not return."
+   ],
+   "focus": [
+    "Clear or coloured coatings",
+    "Protects plaster and paint",
+    "Crack filling first",
+    "High-rise work"
+   ],
+   "img": "exterior-wall-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "exterior-wall-waterproofing-project-in-karachi.webp",
+    "exterior-wall-waterproofing-work-photo-2.webp",
+    "exterior-wall-waterproofing-work-photo-3.webp",
+    "stock-man-painting-a-wall.webp"
+   ],
+   "stock": true,
+   "url": "/services/wall-seepage-control/exterior-wall-waterproofing/"
+  },
+  {
+   "si": 4,
+   "v": 3,
+   "n": "Wall Seepage Solution",
+   "kw": "wall seepage solution",
+   "h1": "Wall Seepage Solution for Homes",
+   "lead": "A complete fix for seepage from bathrooms, pipes and neighbouring walls.",
+   "intro": [
+    "When seepage comes from a bathroom, pipe or the house next door, we trace it and treat both the source and the damaged wall.",
+    "Paragon Chemical Services finds the source first, then treats the wall from the right side, so the paint holds and the damp does not return."
+   ],
+   "focus": [
+    "Bathroom and pipe seepage",
+    "Shared walls",
+    "Source plus wall repair",
+    "Clear plan and quote"
+   ],
+   "img": "stock-man-painting-a-wall.webp",
+   "ims": [
+    "stock-man-painting-a-wall.webp",
+    "wall-seepage-work-photo-2.webp",
+    "wall-seepage-work-photo-3.webp",
+    "wall-seepage-work-photo-4.webp"
+   ],
+   "stock": true,
+   "url": "/services/wall-seepage-control/wall-seepage-solution/"
+  },
+  {
+   "si": 5,
+   "v": -1,
+   "n": "Bathroom Leak Repair with Chemical",
+   "kw": "bathroom leak repair",
+   "h1": "Bathroom Leak Repair with Chemical Treatment",
+   "lead": "Seal leaking bathroom floors and joints with chemical treatment, in many cases without breaking tiles.",
+   "intro": [
+    "A leaking bathroom damages the ceiling below and the walls around it. Breaking up a whole bathroom is expensive and messy.",
+    "Paragon Chemical Services uses chemical treatments that seal tile joints and gaps from above. Where tiles must come up, we tell you before work starts."
+   ],
+   "focus": [
+    "Less breakage and mess",
+    "Protects the ceiling below",
+    "Quick turnaround",
+    "Free site inspection"
+   ],
+   "img": "stock-white-bathroom.webp",
+   "ims": [
+    "stock-white-bathroom.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp",
+    "stock-bathroom-with-basin.webp",
+    "stock-dark-tiled-shower.webp"
+   ],
+   "stock": true,
+   "url": "/services/bathroom-leak-repair/"
+  },
+  {
+   "si": 5,
+   "v": 0,
+   "n": "Bathroom Waterproofing",
+   "kw": "bathroom waterproofing",
+   "h1": "Bathroom Waterproofing",
+   "lead": "Full waterproofing for new or renovated bathrooms, under the tiles.",
+   "intro": [
+    "For new bathrooms or renovations, waterproofing under the tiles is the best protection. We coat the floor and lower walls before tiling.",
+    "Paragon Chemical Services uses chemical treatments that seal tile joints and gaps from above. Where tiles must come up, we tell you before work starts."
+   ],
+   "focus": [
+    "Under-tile membrane",
+    "New and renovated bathrooms",
+    "Floor and wall corners",
+    "Tested before tiling"
+   ],
+   "img": "stock-bathroom-with-tub-and-shower.webp",
+   "ims": [
+    "stock-bathroom-with-tub-and-shower.webp",
+    "stock-white-bathroom.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp",
+    "stock-bathroom-with-basin.webp"
+   ],
+   "stock": true,
+   "url": "/services/bathroom-leak-repair/bathroom-waterproofing/"
+  },
+  {
+   "si": 5,
+   "v": 1,
+   "n": "Bathroom Floor Leakage Repair",
+   "kw": "bathroom floor leakage",
+   "h1": "Bathroom Floor Leakage Repair",
+   "lead": "Stop water leaking through the bathroom floor into the room below.",
+   "intro": [
+    "Floor leaks usually come from open joints and drains. We seal both chemically.",
+    "Paragon Chemical Services uses chemical treatments that seal tile joints and gaps from above. Where tiles must come up, we tell you before work starts."
+   ],
+   "focus": [
+    "Joint and drain sealing",
+    "Often no tile breaking",
+    "Protects ceiling below",
+    "Quick job"
+   ],
+   "img": "stock-white-bathroom.webp",
+   "ims": [
+    "stock-white-bathroom.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp",
+    "stock-bathroom-with-basin.webp",
+    "stock-dark-tiled-shower.webp"
+   ],
+   "stock": true,
+   "url": "/services/bathroom-leak-repair/bathroom-floor-leakage-repair/"
+  },
+  {
+   "si": 5,
+   "v": 2,
+   "n": "Shower Waterproofing",
+   "kw": "shower waterproofing",
+   "h1": "Shower Area Waterproofing",
+   "lead": "Seal the shower walls and floor, where most bathroom leaks begin.",
+   "intro": [
+    "Showers get the most water. We seal the floor, walls and corners so water stays in the shower area.",
+    "Paragon Chemical Services uses chemical treatments that seal tile joints and gaps from above. Where tiles must come up, we tell you before work starts."
+   ],
+   "focus": [
+    "Shower walls and floor",
+    "Corner detailing",
+    "Glass and tile areas",
+    "Tested after treatment"
+   ],
+   "img": "stock-dark-tiled-shower.webp",
+   "ims": [
+    "stock-dark-tiled-shower.webp",
+    "stock-bathroom-with-tub-and-shower.webp",
+    "stock-white-bathroom.webp",
+    "worker-applying-chemical-leak-treatment-indoors.webp"
+   ],
+   "stock": true,
+   "url": "/services/bathroom-leak-repair/shower-waterproofing/"
+  },
+  {
+   "si": 5,
+   "v": 3,
+   "n": "Kitchen Leakage Repair",
+   "kw": "kitchen leakage repair",
+   "h1": "Kitchen and Wet Area Leakage Repair",
+   "lead": "Fix leaks under sinks, kitchen floors and laundry areas.",
+   "intro": [
+    "Kitchens and laundry areas leak at sinks, drains and floors. We trace and seal them like a bathroom.",
+    "Paragon Chemical Services uses chemical treatments that seal tile joints and gaps from above. Where tiles must come up, we tell you before work starts."
+   ],
+   "focus": [
+    "Sinks and drains",
+    "Kitchen and laundry floors",
+    "Chemical sealing",
+    "Clean, quick work"
+   ],
+   "img": "stock-modern-kitchen.webp",
+   "ims": [
+    "stock-modern-kitchen.webp",
+    "stock-kitchen-with-wall-tiles.webp",
+    "stock-kitchen-island.webp",
+    "stock-white-bathroom.webp"
+   ],
+   "stock": true,
+   "url": "/services/bathroom-leak-repair/kitchen-leakage-repair/"
+  },
+  {
+   "si": 6,
+   "v": -1,
+   "n": "Warehouse Waterproofing",
+   "kw": "warehouse waterproofing",
+   "h1": "Warehouse Waterproofing in Pakistan",
+   "lead": "Protect stock and machinery with waterproofing and heat proofing for large warehouse and factory roofs.",
+   "intro": [
+    "Warehouse and factory roofs are large, exposed and often made of metal sheets or pre-cast concrete. A leak over stock or machinery costs far more than the repair.",
+    "Paragon Chemical Services plans large roof jobs in phases, with bigger crews, so your operations keep running while we work."
+   ],
+   "focus": [
+    "Protects stock and machinery",
+    "Large areas finished quickly",
+    "Work planned around your operations",
+    "Free site inspection"
+   ],
+   "img": "large-commercial-roof-being-coated.webp",
+   "ims": [
+    "large-commercial-roof-being-coated.webp",
+    "warehouse-waterproofing-work-photo-2.webp",
+    "warehouse-waterproofing-work-photo-3.webp",
+    "warehouse-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/warehouse-waterproofing/"
+  },
+  {
+   "si": 6,
+   "v": 0,
+   "n": "Factory Roof Waterproofing",
+   "kw": "factory roof waterproofing",
+   "h1": "Factory Roof Waterproofing",
+   "lead": "Waterproofing for factory roofs over production lines and machinery.",
+   "intro": [
+    "Factory roofs must stay dry over expensive machinery. We plan safe access, phased work and a system that suits the roof.",
+    "Paragon Chemical Services plans large roof jobs in phases, with bigger crews, so your operations keep running while we work."
+   ],
+   "focus": [
+    "Over production lines",
+    "Safe, phased work",
+    "Metal and concrete",
+    "Shutdown planning"
+   ],
+   "img": "factory-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "factory-roof-waterproofing-project-in-karachi.webp",
+    "factory-roof-waterproofing-work-photo-2.webp",
+    "factory-roof-waterproofing-work-photo-3.webp",
+    "factory-roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/warehouse-waterproofing/factory-roof-waterproofing/"
+  },
+  {
+   "si": 6,
+   "v": 1,
+   "n": "Industrial Roof Waterproofing",
+   "kw": "industrial roof waterproofing",
+   "h1": "Industrial Roof Waterproofing",
+   "lead": "Heavy-duty waterproofing for industrial roofs that face heat, fumes and traffic.",
+   "intro": [
+    "Industrial roofs face more than rain. We choose tougher systems for heat, chemicals and foot traffic.",
+    "Paragon Chemical Services plans large roof jobs in phases, with bigger crews, so your operations keep running while we work."
+   ],
+   "focus": [
+    "Heavy-duty systems",
+    "Large crews",
+    "Documented handover",
+    "Maintenance plans"
+   ],
+   "img": "industrial-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "industrial-roof-waterproofing-project-in-karachi.webp",
+    "industrial-roof-waterproofing-work-photo-2.webp",
+    "industrial-roof-waterproofing-work-photo-3.webp",
+    "industrial-roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/warehouse-waterproofing/industrial-roof-waterproofing/"
+  },
+  {
+   "si": 6,
+   "v": 2,
+   "n": "Warehouse Roof Heat Proofing",
+   "kw": "warehouse heat proofing",
+   "h1": "Warehouse Roof Heat Proofing",
+   "lead": "Keep warehouses cooler for workers and stock with reflective coatings.",
+   "intro": [
+    "A reflective coating on a warehouse roof makes the space inside more comfortable for workers and kinder to stock.",
+    "Paragon Chemical Services plans large roof jobs in phases, with bigger crews, so your operations keep running while we work."
+   ],
+   "focus": [
+    "Reflective coatings",
+    "Cooler working space",
+    "Metal and concrete",
+    "Also seals leaks"
+   ],
+   "img": "warehouse-heat-proofing-project-in-karachi.webp",
+   "ims": [
+    "warehouse-heat-proofing-project-in-karachi.webp",
+    "warehouse-heat-proofing-work-photo-2.webp",
+    "warehouse-heat-proofing-work-photo-3.webp",
+    "warehouse-heat-proofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/warehouse-waterproofing/warehouse-roof-heat-proofing/"
+  },
+  {
+   "si": 6,
+   "v": 3,
+   "n": "Shed Roof Waterproofing",
+   "kw": "shed roof waterproofing",
+   "h1": "Shed Roof Waterproofing",
+   "lead": "Stop leaks in sheds, godowns and workshops.",
+   "intro": [
+    "Sheds leak at sheet laps, bolts and gutters. We seal every point and coat the roof.",
+    "Paragon Chemical Services plans large roof jobs in phases, with bigger crews, so your operations keep running while we work."
+   ],
+   "focus": [
+    "Sheet laps and bolts",
+    "Gutter repair",
+    "Coating finish",
+    "Affordable option"
+   ],
+   "img": "shed-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "shed-roof-waterproofing-project-in-karachi.webp",
+    "shed-roof-waterproofing-work-photo-2.webp",
+    "shed-roof-waterproofing-work-photo-3.webp",
+    "shed-roof-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/warehouse-waterproofing/shed-roof-waterproofing/"
+  },
+  {
+   "si": 7,
+   "v": -1,
+   "n": "Roof Crack Repair",
+   "kw": "roof crack repair",
+   "h1": "Roof Crack Repair and Roof Sealing",
+   "lead": "Seal roof cracks before they turn into leaks, then protect the surface with a coating.",
+   "intro": [
+    "Cracks are where most roof leaks begin. Hairline cracks grow every summer as the roof heats and cools.",
+    "Paragon Chemical Services opens, fills and seals cracks with flexible materials, then covers the area with a protective coating."
+   ],
+   "focus": [
+    "Stops small cracks becoming leaks",
+    "Strengthens the roof surface",
+    "Finished with a protective coat",
+    "Free site inspection"
+   ],
+   "img": "cracked-roof-surface-before-repair.webp",
+   "ims": [
+    "cracked-roof-surface-before-repair.webp",
+    "roof-crack-repair-work-photo-2.webp",
+    "roof-crack-repair-work-photo-3.webp",
+    "roof-crack-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-crack-repair/"
+  },
+  {
+   "si": 7,
+   "v": 0,
+   "n": "Concrete Roof Repair",
+   "kw": "concrete roof repair",
+   "h1": "Concrete Roof Repair",
+   "lead": "Repair damaged, cracked and spalling concrete roofs.",
+   "intro": [
+    "We repair cracked and spalling concrete, treat exposed steel and restore the surface before waterproofing.",
+    "Paragon Chemical Services opens, fills and seals cracks with flexible materials, then covers the area with a protective coating."
+   ],
+   "focus": [
+    "Spalling concrete",
+    "Exposed steel treatment",
+    "Surface rebuilding",
+    "Ready for waterproofing"
+   ],
+   "img": "concrete-roof-repair-project-in-karachi.webp",
+   "ims": [
+    "concrete-roof-repair-project-in-karachi.webp",
+    "concrete-roof-repair-work-photo-2.webp",
+    "concrete-roof-repair-work-photo-3.webp",
+    "concrete-roof-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-crack-repair/concrete-roof-repair/"
+  },
+  {
+   "si": 7,
+   "v": 1,
+   "n": "Hairline Crack Sealing",
+   "kw": "hairline crack repair",
+   "h1": "Hairline Crack Sealing",
+   "lead": "Seal fine cracks before they open up.",
+   "intro": [
+    "Hairline cracks are easy to miss but let water in. We seal them with flexible coatings.",
+    "Paragon Chemical Services opens, fills and seals cracks with flexible materials, then covers the area with a protective coating."
+   ],
+   "focus": [
+    "Fine cracks",
+    "Flexible coatings",
+    "Quick job",
+    "Low cost"
+   ],
+   "img": "hairline-crack-repair-project-in-karachi.webp",
+   "ims": [
+    "hairline-crack-repair-project-in-karachi.webp",
+    "hairline-crack-repair-work-photo-2.webp",
+    "hairline-crack-repair-work-photo-3.webp",
+    "hairline-crack-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-crack-repair/hairline-crack-sealing/"
+  },
+  {
+   "si": 7,
+   "v": 2,
+   "n": "Roof Crack Filler",
+   "kw": "roof crack filler",
+   "h1": "Roof Crack Filler Application",
+   "lead": "The right crack filler for your roof, properly applied.",
+   "intro": [
+    "Different cracks need different fillers. We choose and apply the right one.",
+    "Paragon Chemical Services opens, fills and seals cracks with flexible materials, then covers the area with a protective coating."
+   ],
+   "focus": [
+    "Chosen per crack",
+    "Flexible fillers",
+    "Primed and sealed",
+    "Covered with coating"
+   ],
+   "img": "cracked-roof-that-needs-roof-crack-repair.webp",
+   "ims": [
+    "cracked-roof-that-needs-roof-crack-repair.webp",
+    "roof-crack-filler-work-photo-2.webp",
+    "cracked-roof-surface-before-repair.webp",
+    "roof-crack-repair-work-photo-2.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-crack-repair/roof-crack-filler/"
+  },
+  {
+   "si": 8,
+   "v": -1,
+   "n": "Roof Leakage Repair",
+   "kw": "roof leakage repair",
+   "h1": "Roof Leakage Repair in Karachi and Across Pakistan",
+   "lead": "We trace where the water gets in, fix it and reseal the roof so the leak does not return next monsoon.",
+   "intro": [
+    "A roof leak rarely starts directly above the drip. Water travels through cracks and joints before it shows on the ceiling.",
+    "Paragon Chemical Services traces the real entry point, repairs it and reseals the area, so you are not paying for the same leak every year."
+   ],
+   "focus": [
+    "Finds the real cause of the leak",
+    "Fast repair before the rains",
+    "3-year warranty on the work",
+    "Free site inspection"
+   ],
+   "img": "team-applying-roof-leakage-repair-coating-2.webp",
+   "ims": [
+    "team-applying-roof-leakage-repair-coating-2.webp",
+    "roof-leakage-repair-work-photo-2.webp",
+    "roof-leakage-repair-work-photo-3.webp",
+    "grey-base-coat-going-down-on-a-roof.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-leakage-repair/"
+  },
+  {
+   "si": 8,
+   "v": 0,
+   "n": "Ceiling Leakage Repair",
+   "kw": "ceiling leakage repair",
+   "h1": "Ceiling Leakage Repair",
+   "lead": "Stop water coming through your ceiling and repair the damage.",
+   "intro": [
+    "We find where water reaches the ceiling from above, whether roof, bathroom or pipe, and fix it.",
+    "Paragon Chemical Services traces the real entry point, repairs it and reseals the area, so you are not paying for the same leak every year."
+   ],
+   "focus": [
+    "Roof, bathroom or pipe",
+    "Source tracing",
+    "Ceiling repair advice",
+    "Fast response"
+   ],
+   "img": "ceiling-leakage-repair-project-in-karachi.webp",
+   "ims": [
+    "ceiling-leakage-repair-project-in-karachi.webp",
+    "ceiling-leakage-repair-work-photo-2.webp",
+    "ceiling-leakage-repair-work-photo-3.webp",
+    "ceiling-leakage-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-leakage-repair/ceiling-leakage-repair/"
+  },
+  {
+   "si": 8,
+   "v": 1,
+   "n": "Rainwater Leakage Repair",
+   "kw": "rain water leakage",
+   "h1": "Rainwater Leakage Repair",
+   "lead": "Fix leaks that only show up during rain.",
+   "intro": [
+    "Leaks that appear only in rain point to roof and wall entry points. We trace and seal them.",
+    "Paragon Chemical Services traces the real entry point, repairs it and reseals the area, so you are not paying for the same leak every year."
+   ],
+   "focus": [
+    "Monsoon leaks",
+    "Roof and wall entry",
+    "Drain and slope fixes",
+    "Before the rains"
+   ],
+   "img": "rain-water-leakage-project-in-karachi.webp",
+   "ims": [
+    "rain-water-leakage-project-in-karachi.webp",
+    "rain-water-leakage-work-photo-2.webp",
+    "rain-water-leakage-work-photo-3.webp",
+    "rain-water-leakage-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-leakage-repair/rainwater-leakage-repair/"
+  },
+  {
+   "si": 8,
+   "v": 2,
+   "n": "Emergency Roof Leak Repair",
+   "kw": "emergency roof leak repair",
+   "h1": "Emergency Roof Leak Repair",
+   "lead": "Fast help when water is coming in right now.",
+   "intro": [
+    "When water is pouring in, we make a temporary repair to stop damage, then fix it properly once dry.",
+    "Paragon Chemical Services traces the real entry point, repairs it and reseals the area, so you are not paying for the same leak every year."
+   ],
+   "focus": [
+    "Fast response",
+    "Temporary repair first",
+    "Permanent fix after",
+    "WhatsApp us anytime"
+   ],
+   "img": "emergency-roof-leak-repair-project-in-karachi.webp",
+   "ims": [
+    "emergency-roof-leak-repair-project-in-karachi.webp",
+    "emergency-roof-leak-repair-work-photo-2.webp",
+    "emergency-roof-leak-repair-work-photo-3.webp",
+    "emergency-roof-leak-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-leakage-repair/emergency-roof-leak-repair/"
+  },
+  {
+   "si": 8,
+   "v": 3,
+   "n": "Roof Seepage Treatment",
+   "kw": "roof seepage",
+   "h1": "Roof Seepage Treatment",
+   "lead": "Treat slow seepage that leaves damp patches on your ceiling.",
+   "intro": [
+    "Seepage is a slow leak through the slab. We seal the roof surface so water stops soaking through.",
+    "Paragon Chemical Services traces the real entry point, repairs it and reseals the area, so you are not paying for the same leak every year."
+   ],
+   "focus": [
+    "Slow damp patches",
+    "Slab sealing",
+    "Prevents steel rust",
+    "Long-lasting fix"
+   ],
+   "img": "team-applying-roof-leakage-repair-coating.webp",
+   "ims": [
+    "team-applying-roof-leakage-repair-coating.webp",
+    "roof-seepage-work-photo-2.webp",
+    "roof-seepage-work-photo-3.webp",
+    "roof-seepage-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-leakage-repair/roof-seepage-treatment/"
+  },
+  {
+   "si": 9,
+   "v": -1,
+   "n": "Basement Leakage Repair",
+   "kw": "basement leakage repair",
+   "h1": "Basement Leakage Repair in Karachi",
+   "lead": "Keep basements dry by sealing walls and floors against groundwater and seepage.",
+   "intro": [
+    "Basements sit in the ground, so water pushes in from the soil. Seepage damages walls, finishes and anything stored there.",
+    "Paragon Chemical Services seals basement walls and floors with cementitious coatings and membranes made for water pressure."
+   ],
+   "focus": [
+    "Keeps basements dry",
+    "Protects foundations",
+    "For homes and commercial buildings",
+    "Free site inspection"
+   ],
+   "img": "basement-walls-coated-with-waterproofing.webp",
+   "ims": [
+    "basement-walls-coated-with-waterproofing.webp",
+    "basement-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-3.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing.webp"
+   ],
+   "stock": false,
+   "url": "/services/basement-leakage-repair/"
+  },
+  {
+   "si": 9,
+   "v": 0,
+   "n": "Basement Waterproofing",
+   "kw": "basement waterproofing",
+   "h1": "Basement Waterproofing",
+   "lead": "Full waterproofing for new and existing basements.",
+   "intro": [
+    "We waterproof basement walls and floors so the space stays dry and usable.",
+    "Paragon Chemical Services seals basement walls and floors with cementitious coatings and membranes made for water pressure."
+   ],
+   "focus": [
+    "New and existing",
+    "Walls and floors",
+    "Cementitious systems",
+    "Dry, usable space"
+   ],
+   "img": "basement-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "basement-waterproofing-project-in-karachi.webp",
+    "basement-waterproofing-work-photo-2.webp",
+    "basement-waterproofing-work-photo-3.webp",
+    "basement-walls-coated-with-waterproofing.webp"
+   ],
+   "stock": false,
+   "url": "/services/basement-leakage-repair/basement-waterproofing/"
+  },
+  {
+   "si": 9,
+   "v": 1,
+   "n": "Basement Dampness Treatment",
+   "kw": "basement dampness",
+   "h1": "Basement Dampness Treatment",
+   "lead": "Stop damp and mould in basements.",
+   "intro": [
+    "We treat damp basement walls so they dry out and stop smelling.",
+    "Paragon Chemical Services seals basement walls and floors with cementitious coatings and membranes made for water pressure."
+   ],
+   "focus": [
+    "Damp and mould",
+    "Wall treatment",
+    "Ventilation advice",
+    "Long-lasting"
+   ],
+   "img": "basement-walls-coated-with-waterproofing.webp",
+   "ims": [
+    "basement-walls-coated-with-waterproofing.webp",
+    "water-tank-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-3.webp"
+   ],
+   "stock": false,
+   "url": "/services/basement-leakage-repair/basement-dampness-treatment/"
+  },
+  {
+   "si": 9,
+   "v": 2,
+   "n": "Retaining Wall Waterproofing",
+   "kw": "retaining wall waterproofing",
+   "h1": "Retaining Wall Waterproofing",
+   "lead": "Seal walls that hold back soil and water.",
+   "intro": [
+    "Retaining walls face constant moisture. We seal them to stop seepage.",
+    "Paragon Chemical Services seals basement walls and floors with cementitious coatings and membranes made for water pressure."
+   ],
+   "focus": [
+    "Soil-side moisture",
+    "Seepage control",
+    "Commercial projects",
+    "Durable coatings"
+   ],
+   "img": "basement-walls-coated-with-waterproofing.webp",
+   "ims": [
+    "basement-walls-coated-with-waterproofing.webp",
+    "water-tank-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-2.webp",
+    "basement-leakage-repair-work-photo-3.webp"
+   ],
+   "stock": false,
+   "url": "/services/basement-leakage-repair/retaining-wall-waterproofing/"
+  },
+  {
+   "si": 9,
+   "v": 3,
+   "n": "Lift Pit Waterproofing",
+   "kw": "lift pit waterproofing",
+   "h1": "Lift Pit Waterproofing",
+   "lead": "Keep lift pits dry and safe.",
+   "intro": [
+    "Water in a lift pit is a safety risk. We seal the pit walls and floor.",
+    "Paragon Chemical Services seals basement walls and floors with cementitious coatings and membranes made for water pressure."
+   ],
+   "focus": [
+    "Pit walls and floor",
+    "Active leak plugging",
+    "Safety first",
+    "Fast work"
+   ],
+   "img": "basement-leakage-repair-work-photo-2.webp",
+   "ims": [
+    "basement-leakage-repair-work-photo-2.webp",
+    "water-tank-leakage-repair-work-photo-2.webp",
+    "basement-walls-coated-with-waterproofing.webp",
+    "basement-leakage-repair-work-photo-3.webp"
+   ],
+   "stock": false,
+   "url": "/services/basement-leakage-repair/lift-pit-waterproofing/"
+  },
+  {
+   "si": 10,
+   "v": -1,
+   "n": "Swimming Pool Leakage Repair",
+   "kw": "swimming pool leakage repair",
+   "h1": "Swimming Pool Leakage Repair",
+   "lead": "Stop your pool losing water with waterproof coatings applied from inside.",
+   "intro": [
+    "A leaking pool wastes water and chemicals and can damage the structure around it.",
+    "Paragon Chemical Services finds the leak and seals the pool from inside, ready for tiles or paint."
+   ],
+   "focus": [
+    "Stops water loss",
+    "Protects the structure around the pool",
+    "Ready for tiles or paint",
+    "Free site inspection"
+   ],
+   "img": "swimming-pool-waterproofed-in-blue.webp",
+   "ims": [
+    "swimming-pool-waterproofed-in-blue.webp",
+    "swimming-pool-leakage-repair-work-photo-2.webp",
+    "swimming-pool-leakage-repair-work-photo-3.webp",
+    "pool-shell-after-waterproofing.webp"
+   ],
+   "stock": false,
+   "url": "/services/swimming-pool-leakage-repair/"
+  },
+  {
+   "si": 10,
+   "v": 0,
+   "n": "Swimming Pool Waterproofing",
+   "kw": "swimming pool waterproofing",
+   "h1": "Swimming Pool Waterproofing",
+   "lead": "Waterproofing for new pools and pool renovations.",
+   "intro": [
+    "For new or renovated pools, we waterproof the shell before tiling.",
+    "Paragon Chemical Services finds the leak and seals the pool from inside, ready for tiles or paint."
+   ],
+   "focus": [
+    "New and renovated pools",
+    "Under-tile system",
+    "Fittings sealed",
+    "Tested"
+   ],
+   "img": "swimming-pool-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "swimming-pool-waterproofing-project-in-karachi.webp",
+    "swimming-pool-waterproofing-work-photo-2.webp",
+    "swimming-pool-waterproofing-work-photo-3.webp",
+    "swimming-pool-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/swimming-pool-leakage-repair/swimming-pool-waterproofing/"
+  },
+  {
+   "si": 10,
+   "v": 1,
+   "n": "Swimming Pool Coating",
+   "kw": "swimming pool coating",
+   "h1": "Swimming Pool Coating",
+   "lead": "A waterproof coating that protects and refreshes your pool.",
+   "intro": [
+    "A pool coating seals and gives the shell a fresh finish.",
+    "Paragon Chemical Services finds the leak and seals the pool from inside, ready for tiles or paint."
+   ],
+   "focus": [
+    "Waterproof finish",
+    "Fresh look",
+    "Smooth surface",
+    "Long-lasting"
+   ],
+   "img": "pool-shell-after-waterproofing.webp",
+   "ims": [
+    "pool-shell-after-waterproofing.webp",
+    "swimming-pool-waterproofing-project-in-karachi.webp",
+    "stock-rooftop-swimming-pool-at-night.webp",
+    "swimming-pool-steps-after-leakage-repair.webp"
+   ],
+   "stock": true,
+   "url": "/services/swimming-pool-leakage-repair/swimming-pool-coating/"
+  },
+  {
+   "si": 10,
+   "v": 2,
+   "n": "Fountain Waterproofing",
+   "kw": "fountain waterproofing",
+   "h1": "Fountain and Water Feature Waterproofing",
+   "lead": "Seal fountains, ponds and water features.",
+   "intro": [
+    "We seal fountains and water features so they hold water.",
+    "Paragon Chemical Services finds the leak and seals the pool from inside, ready for tiles or paint."
+   ],
+   "focus": [
+    "Fountains and ponds",
+    "Small and large",
+    "Decorative finishes",
+    "Leak repair"
+   ],
+   "img": "stock-rooftop-swimming-pool-at-night.webp",
+   "ims": [
+    "stock-rooftop-swimming-pool-at-night.webp",
+    "swimming-pool-waterproofing-work-photo-2.webp",
+    "swimming-pool-steps-after-waterproofing.webp",
+    "pool-deck-waterproofing-coat.webp"
+   ],
+   "stock": true,
+   "url": "/services/swimming-pool-leakage-repair/fountain-waterproofing/"
+  },
+  {
+   "si": 11,
+   "v": -1,
+   "n": "Roof Repair and Maintenance",
+   "kw": "roof repair",
+   "h1": "Roof Repair and Maintenance in Karachi",
+   "lead": "Keep your roof sound with repairs and regular checks that catch problems early.",
+   "intro": [
+    "Most roof problems start small. Regular checks catch blocked drains, cracks and worn coatings before they cause leaks.",
+    "Paragon Chemical Services offers one-off roof repairs and yearly maintenance visits for homes and buildings."
+   ],
+   "focus": [
+    "Catches problems early",
+    "Extends the life of your roof",
+    "Yearly or seasonal visits",
+    "Free site inspection"
+   ],
+   "img": "old-roof-layer-removed-during-roof-repair.webp",
+   "ims": [
+    "old-roof-layer-removed-during-roof-repair.webp",
+    "roof-repair-work-photo-2.webp",
+    "roof-repair-work-photo-3.webp",
+    "roof-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-repair-and-maintenance/"
+  },
+  {
+   "si": 11,
+   "v": 0,
+   "n": "Roofing Maintenance Services",
+   "kw": "roofing maintenance services",
+   "h1": "Roofing Maintenance Services",
+   "lead": "Yearly roof care plans for homes and buildings.",
+   "intro": [
+    "A maintenance plan keeps your roof in shape with scheduled visits.",
+    "Paragon Chemical Services offers one-off roof repairs and yearly maintenance visits for homes and buildings."
+   ],
+   "focus": [
+    "Yearly plans",
+    "Scheduled visits",
+    "Photo reports",
+    "Priority service"
+   ],
+   "img": "roofing-maintenance-services-project-in-karachi.webp",
+   "ims": [
+    "roofing-maintenance-services-project-in-karachi.webp",
+    "roofing-maintenance-services-work-photo-2.webp",
+    "roofing-maintenance-services-work-photo-3.webp",
+    "roofing-maintenance-services-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-repair-and-maintenance/roofing-maintenance-services/"
+  },
+  {
+   "si": 11,
+   "v": 1,
+   "n": "Roof Inspection Service",
+   "kw": "roof inspection",
+   "h1": "Roof Inspection Service",
+   "lead": "Know the real condition of your roof.",
+   "intro": [
+    "We inspect and give you a clear report with photos.",
+    "Paragon Chemical Services offers one-off roof repairs and yearly maintenance visits for homes and buildings."
+   ],
+   "focus": [
+    "Full inspection",
+    "Photo report",
+    "Clear advice",
+    "Free with quote"
+   ],
+   "img": "roof-inspection-project-in-karachi.webp",
+   "ims": [
+    "roof-inspection-project-in-karachi.webp",
+    "roof-inspection-work-photo-2.webp",
+    "roof-inspection-work-photo-3.webp",
+    "roof-inspection-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-repair-and-maintenance/roof-inspection/"
+  },
+  {
+   "si": 11,
+   "v": 2,
+   "n": "Pre-Monsoon Roof Maintenance",
+   "kw": "monsoon roof preparation",
+   "h1": "Pre-Monsoon Roof Preparation",
+   "lead": "Get your roof ready before the rains.",
+   "intro": [
+    "Before monsoon we clear drains, seal cracks and check coatings.",
+    "Paragon Chemical Services offers one-off roof repairs and yearly maintenance visits for homes and buildings."
+   ],
+   "focus": [
+    "Before the rains",
+    "Drains cleared",
+    "Cracks sealed",
+    "Peace of mind"
+   ],
+   "img": "monsoon-roof-preparation-project-in-karachi.webp",
+   "ims": [
+    "monsoon-roof-preparation-project-in-karachi.webp",
+    "monsoon-roof-preparation-work-photo-2.webp",
+    "monsoon-roof-preparation-work-photo-3.webp",
+    "monsoon-roof-preparation-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-repair-and-maintenance/pre-monsoon-roof-maintenance/"
+  },
+  {
+   "si": 11,
+   "v": 3,
+   "n": "Roof Drain Repair",
+   "kw": "roof drain repair",
+   "h1": "Roof Drain and Gutter Repair",
+   "lead": "Fix blocked and leaking roof drains and gutters.",
+   "intro": [
+    "Blocked drains cause ponding and leaks. We clear and seal them.",
+    "Paragon Chemical Services offers one-off roof repairs and yearly maintenance visits for homes and buildings."
+   ],
+   "focus": [
+    "Drains and gutters",
+    "Leak sealing",
+    "Ponding fixes",
+    "Quick job"
+   ],
+   "img": "roof-inspection-work-photo-3.webp",
+   "ims": [
+    "roof-inspection-work-photo-3.webp",
+    "rising-damp-treatment-project-in-karachi.webp",
+    "roof-drain-repair-work-photo-3.webp",
+    "roof-drain-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/roof-repair-and-maintenance/roof-drain-repair/"
+  },
+  {
+   "si": 12,
+   "v": -1,
+   "n": "Metal Roof Repair",
+   "kw": "metal roof repair",
+   "h1": "Metal Roof Repair and Roof Sheet Coating",
+   "lead": "Treat rust, seal leaks and coat G.I. and metal sheet roofs on homes, sheds and factories.",
+   "intro": [
+    "Metal roofs leak at laps, bolts and gutters, and rust shortens their life.",
+    "Paragon Chemical Services treats rust, seals every fixing and coats the sheets with a reflective waterproof finish."
+   ],
+   "focus": [
+    "Treats rust and stops leaks",
+    "Reflective coating keeps sheds cooler",
+    "For G.I. and metal sheets",
+    "Free site inspection"
+   ],
+   "img": "coated-metal-sheet-roof.webp",
+   "ims": [
+    "coated-metal-sheet-roof.webp",
+    "metal-roof-repair-work-photo-2.webp",
+    "metal-sheet-roof-coated-white.webp",
+    "metal-roof-repair-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/metal-roof-repair/"
+  },
+  {
+   "si": 12,
+   "v": 0,
+   "n": "Metal Roof Maintenance",
+   "kw": "metal roof maintenance",
+   "h1": "Metal Roof Maintenance",
+   "lead": "Regular care for metal roofs.",
+   "intro": [
+    "We check and maintain fixings, gutters and coatings.",
+    "Paragon Chemical Services treats rust, seals every fixing and coats the sheets with a reflective waterproof finish."
+   ],
+   "focus": [
+    "Fixings checked",
+    "Gutters cleared",
+    "Coating touch-ups",
+    "Yearly plans"
+   ],
+   "img": "metal-roof-maintenance-project-in-karachi.webp",
+   "ims": [
+    "metal-roof-maintenance-project-in-karachi.webp",
+    "metal-roof-maintenance-work-photo-2.webp",
+    "metal-roof-maintenance-work-photo-3.webp",
+    "metal-roof-maintenance-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/metal-roof-repair/metal-roof-maintenance/"
+  },
+  {
+   "si": 12,
+   "v": 1,
+   "n": "G.I. Sheet Roof Coating",
+   "kw": "roof sheet coating",
+   "h1": "G.I. Sheet Roof Coating",
+   "lead": "Protect and cool G.I. sheet roofs.",
+   "intro": [
+    "A reflective coating protects G.I. sheets from rust and heat.",
+    "Paragon Chemical Services treats rust, seals every fixing and coats the sheets with a reflective waterproof finish."
+   ],
+   "focus": [
+    "G.I. sheets",
+    "Rust protection",
+    "Reflective",
+    "Sheds and homes"
+   ],
+   "img": "roof-sheet-coating-project-in-karachi.webp",
+   "ims": [
+    "roof-sheet-coating-project-in-karachi.webp",
+    "roof-sheet-coating-work-photo-2.webp",
+    "roof-sheet-coating-work-photo-3.webp",
+    "roof-sheet-coating-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/metal-roof-repair/gi-sheet-roof-coating/"
+  },
+  {
+   "si": 12,
+   "v": 2,
+   "n": "Asbestos Roof Waterproofing",
+   "kw": "asbestos roof waterproofing",
+   "h1": "Asbestos Sheet Roof Waterproofing",
+   "lead": "Seal and coat asbestos sheet roofs.",
+   "intro": [
+    "We seal cracks and coat asbestos sheets.",
+    "Paragon Chemical Services treats rust, seals every fixing and coats the sheets with a reflective waterproof finish."
+   ],
+   "focus": [
+    "Crack sealing",
+    "Coating",
+    "Heat reduction",
+    "Safe work methods"
+   ],
+   "img": "asbestos-roof-waterproofing-project-in-karachi.webp",
+   "ims": [
+    "asbestos-roof-waterproofing-project-in-karachi.webp",
+    "asbestos-roof-waterproofing-work-photo-2.webp",
+    "asbestos-roof-waterproofing-work-photo-3.webp",
+    "metal-roof-with-blue-coating.webp"
+   ],
+   "stock": false,
+   "url": "/services/metal-roof-repair/asbestos-roof-waterproofing/"
+  },
+  {
+   "si": 12,
+   "v": 3,
+   "n": "Metal Roof Rust Treatment",
+   "kw": "roof rust treatment",
+   "h1": "Metal Roof Rust Treatment",
+   "lead": "Stop rust before it eats through.",
+   "intro": [
+    "We remove and treat rust, then protect the sheets.",
+    "Paragon Chemical Services treats rust, seals every fixing and coats the sheets with a reflective waterproof finish."
+   ],
+   "focus": [
+    "Rust removal",
+    "Converter treatment",
+    "Protective coat",
+    "Longer life"
+   ],
+   "img": "roof-rust-treatment-project-in-karachi.webp",
+   "ims": [
+    "roof-rust-treatment-project-in-karachi.webp",
+    "coated-metal-sheet-roof-on-a-commercial-building.webp",
+    "asbestos-sheet-roof-coating.webp",
+    "coated-metal-sheet-roof.webp"
+   ],
+   "stock": false,
+   "url": "/services/metal-roof-repair/metal-roof-rust-treatment/"
+  },
+  {
+   "si": 13,
+   "v": -1,
+   "n": "Bitumen Membrane Waterproofing",
+   "kw": "bitumen membrane waterproofing",
+   "h1": "Bitumen Membrane Waterproofing",
+   "lead": "Torch-applied bitumen membranes that form a thick, durable waterproof layer on flat roofs.",
+   "intro": [
+    "Bitumen membranes are thick sheets torched onto the roof to form a tough waterproof layer.",
+    "Paragon Chemical Services installs membranes with properly sealed laps and edges, the details that decide if a membrane lasts."
+   ],
+   "focus": [
+    "Thick, tough waterproof layer",
+    "Handles foot traffic and ponding",
+    "Ideal for flat concrete roofs",
+    "Free site inspection"
+   ],
+   "img": "bitumen-membrane-torched-onto-a-roof.webp",
+   "ims": [
+    "bitumen-membrane-torched-onto-a-roof.webp",
+    "bitumen-membrane-waterproofing-work-photo-2.webp",
+    "membrane-fabric-laid-on-a-roof.webp",
+    "bitumen-membrane-waterproofing-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/bitumen-membrane-waterproofing/"
+  },
+  {
+   "si": 13,
+   "v": 0,
+   "n": "Torch-On Membrane Waterproofing",
+   "kw": "torch on membrane",
+   "h1": "Torch-On Membrane Waterproofing",
+   "lead": "Torch-applied membranes for flat roofs.",
+   "intro": [
+    "We torch-apply membranes with sealed laps.",
+    "Paragon Chemical Services installs membranes with properly sealed laps and edges, the details that decide if a membrane lasts."
+   ],
+   "focus": [
+    "Torch-applied",
+    "Sealed laps",
+    "Flat roofs",
+    "Durable"
+   ],
+   "img": "torch-on-membrane-project-in-karachi.webp",
+   "ims": [
+    "torch-on-membrane-project-in-karachi.webp",
+    "torch-on-membrane-work-photo-2.webp",
+    "torch-on-membrane-work-photo-3.webp",
+    "torch-on-membrane-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/bitumen-membrane-waterproofing/torch-on-membrane-waterproofing/"
+  },
+  {
+   "si": 13,
+   "v": 1,
+   "n": "Waterproofing Membrane Sheet",
+   "kw": "waterproofing membrane sheet",
+   "h1": "Waterproofing Membrane Sheet Installation",
+   "lead": "Supply and installation of membrane sheets.",
+   "intro": [
+    "We supply and install membrane sheets.",
+    "Paragon Chemical Services installs membranes with properly sealed laps and edges, the details that decide if a membrane lasts."
+   ],
+   "focus": [
+    "Supply and install",
+    "Correct overlaps",
+    "Flat roofs",
+    "Warranty"
+   ],
+   "img": "large-white-membrane-roof.webp",
+   "ims": [
+    "large-white-membrane-roof.webp",
+    "waterproofing-membrane-sheet-work-photo-2.webp",
+    "waterproofing-membrane-sheet-work-photo-3.webp",
+    "waterproofing-membrane-sheet-work-photo-4.webp"
+   ],
+   "stock": false,
+   "url": "/services/bitumen-membrane-waterproofing/waterproofing-membrane-sheet/"
+  },
+  {
+   "si": 13,
+   "v": 2,
+   "n": "Liquid Waterproofing Membrane",
+   "kw": "liquid membrane",
+   "h1": "Liquid Waterproofing Membrane",
+   "lead": "A seamless liquid membrane.",
+   "intro": [
+    "A liquid membrane gives a seamless layer.",
+    "Paragon Chemical Services installs membranes with properly sealed laps and edges, the details that decide if a membrane lasts."
+   ],
+   "focus": [
+    "Seamless",
+    "Complex roofs",
+    "Roller applied",
+    "Flexible"
+   ],
+   "img": "liquid-membrane-project-in-karachi.webp",
+   "ims": [
+    "liquid-membrane-project-in-karachi.webp",
+    "bitumen-membrane-waterproofing-being-torched-onto-a-roof.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing-4.webp",
+    "paragon-applicators-at-work-on-a-roof-waterproofing-2.webp"
+   ],
+   "stock": false,
+   "url": "/services/bitumen-membrane-waterproofing/liquid-waterproofing-membrane/"
+  }
+ ],
+ "steps_img": [
+  "paragon-applicators-at-work-on-a-roof-waterproofing.webp",
+  "basement-walls-coated-with-waterproofing.webp",
+  "paragon-applicators-at-work-on-a-roof-waterproofing-4.webp",
+  "finished-white-roof-in-karachi.webp"
+ ]
+}
