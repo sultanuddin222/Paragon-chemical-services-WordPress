@@ -13,7 +13,7 @@ $pcs_wa    = pcs_wa( 'waterproofing products' );
 pcs_part(
 	'page-hero',
 	array(
-		'img'      => 'durovex-and-flexora-waterproofing-products-on-a-rooftop.webp',
+		'img'      => 'durovex-and-flexora-waterproofing-product-packs.webp',
 		'img_alt'  => 'Durovex and Flexora waterproofing product packs',
 		'crumbs'   => array( array( 'Home', home_url( '/' ) ), array( 'Products', '' ) ),
 		'eyebrow'  => 'Our products',

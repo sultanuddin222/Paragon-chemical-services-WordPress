@@ -50,6 +50,7 @@ $pcs_svcs            = pcs_services()['services'];
 		?>
 	</div>
 </footer>
+<button type="button" class="to-top" aria-label="<?php esc_attr_e( 'Back to top', 'paragon' ); ?>"><?php echo pcs_icon( 'down', 22 ); // phpcs:ignore ?></button>
 <a class="wa-float pulse" href="<?php echo esc_url( pcs_wa( 'roof waterproofing' ) ); ?>" aria-label="<?php esc_attr_e( 'Chat on WhatsApp', 'paragon' ); ?>"><?php echo pcs_icon( 'wa', 30 ); // phpcs:ignore ?></a>
 <?php wp_footer(); ?>
 </body>

@@ -15,14 +15,25 @@
 			menuBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
 			menuBtn.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
 			mobile.hidden = open;
+			document.body.classList.toggle('menu-open', !open);
 		});
 		document.addEventListener('keydown', function (e) {
 			if (e.key === 'Escape' && !mobile.hidden) {
 				mobile.hidden = true;
+				document.body.classList.remove('menu-open');
 				menuBtn.setAttribute('aria-expanded', 'false');
 				menuBtn.focus();
 			}
 		});
+	}
+
+	/* Back to top */
+	var toTop = $('.to-top');
+	if (toTop) {
+		var onTop = function () { toTop.classList.toggle('is-on', window.scrollY > 600); };
+		window.addEventListener('scroll', onTop, { passive: true });
+		onTop();
+		toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }); });
 	}
 
 	/* Mega menu: close on Escape */
