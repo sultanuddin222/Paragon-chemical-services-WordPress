@@ -25,8 +25,8 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		wp_enqueue_style( 'pcs-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap', array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
-		wp_enqueue_style( 'pcs-main', PCS_URI . '/assets/css/main.css', array(), PCS_VERSION );
-		wp_enqueue_script( 'pcs-main', PCS_URI . '/assets/js/main.js', array(), PCS_VERSION, array( 'strategy' => 'defer', 'in_footer' => true ) );
+		wp_enqueue_style( 'pcs-main', PCS_URI . '/assets/css/main.css', array(), PCS_VERSION . '.' . filemtime( PCS_DIR . '/assets/css/main.css' ) );
+		wp_enqueue_script( 'pcs-main', PCS_URI . '/assets/js/main.js', array(), PCS_VERSION . '.' . filemtime( PCS_DIR . '/assets/js/main.js' ), array( 'strategy' => 'defer', 'in_footer' => true ) );
 	}
 );
 
