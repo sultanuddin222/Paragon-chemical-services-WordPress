@@ -109,3 +109,22 @@ function pcs_favicons() {
 add_action( 'wp_head', 'pcs_favicons', 5 );
 add_action( 'admin_head', 'pcs_favicons' );
 add_action( 'login_head', 'pcs_favicons' );
+
+/**
+ * After each deploy (theme version change), clear WP Rocket's page cache once, so visitors do
+ * not keep seeing pages built with the previous version of the theme. Without a page-cache
+ * plugin nothing happens. It does not preload: pages rebuild as they are visited.
+ */
+add_action(
+	'init',
+	function () {
+		if ( get_option( 'pcs_deployed_version' ) === PCS_VERSION ) {
+			return;
+		}
+		update_option( 'pcs_deployed_version', PCS_VERSION, true );
+		if ( function_exists( 'rocket_clean_domain' ) ) {
+			rocket_clean_domain();
+		}
+	},
+	99
+);
