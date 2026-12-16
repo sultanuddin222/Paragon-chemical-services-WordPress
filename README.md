@@ -32,6 +32,13 @@ Custom WordPress theme for paragonchemicalservices.pk, built from the approved "
 4. Go to **Appearance > Paragon setup** and click **Run the import**. It runs in small batches and is safe to run again: it creates or updates the 80 pages, imports the photos, fills Yoast fields, sets Home as the front page and Blog as the posts page, and sets pretty permalinks if none are set.
 5. Check contact details under **Appearance > Customize > Paragon contact details** (WhatsApp number, phones, email, address, Facebook, map).
 
+## Old URLs and the live cutover
+
+- `paragon/data/redirects.json` lists 301 redirects from old live URLs to their new pages (paths relative to the site root, so they also work on /dev). The query string is kept, so `gclid` and `utm_` tags from ads survive. Redirected old pages are left out of the Yoast sitemap.
+- The ad landing pages (`/roof-waterproofing-landing-page/` and `/roof-waterproofing-landing-page-2/`) are never redirected and never touched by the importer. Give them Elementor's **Elementor Canvas** template, or the theme's **Full width (page builder)** template to keep the site header and footer.
+- The blog lives in its own WordPress install at `/blogs/`. Switching this theme on the main site does not change it. The menu's Blog link goes to the URL under Appearance > Customize > Paragon contact details (default `https://paragonchemicalservices.pk/blogs/`).
+- On the live site, run the importer with the "replace the body text" box ticked, so old Elementor layouts stop showing on the imported pages.
+
 ## Things to confirm before going live
 
 These are estimates used so the design has no placeholders. Please confirm or correct them:

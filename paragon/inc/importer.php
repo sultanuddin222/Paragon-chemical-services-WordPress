@@ -84,7 +84,7 @@ function pcs_setup_page() {
 		</table>
 		<form id="pcs-import" style="margin-top:20px;max-width:760px">
 			<p><label><input type="checkbox" name="overwrite" value="1" checked> <?php esc_html_e( 'Overwrite SEO title, meta description, focus keyword and image alt text that already have values (recommended: the old site has placeholder text in its meta descriptions).', 'paragon' ); ?></label></p>
-			<p><label><input type="checkbox" name="content" value="1"> <?php esc_html_e( 'Also replace the body text of service pages that already exist with the new intro text.', 'paragon' ); ?></label></p>
+			<p><label><input type="checkbox" name="content" value="1"> <?php esc_html_e( 'Also replace the body text of service pages that already exist with the new intro text, and switch off old Elementor layouts on the imported pages (tick this on the live site). Pages the importer does not create, such as the ad landing pages, are never touched.', 'paragon' ); ?></label></p>
 			<p><button type="submit" class="button button-primary button-hero" <?php disabled( ! $yoast ); ?>><?php esc_html_e( 'Run the import', 'paragon' ); ?></button></p>
 		</form>
 		<div id="pcs-progress" style="max-width:760px;display:none">
@@ -284,6 +284,12 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 				$args['post_content'] = $body;
 			}
 			unset( $args['post_title'] ); // Keep titles editors may have changed.
+			if ( $content && get_post_meta( $existing->ID, '_elementor_edit_mode', true ) ) {
+				// An old Elementor page (live site): stop Elementor drawing its old layout over the new
+				// template. Its Elementor data stays, so setting the backup value back restores it.
+				update_post_meta( $existing->ID, '_pcs_elementor_edit_mode_backup', get_post_meta( $existing->ID, '_elementor_edit_mode', true ) );
+				delete_post_meta( $existing->ID, '_elementor_edit_mode' );
+			}
 			$id     = wp_update_post( $args, true );
 			$action = 'Updated';
 		} else {
