@@ -609,3 +609,38 @@ body.menu-open .wa-float, body.menu-open .to-top { display: none; }
 @media (prefers-reduced-motion: reduce) {
 	*, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Ad landing pages (page-templates/tpl-landing.php) */
+.lp-head-cta { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.lp-hero .page-hero-in { padding-top: 72px; padding-bottom: 80px; }
+.lp-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, rgba(2, 17, 73, .94) 0%, rgba(2, 17, 73, .82) 50%, rgba(2, 17, 73, .55) 100%); }
+.lp-hero .page-hero-in { z-index: 2; }
+.lp-hero .ticks { margin-top: 20px; }
+.lp-hero-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 4px solid rgba(255, 255, 255, .9); }
+.lp-hero-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lp-contact { display: grid; gap: 12px; padding: 28px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .22); border-radius: var(--r-lg); backdrop-filter: blur(10px); color: #fff; }
+.lp-contact-h { font-family: var(--head); font-weight: 600; font-size: 22px; }
+.lp-num { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: #fff; color: var(--navy); font-family: var(--head); font-weight: 600; font-size: 18px; text-decoration: none; transition: transform .2s; }
+.lp-num:hover { transform: translateY(-2px); color: var(--blue); }
+.lp-num.is-wa { background: var(--wa); color: #fff; }
+.lp-num.is-wa:hover { color: #fff; }
+.lp-sub { font-size: 18px; color: var(--muted); max-width: 720px; margin-left: auto; margin-right: auto; }
+.lp-card { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 28px; transition: transform .25s var(--ease), box-shadow .25s; }
+.lp-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.lp-card p { color: var(--muted); font-size: 16px; }
+.lp-features { margin-top: -72px; position: relative; z-index: 3; }
+.lp-features .lp-card { box-shadow: var(--shadow-lg); }
+.lp-benefits, .lp-reviews { margin-top: 40px; }
+.lp-steps { list-style: none; padding: 0; margin: 40px 0 0; counter-reset: none; }
+.lp-step-n { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--blue); color: #fff; font-family: var(--head); font-weight: 700; font-size: 20px; margin-bottom: 16px; }
+.lp-gal-head { margin-bottom: 36px; }
+.lp-logos { max-width: 900px; margin-left: auto; margin-right: auto; }
+.lp-close { align-items: center; }
+.lp-close .lp-contact { background: rgba(255, 255, 255, .06); }
+.lp-footer .footer-base { justify-content: center; }
+@media (max-width: 820px) {
+	.lp-head-cta .btn span { display: none; }
+	.lp-head-cta .btn { padding: 10px; }
+	.lp-features { margin-top: 0; }
+	.lp-hero .page-hero-in { padding-top: 48px; padding-bottom: 56px; }
+}
