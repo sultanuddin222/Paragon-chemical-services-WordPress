@@ -23,7 +23,7 @@ while ( have_posts() ) :
 		<div class="hero-shade"></div>
 		<div class="wrap page-hero-in">
 			<div class="slidein page-hero-main">
-				<?php pcs_breadcrumbs( array( array( 'Home', home_url( '/' ) ), array( 'Blog', pcs_page_url( 'blog' ) ), array( get_the_title(), '' ) ) ); ?>
+				<?php pcs_breadcrumbs( array( array( 'Home', home_url( '/' ) ), array( 'Blog', pcs_blog_url() ), array( get_the_title(), '' ) ) ); ?>
 				<span class="eyebrow eyebrow-light"><?php echo esc_html( ( $pcs_cat ? $pcs_cat[0]->name . ' · ' : '' ) . get_the_date( 'M j, Y' ) . ' · ' . $pcs_wpm . ' min read' ); ?></span>
 				<h1 class="h1"><?php the_title(); ?></h1>
 				<?php if ( has_excerpt() ) : ?>

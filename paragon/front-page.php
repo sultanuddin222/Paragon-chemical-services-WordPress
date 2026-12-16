@@ -226,7 +226,7 @@ if ( $pcs_posts ) :
 	?>
 	<section id="blog" class="band-soft" aria-labelledby="blogh">
 		<div class="wrap section stack">
-			<div class="section-head row rv"><div><span class="eyebrow">Blog</span><h2 id="blogh">Roof Waterproofing Tips &amp; Guides</h2></div><a class="link-arrow" href="<?php echo esc_url( pcs_page_url( 'blog' ) ); ?>">Read all articles<?php echo pcs_icon( 'arrow', 16 ); // phpcs:ignore ?></a></div>
+			<div class="section-head row rv"><div><span class="eyebrow">Blog</span><h2 id="blogh">Roof Waterproofing Tips &amp; Guides</h2></div><a class="link-arrow" href="<?php echo esc_url( pcs_blog_url() ); ?>">Read all articles<?php echo pcs_icon( 'arrow', 16 ); // phpcs:ignore ?></a></div>
 			<div class="grid-3">
 				<?php
 				foreach ( $pcs_posts as $pcs_post ) :

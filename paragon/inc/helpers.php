@@ -348,3 +348,13 @@ function pcs_product_for_page() {
 function pcs_page_url( $slug ) {
 	return home_url( '/' . trim( $slug, '/' ) . '/' );
 }
+
+/**
+ * URL of the blog index: the posts page (/blogs/), which also keeps the old blog's URLs.
+ *
+ * @return string
+ */
+function pcs_blog_url() {
+	$id = (int) get_option( 'page_for_posts' );
+	return $id ? get_permalink( $id ) : home_url( '/blogs/' );
+}

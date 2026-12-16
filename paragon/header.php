@@ -17,7 +17,7 @@ $pcs_nav = array(
 	array( 'Services', pcs_page_url( 'services' ), false ),
 	array( 'Projects', pcs_page_url( 'projects' ), is_page( 'projects' ) ),
 	array( 'Products', pcs_page_url( 'products' ), is_page( 'products' ) || ( is_page() && pcs_product_for_page() ) ),
-	array( 'Blog', pcs_page_url( 'blog' ), is_home() || is_singular( 'post' ) || is_category() ),
+	array( 'Blog', pcs_blog_url(), is_home() || is_singular( 'post' ) || is_category() ),
 	array( 'FAQs', pcs_page_url( 'faqs' ), is_page( 'faqs' ) ),
 	array( 'Contact', pcs_page_url( 'contact-us' ), is_page( 'contact-us' ) ),
 );

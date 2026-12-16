@@ -27,7 +27,7 @@ $pcs_cats = get_categories( array( 'hide_empty' => true ) );
 <section class="wrap section stack">
 	<?php if ( $pcs_cats && count( $pcs_cats ) > 1 ) : ?>
 		<nav class="chips center" aria-label="<?php esc_attr_e( 'Blog categories', 'paragon' ); ?>">
-			<a class="chip" href="<?php echo esc_url( pcs_page_url( 'blog' ) ); ?>"<?php echo is_home() ? ' aria-current="page"' : ''; ?>>All</a>
+			<a class="chip" href="<?php echo esc_url( pcs_blog_url() ); ?>"<?php echo is_home() ? ' aria-current="page"' : ''; ?>>All</a>
 			<?php foreach ( $pcs_cats as $c ) : ?>
 				<a class="chip" href="<?php echo esc_url( get_category_link( $c ) ); ?>"<?php echo is_category( $c->term_id ) ? ' aria-current="page"' : ''; ?>><?php echo esc_html( $c->name ); ?></a>
 			<?php endforeach; ?>

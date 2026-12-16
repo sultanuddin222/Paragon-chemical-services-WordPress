@@ -115,7 +115,8 @@ function pcs_generated_seo( $post ) {
 	$title = wp_strip_all_tags( get_the_title( $post ) );
 	$brand = ' | Paragon Chemical';
 	$t     = strlen( $title . $brand ) <= 60 ? $title . $brand : $title;
-	$text  = $post->post_excerpt ? $post->post_excerpt : wp_strip_all_tags( strip_shortcodes( $post->post_content ) );
+	// Block tags become spaces, so sentences from separate paragraphs and headings do not run together.
+	$text  = $post->post_excerpt ? $post->post_excerpt : wp_strip_all_tags( preg_replace( '#</(p|h[1-6]|li|div|td|blockquote)>|<br\s*/?>#i', ' ', strip_shortcodes( $post->post_content ) ) );
 	$text  = trim( preg_replace( '/\s+/', ' ', $text ) );
 	$desc  = '';
 	foreach ( preg_split( '/(?<=[.!?])\s+/', $text ) as $sentence ) {
@@ -128,7 +129,7 @@ function pcs_generated_seo( $post ) {
 		$desc = wp_html_excerpt( $text, 150, '...' );
 	}
 	// Focus keyword: the title without a leading question word, lower case, up to five words.
-	$kw = strtolower( preg_replace( '/^(how|what|why|which|where|when|is|are|can|do|does)\s+/i', '', $title ) );
+	$kw = strtolower( preg_replace( '/^(how to|how|what|why|which|where|when|is|are|can|do|does)\s+/i', '', $title ) );
 	$kw = implode( ' ', array_slice( preg_split( '/\s+/', preg_replace( '/[^a-z0-9\s-]/', '', $kw ) ), 0, 5 ) );
 	return array(
 		'title' => $t,
