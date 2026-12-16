@@ -186,6 +186,7 @@ function pcs_import_landing_pages( $overwrite ) {
 			continue;
 		}
 		if ( $existing ) {
+			pcs_backup_post( $existing->ID );
 			$id     = $existing->ID;
 			$action = 'Updated';
 			if ( 'publish' !== $existing->post_status ) {
@@ -208,6 +209,9 @@ function pcs_import_landing_pages( $overwrite ) {
 				true
 			);
 			$action = 'Created';
+			if ( ! is_wp_error( $id ) ) {
+				pcs_backup_created( $id );
+			}
 		}
 		if ( is_wp_error( $id ) ) {
 			$log[] = 'Could not save /' . $slug . '/: ' . $id->get_error_message();
