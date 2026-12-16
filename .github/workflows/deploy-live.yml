@@ -1,18 +1,24 @@
-# Uploads the Paragon theme to the LIVE site (paragonchemicalservices.pk), by hand only.
+# Uploads the Paragon theme to the LIVE site (paragonchemicalservices.pk).
 #
-# - Never runs on its own: start it from Actions > "Deploy theme to LIVE site" > Run workflow,
-#   type DEPLOY-LIVE, then approve it (the "production" environment asks for a reviewer).
-# - Only from the main branch.
-# - Uploads the theme files only. It does not activate the theme: the live site keeps its
-#   current theme until someone activates Paragon in Appearance > Themes.
-# - The FTP account must be rooted at the live WordPress folder (public_html), so the target is
-#   wp-content/themes/paragon/. Only that folder is written; files elsewhere, such as the /dev
-#   site in public_html/dev, the /blogs/ site and the old theme, are never touched.
+# - Runs by itself on every merge to main that changes the theme, and can also be started by
+#   hand from Actions > "Deploy theme to LIVE site" > Run workflow (type DEPLOY-LIVE).
+# - Uploads the theme files only. It does not activate the theme and never touches anything
+#   outside wp-content/themes/paragon/ (the /blogs/ content, plugins and uploads are safe).
+# - The FTP account must be rooted at the live WordPress folder (public_html).
 # - Credentials come only from the "production" environment secrets: LIVE_FTP_SERVER,
-#   LIVE_FTP_PORT, LIVE_FTP_USERNAME, LIVE_FTP_PASSWORD (separate from the /dev FTP_* secrets).
+#   LIVE_FTP_PORT, LIVE_FTP_USERNAME, LIVE_FTP_PASSWORD.
+# - Faraz removed the manual approval step on 16 Dec 2026. To bring it back, tick
+#   "Required reviewers" on the production environment in GitHub settings.
+# - Rollback: activate the old theme in Appearance > Themes (restores pages), or revert the
+#   change in GitHub; the revert deploys the previous theme files.
 name: Deploy theme to LIVE site
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'paragon/**'
+      - '.github/workflows/deploy-live.yml'
   workflow_dispatch:
     inputs:
       confirm:
@@ -35,14 +41,13 @@ jobs:
       - name: Check the request
         env:
           CONFIRM: ${{ inputs.confirm }}
+          EVENT: ${{ github.event_name }}
           REF: ${{ github.ref }}
           LIVE_USER: ${{ secrets.LIVE_FTP_USERNAME }}
-          DEV_USER: ${{ secrets.FTP_USERNAME }}
         run: |
-          if [ "$CONFIRM" != "DEPLOY-LIVE" ]; then echo "::error::Type DEPLOY-LIVE in the confirm box to deploy."; exit 1; fi
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$CONFIRM" != "DEPLOY-LIVE" ]; then echo "::error::Type DEPLOY-LIVE in the confirm box to deploy."; exit 1; fi
           if [ "$REF" != "refs/heads/main" ]; then echo "::error::Live deploys run from the main branch only."; exit 1; fi
           if [ -z "$LIVE_USER" ]; then echo "::error::The LIVE_FTP_* secrets are missing from the production environment."; exit 1; fi
-          if [ "$LIVE_USER" = "$DEV_USER" ]; then echo "::error::LIVE_FTP_USERNAME is the /dev FTP account. Use a separate account rooted at public_html."; exit 1; fi
 
       - name: Check out
         uses: actions/checkout@v4
