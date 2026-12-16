@@ -26,14 +26,13 @@ add_action(
 			'address'       => array( __( 'Office address', 'paragon' ), '' ),
 			'facebook'      => array( __( 'Facebook page URL', 'paragon' ), '' ),
 			'maps'          => array( __( 'Google Maps link', 'paragon' ), '' ),
-			'blog_url'      => array( __( 'Blog link in the menu (the separate blog at /blogs/)', 'paragon' ), '' ),
 		);
 		foreach ( $fields as $key => $f ) {
 			$wp_customize->add_setting(
 				'pcs_' . $key,
 				array(
 					'default'           => '',
-					'sanitize_callback' => in_array( $key, array( 'facebook', 'maps', 'blog_url' ), true ) ? 'esc_url_raw' : 'sanitize_text_field',
+					'sanitize_callback' => in_array( $key, array( 'facebook', 'maps' ), true ) ? 'esc_url_raw' : 'sanitize_text_field',
 				)
 			);
 			$wp_customize->add_control(

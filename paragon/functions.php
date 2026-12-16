@@ -18,3 +18,5 @@ require PCS_DIR . '/inc/seo.php';
 require PCS_DIR . '/inc/schema.php';
 require PCS_DIR . '/inc/importer.php';
 require PCS_DIR . '/inc/redirects.php';
+require PCS_DIR . '/inc/blog.php';
+require PCS_DIR . '/inc/blog-import.php';

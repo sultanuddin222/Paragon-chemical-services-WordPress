@@ -7,7 +7,8 @@
  * 2. Pages: creates or updates the 80 pages (home, 9 main pages, 70 service pages) with
  *    their templates, parents, featured images and Yoast SEO title, meta description and
  *    focus keyword from data/seo.json.
- * 3. Finish: sets the static front page and posts page, and pretty permalinks if none are set.
+ * 3. Blog (optional): copies the posts of the old blog at /blogs/ (see inc/blog-import.php).
+ * 4. Finish: sets the static front page and posts page, and pretty permalinks if none are set.
  *
  * Locked until Yoast SEO is active. Safe to run again: it finds existing images and pages
  * instead of duplicating them.
@@ -34,7 +35,7 @@ function pcs_import_plan() {
 		'/projects/'         => array( 'page-templates/tpl-projects.php', 'tile-roof-coated-with-waterproof-paint-in-karachi.webp' ),
 		'/contact-us/'       => array( 'page-templates/tpl-contact.php', 'paragon-applicators-at-work-on-a-roof-waterproofing.webp' ),
 		'/faqs/'             => array( 'page-templates/tpl-faqs.php', 'blue-membrane-roof-finished-by-paragon.webp' ),
-		'/blog/'             => array( '', 'worker-applying-heat-proofing-coating.webp' ),
+		'/blogs/'            => array( '', 'worker-applying-heat-proofing-coating.webp' ),
 		'/products/'         => array( 'page-templates/tpl-products.php', 'durovex-and-flexora-waterproofing-product-packs.webp' ),
 		'/products/durovex/' => array( 'page-templates/tpl-product.php', 'durovex-acrylic-waterproofing-polymer-110-kg-drum.webp' ),
 		'/products/flexora/' => array( 'page-templates/tpl-product.php', 'flexora-elastomeric-waterproofing-coating-18-kg-bucket.webp' ),
@@ -85,6 +86,7 @@ function pcs_setup_page() {
 		<form id="pcs-import" style="margin-top:20px;max-width:760px">
 			<p><label><input type="checkbox" name="overwrite" value="1" checked> <?php esc_html_e( 'Overwrite SEO title, meta description, focus keyword and image alt text that already have values (recommended: the old site has placeholder text in its meta descriptions).', 'paragon' ); ?></label></p>
 			<p><label><input type="checkbox" name="content" value="1"> <?php esc_html_e( 'Also replace the body text of service pages that already exist with the new intro text, and switch off old Elementor layouts on the imported pages (tick this on the live site). Pages the importer does not create, such as the ad landing pages, are never touched.', 'paragon' ); ?></label></p>
+			<?php pcs_blog_import_fields(); ?>
 			<p><button type="submit" class="button button-primary button-hero" <?php disabled( ! $yoast ); ?>><?php esc_html_e( 'Run the import', 'paragon' ); ?></button></p>
 		</form>
 		<div id="pcs-progress" style="max-width:760px;display:none">
@@ -105,9 +107,11 @@ function pcs_setup_page() {
 			form.querySelector('button').disabled = true;
 			document.getElementById('pcs-progress').style.display = 'block';
 			const fd0 = new FormData(form);
-			const all = totals.images + totals.pages;
+			let all = totals.images + totals.pages;
 			let done = 0;
-			for (const step of ['images', 'pages', 'finish']) {
+			const blog = !!fd0.get('blog');
+			const steps = blog ? ['images', 'pages', 'blogprep', 'blogposts', 'finish'] : ['images', 'pages', 'finish'];
+			for (const step of steps) {
 				let offset = 0;
 				while (true) {
 					const fd = new FormData();
@@ -117,6 +121,9 @@ function pcs_setup_page() {
 					fd.append('offset', offset);
 					fd.append('overwrite', fd0.get('overwrite') ? '1' : '');
 					fd.append('content', fd0.get('content') ? '1' : '');
+					fd.append('blog', blog ? '1' : '');
+					fd.append('blog_source', fd0.get('blog_source') || '');
+					if (step === 'blogprep' && fd0.get('blog_wxr') && fd0.get('blog_wxr').size) { fd.append('blog_wxr', fd0.get('blog_wxr')); }
 					let res;
 					try {
 						res = await (await fetch(ajaxurl, { method: 'POST', body: fd, credentials: 'same-origin' })).json();
@@ -127,6 +134,7 @@ function pcs_setup_page() {
 					}
 					if (!res.success) { status.textContent = 'Stopped: ' + (res.data || 'error'); form.querySelector('button').disabled = false; return; }
 					(res.data.log || []).forEach(say);
+					if (res.data.total) { all += res.data.total; }
 					done += res.data.count || 0;
 					bar.style.width = Math.min(100, Math.round(done / all * 100)) + '%';
 					status.textContent = 'Working on ' + step + '... ' + done + ' of ' + all;
@@ -168,8 +176,16 @@ add_action(
 			wp_send_json_success( pcs_import_images( $offset, $overwrite ) );
 		} elseif ( 'pages' === $step ) {
 			wp_send_json_success( pcs_import_pages( $offset, $overwrite, $content ) );
+		} elseif ( 'blogprep' === $step ) {
+			wp_send_json_success( pcs_blog_import_prepare( pcs_blog_source_from_request() ) );
+		} elseif ( 'blogposts' === $step ) {
+			wp_send_json_success( pcs_blog_import_posts( pcs_blog_source_from_request(), $offset, $overwrite ) );
 		} elseif ( 'finish' === $step ) {
-			wp_send_json_success( pcs_import_finish() );
+			$done = pcs_import_finish();
+			if ( ! empty( $_POST['blog'] ) ) {
+				$done['log'] = array_merge( pcs_blog_import_finish(), $done['log'] );
+			}
+			wp_send_json_success( $done );
 		}
 		wp_send_json_error( 'Unknown step.' );
 	}
@@ -269,6 +285,10 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 		}
 
 		$existing = '/' === $path ? ( get_option( 'page_on_front' ) ? get_post( (int) get_option( 'page_on_front' ) ) : get_page_by_path( 'home' ) ) : get_page_by_path( implode( '/', $parts ) );
+		if ( ! $existing && '/blogs/' === $path ) {
+			// The blog index moved from /blog/ to /blogs/ (the old blog's address): reuse the old page.
+			$existing = get_page_by_path( 'blog' );
+		}
 		$body     = isset( $svc[ $path ] ) ? '<p>' . implode( "</p>\n<p>", array_map( 'esc_html', $svc[ $path ]['intro'] ) ) . '</p>' : '';
 
 		$args = array(
@@ -283,7 +303,9 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 			if ( $body && ( $content || '' === trim( $existing->post_content ) ) ) {
 				$args['post_content'] = $body;
 			}
-			unset( $args['post_title'] ); // Keep titles editors may have changed.
+			if ( '/blogs/' !== $path ) {
+				unset( $args['post_title'] ); // Keep titles editors may have changed.
+			}
 			if ( $content && get_post_meta( $existing->ID, '_elementor_edit_mode', true ) ) {
 				// An old Elementor page (live site): stop Elementor drawing its old layout over the new
 				// template. Its Elementor data stays, so setting the backup value back restores it.
@@ -325,7 +347,7 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 function pcs_import_finish() {
 	$log  = array();
 	$home = get_page_by_path( 'home' );
-	$blog = get_page_by_path( 'blog' );
+	$blog = get_page_by_path( 'blogs' );
 	if ( $home ) {
 		update_option( 'show_on_front', 'page' );
 		update_option( 'page_on_front', $home->ID );

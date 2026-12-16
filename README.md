@@ -29,15 +29,27 @@ Custom WordPress theme for paragonchemicalservices.pk, built from the approved "
    `FTP_SERVER`, `FTP_PORT` (21), `FTP_USERNAME`, `FTP_PASSWORD`. Never put these in a file.
 2. **Deploy**: merge to `main`, or run "Deploy theme to /dev" from the Actions tab. It checks PHP syntax, then uploads `paragon/` to `wp-content/themes/paragon/` relative to the FTP account, which must be rooted at public_html/dev.
 3. In the /dev WordPress admin: install and activate **Yoast SEO**, then activate the **Paragon** theme (Appearance > Themes).
-4. Go to **Appearance > Paragon setup** and click **Run the import**. It runs in small batches and is safe to run again: it creates or updates the 80 pages, imports the photos, fills Yoast fields, sets Home as the front page and Blog as the posts page, and sets pretty permalinks if none are set.
+4. Go to **Appearance > Paragon setup** and click **Run the import**. It runs in small batches and is safe to run again: it creates or updates the 80 pages, imports the photos, fills Yoast fields, copies the posts of the old blog (see "Blog" below), sets Home as the front page and Blogs (/blogs/) as the posts page, and sets pretty permalinks if none are set.
 5. Check contact details under **Appearance > Customize > Paragon contact details** (WhatsApp number, phones, email, address, Facebook, map).
 
 ## Old URLs and the live cutover
 
 - `paragon/data/redirects.json` lists 301 redirects from old live URLs to their new pages (paths relative to the site root, so they also work on /dev). The query string is kept, so `gclid` and `utm_` tags from ads survive. Redirected old pages are left out of the Yoast sitemap.
 - The ad landing pages (`/roof-waterproofing-landing-page/` and `/roof-waterproofing-landing-page-2/`) are never redirected and never touched by the importer. Give them Elementor's **Elementor Canvas** template, or the theme's **Full width (page builder)** template to keep the site header and footer.
-- The blog lives in its own WordPress install at `/blogs/`. Switching this theme on the main site does not change it. The menu's Blog link goes to the URL under Appearance > Customize > Paragon contact details (default `https://paragonchemicalservices.pk/blogs/`).
+- The blog moves onto the main site (see "Blog" below). `/blog/` redirects to `/blogs/`, and the old blog's sitemap files redirect to the main site's.
 - On the live site, run the importer with the "replace the body text" box ticked, so old Elementor layouts stop showing on the imported pages.
+
+## Blog (posts from the old blog at /blogs/)
+
+The old blog is a separate WordPress install in the `/blogs/` folder. Paragon setup copies it into this site, so there is one site to maintain:
+
+- Leave the box **Copy all posts... from the old blog** ticked and the old blog address as `https://paragonchemicalservices.pk/blogs/`. The importer reads the old blog's public REST API; nothing is installed there.
+- It copies every post (title, slug, date, last-updated date, content, categories), downloads the featured images and in-post images into the Media Library with their alt text, and tidies the pasted HTML (inline styles, empty paragraphs, H1s inside posts).
+- Yoast: each post gets the SEO title, meta description, canonical, social titles, descriptions and image, and noindex setting the old blog shows. Yoast does not publish the focus keyword, so for the original focus keywords (and Yoast's exact stored values) also upload the old blog's export file: in the old blog's admin, **Tools > Export > Posts > Download Export File**, then choose that file in Paragon setup. Without it, a focus keyword is generated from the post title. Category SEO titles and descriptions are copied too.
+- Addresses do not change: the permalink structure becomes `/blogs/%postname%/` and the Blogs page is the posts page, so posts stay at `/blogs/<post>/` and categories at `/blogs/category/<category>/`. No redirects are needed for posts.
+- Safe to run again. With "Overwrite" ticked, posts copied before are refreshed from the old blog; untick it to keep edits made on the new site.
+
+**Live cutover for the blog** (only with Faraz's go-ahead): with the theme active on the main site, run Paragon setup there (it reads the old blog while it is still online), check a few posts, then rename the `/blogs/` folder in File Manager (for example to `blogs-old`). From that moment the main site answers every `/blogs/...` address. Keep the renamed folder until Search Console shows the posts indexed under the main site's sitemap.
 
 ## Things to confirm before going live
 
