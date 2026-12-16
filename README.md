@@ -22,6 +22,7 @@ Custom WordPress theme for paragonchemicalservices.pk, built from the approved "
 - `paragon/data/seo.json` holds the SEO title, meta description and focus keyword for all 80 pages (one primary keyword per page, no duplicates). The importer writes them into Yoast.
 - New pages and posts: empty Yoast title, description and focus keyword are filled automatically on save.
 - Images: the importer adds every theme photo to the Media Library with alt text and a title. Any new upload gets alt text and a title from its file name.
+- Ad landing pages: `/roof-waterproofing-landing-page/` and `/roof-waterproofing-landing-page-2/` use the "Ad landing page" template (no site menu, call and WhatsApp buttons). Their text is in `paragon/data/landing.json`. The importer copies their photos from the old site into the Media Library and creates the two pages where missing; an existing Elementor page with the same slug is never touched. Ad tracking code goes in Appearance > Customize > Paragon ad landing pages.
 
 ## Set up the /dev site
 

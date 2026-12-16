@@ -1,0 +1,403 @@
+{
+ "roof-waterproofing-landing-page": {
+  "layout": "v1",
+  "title": "Roof Waterproofing Landing Page",
+  "seo": {
+   "title": "Roof Waterproofing Services | Paragon Chemical Services",
+   "desc": "Expert roof waterproofing in Karachi that prevents leaks, mold and water damage. Book your free roof inspection and estimate with Paragon today.",
+   "focus": "roof waterproofing company in karachi"
+  },
+  "hero": {
+   "img": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.16_a03d90bd.jpg",
+   "img_alt": "Paragon applicators waterproofing a roof in Karachi",
+   "h1": "Best Roof Waterproofing Company in Karachi",
+   "lead": "Paragon Chemical Services provides waterproofing for residential, commercial and industrial properties in Karachi, protecting them from water damage and moisture problems.",
+   "side_h": "Contact Us Today"
+  },
+  "why": {
+   "h2": "Why Clients Recommend Paragon Chemical Services",
+   "items": [
+    [
+     "team",
+     "Experienced and Skilled Team",
+     "Our technicians and engineers are trained in advanced waterproofing methods."
+    ],
+    [
+     "shield",
+     "High-Quality Materials",
+     "We use industry-approved products made to handle harsh weather conditions."
+    ],
+    [
+     "star",
+     "Commitment to Customer Satisfaction",
+     "We aim for long-term relationships and your satisfaction at every stage of the job."
+    ],
+    [
+     "list",
+     "Comprehensive Service Range",
+     "Roofs, basements, wall dampness and expansion joints, all from one team."
+    ],
+    [
+     "search",
+     "Attention to Detail",
+     "Careful work from the first inspection through to the final coat."
+    ],
+    [
+     "check",
+     "Cost-Effective and Durable Solutions",
+     "Protection that lasts, at a fair price, with very little upkeep needed."
+    ]
+   ]
+  },
+  "estimate": {
+   "h2": "Ready to Start? Get Your Free Roof Estimation Today!",
+   "text": "Our free, no-obligation estimate checks your roof’s condition and repair needs, and gives you clear options to protect and upgrade it.",
+   "btn": "Request Free Estimation"
+  },
+  "importance": {
+   "h2": "Importance of Having Roof Waterproofing Services",
+   "items": [
+    [
+     "drop",
+     "Prevents Leaks and Water Damage",
+     "A waterproof barrier stops seepage and protects the structure, ceilings and furnishings."
+    ],
+    [
+     "shield",
+     "Extends Roof Lifespan",
+     "Waterproofing resists weathering, cracking and wear from rain, sun and humidity."
+    ],
+    [
+     "home",
+     "Improves Energy Efficiency",
+     "Better insulation keeps the building cooler in summer and lowers utility bills."
+    ],
+    [
+     "check",
+     "Prevents Mold and Mildew Growth",
+     "Keeping moisture out protects your surfaces and the air you breathe indoors."
+    ],
+    [
+     "star",
+     "Enhances Property Value",
+     "A durable, low-maintenance roof is attractive to buyers and tenants."
+    ],
+    [
+     "list",
+     "Reduces Maintenance Costs",
+     "Fewer cracks, leaks and water pooling mean fewer repairs over the years."
+    ]
+   ]
+  },
+  "gallery": {
+   "h2": "Gallery",
+   "items": [
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.37.02_60b3d287.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 1"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.03_f937a243.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 2"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.16_a03d90bd.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 3"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.29.07_69901c29.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 4"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.22.12_5e455cb1.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 5"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.22.11_81d0e673.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 6"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2023-07-09-at-21.53.44.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 7"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2021/08/waterproofing-pic-1.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 8"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.55.02_1cacbf41.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 9"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.55.03_c0ebc90c.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 10"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.56.19_0c5ce43c.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 11"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.56.24_4c2cb57a.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 12"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.57.15_94eb1dbc.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 13"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.57.15_43455416.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 14"
+    }
+   ]
+  },
+  "protect": {
+   "h2": "Protect Your Roof, Protect Your Home",
+   "text": "Schedule your free estimate today and keep your roof in top condition with expert advice and service.",
+   "btn": "Book My Free Inspection"
+  },
+  "reviews": {
+   "h2": "Don’t Take Our Word For It",
+   "items": [
+    [
+     "Ahmed Raza",
+     "Basement waterproofing",
+     "From the first consultation to the finished job, the process was smooth. My basement has had no problems since, and the team was friendly and knowledgeable."
+    ],
+    [
+     "Ali Zafar",
+     "Bathroom waterproofing",
+     "Excellent work. The damp smell and the leaks in my bathroom are gone. Fair pricing and a very professional team."
+    ]
+   ]
+  },
+  "clients": {
+   "h2": "Our Clients",
+   "items": [
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c5.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/icipaint.jpg",
+     "alt": "ICI Paints logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/pak-army.jpg",
+     "alt": "Pakistan Army logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/pakistan-cables.jpg",
+     "alt": "Pakistan Cables logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/soneri-bank.jpg",
+     "alt": "Soneri Bank logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/suzuki.jpg",
+     "alt": "Suzuki logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c1.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c4.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    }
+   ]
+  },
+  "closing": {
+   "h2": "Looking for a Free Estimation for Your Roof Waterproofing Work?",
+   "text": "Get a free estimation for your roof and protect your investment, your home or your business. Contact us today to plan your roof waterproofing work.",
+   "side_h": "Contact Us Today"
+  }
+ },
+ "roof-waterproofing-landing-page-2": {
+  "layout": "v2",
+  "title": "Roof Waterproofing Landing Page 2",
+  "seo": {
+   "title": "Roof Waterproofing Services | Paragon Chemical Services",
+   "desc": "Roof waterproofing in Karachi that stops leaks, seepage and rain damage. Premium chemicals, skilled team, 3-year warranty. Book a free inspection.",
+   "focus": "roof waterproofing in karachi"
+  },
+  "hero": {
+   "img": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.16_a03d90bd.jpg",
+   "img_alt": "Paragon applicators waterproofing a roof in Karachi",
+   "eyebrow": "Trusted & Reliable",
+   "h1": "Roof Waterproofing in Karachi",
+   "lead": "Expert waterproofing that stops leaks, seepage and rain damage.",
+   "ticks": [
+    "Premium waterproofing chemicals",
+    "Skilled, experienced team",
+    "3-year warranty"
+   ]
+  },
+  "features": [
+   [
+    "shield",
+    "High Quality Materials",
+    "Premium waterproofing chemicals and membranes that resist moisture, UV and weather damage."
+   ],
+   [
+    "team",
+    "Experienced Team in Karachi",
+    "Technicians who know how Karachi’s climate affects roofs, and build work that lasts."
+   ],
+   [
+    "check",
+    "3-Year Warranty",
+    "Coverage against leaks caused by rain or sunlight."
+   ]
+  ],
+  "estimate": {
+   "h2": "Ready to Start? Get Your Free Roof Estimation Today!",
+   "text": "Book a free, no-obligation estimate. We check your roof’s condition and tell you exactly what it needs.",
+   "btn": "Request Free Estimation"
+  },
+  "steps": {
+   "eyebrow": "How It Works",
+   "h2": "How We Protect Your Roof from Leaks",
+   "items": [
+    [
+     "Free Inspection",
+     "We assess your roof and find every leak and weak spot."
+    ],
+    [
+     "Surface Preparation",
+     "We clean the surface, seal cracks and repair plaster or flashing."
+    ],
+    [
+     "Waterproofing Application",
+     "We apply the product that suits your roof type."
+    ],
+    [
+     "Final Treatment & Overseal",
+     "We seal all joints, edges and corners for a complete finish."
+    ]
+   ]
+  },
+  "gallery": {
+   "h2": "Latest Projects",
+   "text": "A few of our recent roof waterproofing jobs across Karachi. Tap a photo to see it larger.",
+   "btn": "View All Projects",
+   "items": [
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.56.24_4c2cb57a.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 1"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.56.19_0c5ce43c.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 2"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.55.03_c0ebc90c.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 3"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.55.02_1cacbf41.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 4"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.57.15_43455416.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 5"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/WhatsApp-Image-2024-10-13-at-18.57.15_94eb1dbc.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 6"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.16_a03d90bd.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 7"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.03_f937a243.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 8"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.37.02_60b3d287.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 9"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.29.09_7bb7b9e3.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 10"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.29.07_69901c29.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 11"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.22.12_5e455cb1.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 12"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.22.11_81d0e673.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 13"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2021/08/applying-insulated-blocks.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 14"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/07/WhatsApp-Image-2024-04-22-at-13.37.06_0596fe0c.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 15"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.37.05_4eb84abf.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 16"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/05/WhatsApp-Image-2024-04-22-at-13.29.12_613407c1.jpg",
+     "alt": "Roof waterproofing project by Paragon Chemical Services in Karachi, photo 17"
+    }
+   ]
+  },
+  "clients": {
+   "h2": "Our Clients",
+   "items": [
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c5.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/icipaint.jpg",
+     "alt": "ICI Paints logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/pak-army.jpg",
+     "alt": "Pakistan Army logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/pakistan-cables.jpg",
+     "alt": "Pakistan Cables logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/soneri-bank.jpg",
+     "alt": "Soneri Bank logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/suzuki.jpg",
+     "alt": "Suzuki logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c1.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    },
+    {
+     "src": "https://paragonchemicalservices.pk/wp-content/uploads/2024/11/c4.jpg",
+     "alt": "Client logo, a Paragon Chemical Services client"
+    }
+   ]
+  },
+  "protect": {
+   "h2": "Protect Your Roof, Protect Your Home",
+   "text": "Book your free estimation now, before a small leak becomes a costly repair.",
+   "btn": "Book My Free Inspection"
+  },
+  "closing": {
+   "h2": "Looking for a Free Estimation for Your Roof Waterproofing Work?",
+   "text": "Get a free estimation for your roof and protect your investment, your home or your business. Contact us today to plan your roof waterproofing work.",
+   "side_h": "Contact Us Today"
+  }
+ }
+}
