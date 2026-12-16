@@ -276,3 +276,162 @@ add_action(
 	},
 	20
 );
+
+/**
+ * Swap a live Elementor ad landing page for the Paragon version, at the same address.
+ *
+ * Nothing is lost and nothing changes address:
+ * - The slug, the published status and the page ID stay (so Google Ads links, Search Console
+ *   and any tracking tied to the page keep working).
+ * - The original is kept twice: on the page itself (template, Elementor switch, content, Yoast
+ *   fields; "Restore the original" puts them back) and as a private draft copy
+ *   "<slug>-original-elementor" with all its Elementor data, which Elementor can still open.
+ * - Site-wide tracking (Site Kit / Google Analytics, Chaty) is printed by plugins and stays.
+ *
+ * @param string $slug Landing page slug.
+ * @return string Result line.
+ */
+function pcs_landing_swap( $slug ) {
+	$data = pcs_data( 'landing' );
+	$page = isset( $data[ $slug ] ) ? get_page_by_path( $slug ) : null;
+	if ( ! $page ) {
+		return 'No page found at /' . $slug . '/.';
+	}
+	if ( get_post_meta( $page->ID, '_pcs_landing_original', true ) ) {
+		return '/' . $slug . '/ already uses the Paragon version.';
+	}
+	if ( ! get_post_meta( $page->ID, '_elementor_edit_mode', true ) ) {
+		return '/' . $slug . '/ is not an Elementor page; nothing to swap (run Paragon setup to apply the Paragon version).';
+	}
+	pcs_backup_post( $page->ID ); // Also covered by the theme-switch rollback.
+
+	// 1. Private draft copy of the whole page, Elementor data included.
+	$copy = wp_insert_post(
+		wp_slash(
+			array(
+				'post_type'    => 'page',
+				'post_status'  => 'draft',
+				'post_title'   => $page->post_title . ' (original Elementor)',
+				'post_name'    => $slug . '-original-elementor',
+				'post_content' => $page->post_content,
+			)
+		),
+		true
+	);
+	if ( is_wp_error( $copy ) ) {
+		return 'Stopped, nothing changed: could not save the safety copy (' . $copy->get_error_message() . ').';
+	}
+	foreach ( get_post_meta( $page->ID ) as $key => $values ) {
+		if ( in_array( $key, array( '_edit_lock', '_edit_last', '_pcs_landing_original' ), true ) ) {
+			continue;
+		}
+		delete_post_meta( $copy, $key ); // The theme may have auto-filled SEO fields on save.
+		foreach ( $values as $value ) {
+			add_post_meta( $copy, $key, wp_slash( maybe_unserialize( $value ) ) );
+		}
+	}
+	update_post_meta( $copy, '_yoast_wpseo_meta-robots-noindex', '1' );
+
+	// 2. Remember the page's own originals for a one-click restore.
+	$saved = array(
+		'copy'     => (int) $copy,
+		'template' => get_post_meta( $page->ID, '_wp_page_template', true ),
+		'edit'     => get_post_meta( $page->ID, '_elementor_edit_mode', true ),
+		'yoast'    => array(),
+	);
+	foreach ( get_post_meta( $page->ID ) as $key => $values ) {
+		if ( 0 === strpos( $key, '_yoast_wpseo_' ) ) {
+			$saved['yoast'][ $key ] = maybe_unserialize( $values[0] );
+		}
+	}
+	update_post_meta( $page->ID, '_pcs_landing_original', $saved );
+
+	// 3. Switch to the Paragon template; keep the address and the Elementor data.
+	delete_post_meta( $page->ID, '_elementor_edit_mode' );
+	update_post_meta( $page->ID, '_wp_page_template', PCS_LANDING_TEMPLATE );
+	pcs_set_yoast_meta( $page->ID, $data[ $slug ]['seo'], true );
+	clean_post_cache( $page->ID );
+	return 'Swapped /' . $slug . '/ to the Paragon version. Original kept (draft copy ID ' . $copy . ').';
+}
+
+/**
+ * Put a swapped landing page back exactly as it was.
+ *
+ * @param string $slug Landing page slug.
+ * @return string Result line.
+ */
+function pcs_landing_restore( $slug ) {
+	$page  = get_page_by_path( $slug );
+	$saved = $page ? get_post_meta( $page->ID, '_pcs_landing_original', true ) : null;
+	if ( ! $saved ) {
+		return '/' . $slug . '/ has no saved original to restore.';
+	}
+	update_post_meta( $page->ID, '_elementor_edit_mode', $saved['edit'] );
+	update_post_meta( $page->ID, '_wp_page_template', $saved['template'] ? $saved['template'] : 'default' );
+	foreach ( array_keys( get_post_meta( $page->ID ) ) as $key ) {
+		if ( 0 === strpos( $key, '_yoast_wpseo_' ) && ! array_key_exists( $key, $saved['yoast'] ) ) {
+			delete_post_meta( $page->ID, $key );
+		}
+	}
+	foreach ( $saved['yoast'] as $key => $value ) {
+		update_post_meta( $page->ID, $key, wp_slash( $value ) );
+	}
+	delete_post_meta( $page->ID, '_pcs_landing_original' );
+	clean_post_cache( $page->ID );
+	return 'Restored the original Elementor version of /' . $slug . '/. (Its draft copy ID ' . $saved['copy'] . ' is still in Pages > Drafts; delete it when you no longer need it.)';
+}
+
+/**
+ * Buttons on Appearance > Paragon setup.
+ */
+add_action(
+	'admin_post_pcs_landing',
+	function () {
+		check_admin_referer( 'pcs_landing' );
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die( 'You need administrator rights.' );
+		}
+		$slug = isset( $_POST['slug'] ) ? sanitize_title( wp_unslash( $_POST['slug'] ) ) : '';
+		$do   = isset( $_POST['do'] ) ? sanitize_key( wp_unslash( $_POST['do'] ) ) : '';
+		$msg  = 'swap' === $do ? pcs_landing_swap( $slug ) : pcs_landing_restore( $slug );
+		wp_safe_redirect( add_query_arg( 'pcs_msg', rawurlencode( $msg ), admin_url( 'themes.php?page=pcs-setup' ) ) );
+		exit;
+	}
+);
+
+/**
+ * The landing page box of the setup screen.
+ */
+function pcs_landing_admin_box() {
+	if ( ! empty( $_GET['pcs_msg'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		echo '<div class="notice notice-info inline"><p>' . esc_html( sanitize_text_field( wp_unslash( $_GET['pcs_msg'] ) ) ) . '</p></div>'; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	}
+	echo '<h2 style="margin-top:28px">' . esc_html__( 'Ad landing pages (Google Ads)', 'paragon' ) . '</h2>';
+	echo '<p style="max-width:760px">' . esc_html__( 'Elementor ad pages are never changed by the import. Use these buttons to switch one to the Paragon version at the same address. The original is kept (private draft copy plus a one-click restore).', 'paragon' ) . '</p>';
+	echo '<table class="widefat striped" style="max-width:760px"><tbody>';
+	foreach ( array_keys( pcs_data( 'landing' ) ) as $slug ) {
+		$page = get_page_by_path( $slug );
+		if ( ! $page ) {
+			$state = __( 'Not created yet (the import creates it)', 'paragon' );
+			$do    = '';
+		} elseif ( get_post_meta( $page->ID, '_pcs_landing_original', true ) ) {
+			$state = __( 'Paragon version (original saved)', 'paragon' );
+			$do    = 'restore';
+		} elseif ( get_post_meta( $page->ID, '_elementor_edit_mode', true ) ) {
+			$state = __( 'Original Elementor page', 'paragon' );
+			$do    = 'swap';
+		} else {
+			$state = __( 'Paragon version', 'paragon' );
+			$do    = '';
+		}
+		echo '<tr><td><a href="' . esc_url( home_url( '/' . $slug . '/' ) ) . '" target="_blank" rel="noopener">/' . esc_html( $slug ) . '/</a></td><td>' . esc_html( $state ) . '</td><td>';
+		if ( $do ) {
+			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" style="margin:0">';
+			wp_nonce_field( 'pcs_landing' );
+			echo '<input type="hidden" name="action" value="pcs_landing"><input type="hidden" name="slug" value="' . esc_attr( $slug ) . '"><input type="hidden" name="do" value="' . esc_attr( $do ) . '">';
+			echo '<button class="button' . ( 'swap' === $do ? ' button-primary' : '' ) . '">' . esc_html( 'swap' === $do ? __( 'Switch to Paragon version', 'paragon' ) : __( 'Restore the original', 'paragon' ) ) . '</button></form>';
+		}
+		echo '</td></tr>';
+	}
+	echo '</tbody></table>';
+}
