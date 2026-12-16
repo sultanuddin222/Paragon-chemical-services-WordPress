@@ -88,6 +88,7 @@ function pcs_setup_page() {
 				<tr><td><?php esc_html_e( 'Rollback (activate the old theme)', 'paragon' ); ?></td><td><?php echo esc_html( sprintf( '%d original pages and posts saved, %d added by the import', count( $pcs_b['posts'] ), count( $pcs_b['created'] ) ) ); ?></td></tr>
 			</tbody>
 		</table>
+		<?php pcs_landing_admin_box(); ?>
 		<form id="pcs-import" style="margin-top:20px;max-width:760px">
 			<p><label><input type="checkbox" name="overwrite" value="1" checked> <?php esc_html_e( 'Overwrite SEO title, meta description, focus keyword and image alt text that already have values (recommended: the old site has placeholder text in its meta descriptions).', 'paragon' ); ?></label></p>
 			<p><label><input type="checkbox" name="content" value="1"> <?php esc_html_e( 'Also replace the body text of service pages that already exist with the new intro text, and switch off old Elementor layouts on the imported pages (tick this on the live site). Pages the importer does not create, such as the ad landing pages, are never touched.', 'paragon' ); ?></label></p>
