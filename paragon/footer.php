@@ -13,7 +13,6 @@ $pcs_svcs            = pcs_services()['services'];
 	<div class="wrap footer-grid">
 		<div class="footer-brand">
 			<div class="footer-logo"><?php pcs_img( 'paragon-chemical-services-logo.png', array( 'alt' => 'Paragon Chemical Services', 'size' => 'medium', 'sizes' => '160px' ) ); ?></div>
-			<span class="footer-h footer-tag"><?php esc_html_e( 'Keeping your building dry and cool', 'paragon' ); ?></span>
 			<p class="footer-about"><?php esc_html_e( 'Paragon Chemical Services protects homes, factories and commercial buildings from leaks and heat. We waterproof roofs, basements, water tanks, bathrooms and walls, apply heat proofing coatings that keep rooms cooler, and repair cracks, joints and leaking roofs, using trusted products such as Durovex and Flexora. Based in Karachi, serving every city in Pakistan.', 'paragon' ); ?></p>
 			<a class="footer-cta" href="<?php echo esc_url( pcs_wa( 'roof waterproofing' ) ); ?>"><?php esc_html_e( 'Get a free inspection on WhatsApp', 'paragon' ); ?> <?php echo pcs_icon( 'arrow', 16 ); // phpcs:ignore ?></a>
 		</div>
