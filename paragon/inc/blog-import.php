@@ -323,6 +323,9 @@ function pcs_blog_import_post( $source, $src, $overwrite ) {
 		)
 	);
 	$existing = $found ? $found[0] : get_page_by_path( $slug, OBJECT, 'post' );
+	if ( $existing ) {
+		pcs_backup_post( $existing->ID ); // A post the main site already had: saved for the rollback.
+	}
 	if ( $existing && ! $overwrite ) {
 		pcs_blog_apply_meta( $existing->ID, pcs_blog_yoast_meta( $source, $src, $slug, $existing->ID ), false );
 		return 'Already copied: ' . $title;
@@ -360,6 +363,9 @@ function pcs_blog_import_post( $source, $src, $overwrite ) {
 		$id         = wp_update_post( wp_slash( $args ), true );
 	} else {
 		$id = wp_insert_post( wp_slash( $args ), true );
+		if ( ! is_wp_error( $id ) ) {
+			pcs_backup_created( $id );
+		}
 	}
 	if ( is_wp_error( $id ) ) {
 		unset( $GLOBALS['pcs_blog_modified'] );

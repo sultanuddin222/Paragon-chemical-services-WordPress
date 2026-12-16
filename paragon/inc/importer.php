@@ -77,13 +77,15 @@ function pcs_setup_page() {
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'Paragon setup', 'paragon' ); ?></h1>
-		<p><?php esc_html_e( 'Creates every page of the new site and fills its SEO fields. Run it once on a fresh install, and again any time to repair missing pages or images. Nothing is deleted.', 'paragon' ); ?></p>
+		<p><?php esc_html_e( 'Creates every page of the new site and fills its SEO fields. Run it once on a fresh install, and again any time to repair missing pages or images. Nothing is deleted. On a site that already has pages (the live site), the original version of every page it changes is saved first: activating the old theme again puts them all back.', 'paragon' ); ?></p>
 		<table class="widefat striped" style="max-width:760px">
 			<tbody>
 				<tr><td><?php esc_html_e( 'Yoast SEO', 'paragon' ); ?></td><td><?php echo $yoast ? '<strong style="color:#0E7A3E">' . esc_html__( 'Active', 'paragon' ) . '</strong>' : '<strong style="color:#b32d2e">' . esc_html__( 'Not active: install and activate it first', 'paragon' ) . '</strong>'; ?></td></tr>
 				<tr><td><?php esc_html_e( 'Images in the Media Library', 'paragon' ); ?></td><td><?php echo esc_html( count( array_intersect_key( $map, $images ) ) . ' / ' . count( $images ) ); ?></td></tr>
 				<tr><td><?php esc_html_e( 'Pages that already exist', 'paragon' ); ?></td><td><?php echo esc_html( $existing . ' / ' . count( $plan ) ); ?></td></tr>
 				<tr><td><?php esc_html_e( 'Ad landing pages', 'paragon' ); ?></td><td><?php echo esc_html( count( array_filter( array_map( 'get_page_by_path', array_keys( pcs_data( 'landing' ) ) ) ) ) . ' / ' . count( pcs_data( 'landing' ) ) ); ?></td></tr>
+				<?php $pcs_b = pcs_backup_get(); ?>
+				<tr><td><?php esc_html_e( 'Rollback (activate the old theme)', 'paragon' ); ?></td><td><?php echo esc_html( sprintf( '%d original pages and posts saved, %d added by the import', count( $pcs_b['posts'] ), count( $pcs_b['created'] ) ) ); ?></td></tr>
 			</tbody>
 		</table>
 		<form id="pcs-import" style="margin-top:20px;max-width:760px">
@@ -171,6 +173,8 @@ add_action(
 		if ( function_exists( 'set_time_limit' ) ) {
 			set_time_limit( 120 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
 		}
+		// Save the reading and permalink settings before any step changes them (rollback).
+		pcs_backup_options();
 		require_once ABSPATH . 'wp-admin/includes/image.php';
 		require_once ABSPATH . 'wp-admin/includes/file.php';
 		require_once ABSPATH . 'wp-admin/includes/media.php';
@@ -306,7 +310,11 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 			'post_parent' => $parent,
 		);
 		if ( $existing && 'page' === $existing->post_type ) {
+			pcs_backup_post( $existing->ID ); // Original values, for the rollback.
 			$args['ID'] = $existing->ID;
+			// Set here, not only as meta below: WordPress refuses to save a page whose old template
+			// (for example an Elementor one while Elementor is off) the current theme does not know.
+			$args['page_template'] = $template ? $template : 'default';
 			if ( $body && ( $content || '' === trim( $existing->post_content ) ) ) {
 				$args['post_content'] = $body;
 			}
@@ -325,6 +333,9 @@ function pcs_import_pages( $offset, $overwrite, $content ) {
 			$args['post_content'] = $body;
 			$id                   = wp_insert_post( $args, true );
 			$action               = 'Created';
+			if ( ! is_wp_error( $id ) ) {
+				pcs_backup_created( $id );
+			}
 		}
 		if ( is_wp_error( $id ) ) {
 			$log[] = 'Could not save ' . $path . ': ' . $id->get_error_message();
@@ -366,6 +377,7 @@ function pcs_import_finish() {
 	}
 	$hello = get_page_by_path( 'hello-world', OBJECT, 'post' );
 	if ( $hello && 'publish' === $hello->post_status && $hello->post_date === $hello->post_modified ) {
+		pcs_backup_post( $hello->ID );
 		wp_trash_post( $hello->ID );
 		$log[] = 'Moved the sample "Hello world!" post to the trash.';
 	}

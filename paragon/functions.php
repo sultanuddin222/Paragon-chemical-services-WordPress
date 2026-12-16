@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PCS_VERSION', '1.0.2' );
+define( 'PCS_VERSION', '1.1.0' );
 define( 'PCS_DIR', get_template_directory() );
 define( 'PCS_URI', get_template_directory_uri() );
 
@@ -17,6 +17,7 @@ require PCS_DIR . '/inc/customizer.php';
 require PCS_DIR . '/inc/seo.php';
 require PCS_DIR . '/inc/schema.php';
 require PCS_DIR . '/inc/landing.php';
+require PCS_DIR . '/inc/live-safety.php';
 require PCS_DIR . '/inc/importer.php';
 require PCS_DIR . '/inc/redirects.php';
 require PCS_DIR . '/inc/blog.php';

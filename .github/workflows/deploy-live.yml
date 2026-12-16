@@ -1,0 +1,71 @@
+# Uploads the Paragon theme to the LIVE site (paragonchemicalservices.pk), by hand only.
+#
+# - Never runs on its own: start it from Actions > "Deploy theme to LIVE site" > Run workflow,
+#   type DEPLOY-LIVE, then approve it (the "production" environment asks for a reviewer).
+# - Only from the main branch.
+# - Uploads the theme files only. It does not activate the theme: the live site keeps its
+#   current theme until someone activates Paragon in Appearance > Themes.
+# - The FTP account must be rooted at the live WordPress folder (public_html), so the target is
+#   wp-content/themes/paragon/. Only that folder is written; files elsewhere, such as the /dev
+#   site in public_html/dev, the /blogs/ site and the old theme, are never touched.
+# - Credentials come only from the "production" environment secrets: LIVE_FTP_SERVER,
+#   LIVE_FTP_PORT, LIVE_FTP_USERNAME, LIVE_FTP_PASSWORD (separate from the /dev FTP_* secrets).
+name: Deploy theme to LIVE site
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DEPLOY-LIVE to upload the theme to the live site'
+        required: true
+        default: ''
+
+concurrency:
+  group: deploy-live
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Check the request
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+          REF: ${{ github.ref }}
+          LIVE_USER: ${{ secrets.LIVE_FTP_USERNAME }}
+          DEV_USER: ${{ secrets.FTP_USERNAME }}
+        run: |
+          if [ "$CONFIRM" != "DEPLOY-LIVE" ]; then echo "::error::Type DEPLOY-LIVE in the confirm box to deploy."; exit 1; fi
+          if [ "$REF" != "refs/heads/main" ]; then echo "::error::Live deploys run from the main branch only."; exit 1; fi
+          if [ -z "$LIVE_USER" ]; then echo "::error::The LIVE_FTP_* secrets are missing from the production environment."; exit 1; fi
+          if [ "$LIVE_USER" = "$DEV_USER" ]; then echo "::error::LIVE_FTP_USERNAME is the /dev FTP account. Use a separate account rooted at public_html."; exit 1; fi
+
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Check PHP syntax
+        run: |
+          find paragon -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Check data files are valid JSON
+        run: |
+          for f in paragon/data/*.json; do python3 -m json.tool "$f" > /dev/null; done
+
+      - name: Upload theme over FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.LIVE_FTP_SERVER }}
+          port: ${{ secrets.LIVE_FTP_PORT }}
+          username: ${{ secrets.LIVE_FTP_USERNAME }}
+          password: ${{ secrets.LIVE_FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./paragon/
+          server-dir: wp-content/themes/paragon/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
