@@ -26,10 +26,9 @@ Custom WordPress theme for paragonchemicalservices.pk, built from the approved "
 
 ## Deploy to the live site
 
-0. Yoast SEO must be active before Paragon setup (Appearance > Paragon setup) can run; check contact details under Appearance > Customize > Paragon contact details.
-1. **One-time setup.** In cPanel, create a separate FTP account whose directory is the live WordPress folder (`public_html`). In GitHub: Settings > Environments > New environment `production`, tick **Required reviewers** and add yourself, set **Deployment branches** to `main`, then add the environment secrets `LIVE_FTP_SERVER`, `LIVE_FTP_PORT` (21), `LIVE_FTP_USERNAME`, `LIVE_FTP_PASSWORD`.
-2. **Deploy.** Actions > **Deploy theme to LIVE site** > Run workflow, type `DEPLOY-LIVE`, then click **Review deployments > Approve**. It checks PHP and JSON, then uploads `paragon/` to `wp-content/themes/paragon/` and nothing else. It refuses to run from another branch, without the confirm word, or with the /dev FTP account.
-3. Uploading does not switch the theme. The site changes only when Paragon is activated in Appearance > Themes.
+Every merge to `main` that changes `paragon/` uploads the theme to the live site automatically (`.github/workflows/deploy-live.yml`). It can also be started by hand from Actions > **Deploy theme to LIVE site** > Run workflow (type `DEPLOY-LIVE`). It checks PHP and JSON, then uploads `paragon/` to `wp-content/themes/paragon/` and nothing else, and it never switches the active theme.
+
+Setup (done): a cPanel FTP account rooted at `public_html`, and the `production` environment secrets `LIVE_FTP_SERVER`, `LIVE_FTP_PORT` (21), `LIVE_FTP_USERNAME`, `LIVE_FTP_PASSWORD`. The manual approval step was removed on 16 Dec 2026; to bring it back, tick **Required reviewers** on the `production` environment.
 
 ### Rollback
 
