@@ -89,3 +89,23 @@ add_filter(
 		return '...';
 	}
 );
+
+/**
+ * Favicons from the Paragon logo mark. Skipped when a Site Icon is set in
+ * Appearance > Customize > Site Identity, so an icon chosen there wins.
+ */
+function pcs_favicons() {
+	if ( has_site_icon() ) {
+		return;
+	}
+	$base = PCS_URI . '/assets/icons/';
+	printf( '<link rel="icon" href="%s" sizes="any">' . "\n", esc_url( $base . 'favicon.ico' ) );
+	printf( '<link rel="icon" type="image/png" sizes="32x32" href="%s">' . "\n", esc_url( $base . 'favicon-32.png' ) );
+	printf( '<link rel="icon" type="image/png" sizes="16x16" href="%s">' . "\n", esc_url( $base . 'favicon-16.png' ) );
+	printf( '<link rel="icon" type="image/png" sizes="192x192" href="%s">' . "\n", esc_url( $base . 'icon-192.png' ) );
+	printf( '<link rel="apple-touch-icon" sizes="180x180" href="%s">' . "\n", esc_url( $base . 'apple-touch-icon.png' ) );
+	printf( '<link rel="manifest" href="%s">' . "\n", esc_url( $base . 'site.webmanifest' ) );
+}
+add_action( 'wp_head', 'pcs_favicons', 5 );
+add_action( 'admin_head', 'pcs_favicons' );
+add_action( 'login_head', 'pcs_favicons' );

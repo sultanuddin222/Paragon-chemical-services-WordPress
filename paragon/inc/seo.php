@@ -74,7 +74,12 @@ function pcs_seo_record( $post_id ) {
 	if ( (int) get_option( 'page_on_front' ) === (int) $post_id ) {
 		$path = '/';
 	}
-	return isset( $seo[ $path ] ) ? $seo[ $path ] : null;
+	if ( isset( $seo[ $path ] ) ) {
+		return $seo[ $path ];
+	}
+	$landing = pcs_data( 'landing' );
+	$slug    = trim( $path, '/' );
+	return isset( $landing[ $slug ] ) ? $landing[ $slug ]['seo'] : null;
 }
 
 /**

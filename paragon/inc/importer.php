@@ -7,8 +7,10 @@
  * 2. Pages: creates or updates the 80 pages (home, 9 main pages, 70 service pages) with
  *    their templates, parents, featured images and Yoast SEO title, meta description and
  *    focus keyword from data/seo.json.
- * 3. Blog (optional): copies the posts of the old blog at /blogs/ (see inc/blog-import.php).
- * 4. Finish: sets the static front page and posts page, and pretty permalinks if none are set.
+ * 3. Ad landing pages: copies their photos from the old site and creates the two
+ *    landing pages where missing (an existing Elementor page is left alone).
+ * 4. Blog (optional): copies the posts of the old blog at /blogs/ (see inc/blog-import.php).
+ * 5. Finish: sets the static front page and posts page, and pretty permalinks if none are set.
  *
  * Locked until Yoast SEO is active. Safe to run again: it finds existing images and pages
  * instead of duplicating them.
@@ -81,6 +83,7 @@ function pcs_setup_page() {
 				<tr><td><?php esc_html_e( 'Yoast SEO', 'paragon' ); ?></td><td><?php echo $yoast ? '<strong style="color:#0E7A3E">' . esc_html__( 'Active', 'paragon' ) . '</strong>' : '<strong style="color:#b32d2e">' . esc_html__( 'Not active: install and activate it first', 'paragon' ) . '</strong>'; ?></td></tr>
 				<tr><td><?php esc_html_e( 'Images in the Media Library', 'paragon' ); ?></td><td><?php echo esc_html( count( array_intersect_key( $map, $images ) ) . ' / ' . count( $images ) ); ?></td></tr>
 				<tr><td><?php esc_html_e( 'Pages that already exist', 'paragon' ); ?></td><td><?php echo esc_html( $existing . ' / ' . count( $plan ) ); ?></td></tr>
+				<tr><td><?php esc_html_e( 'Ad landing pages', 'paragon' ); ?></td><td><?php echo esc_html( count( array_filter( array_map( 'get_page_by_path', array_keys( pcs_data( 'landing' ) ) ) ) ) . ' / ' . count( pcs_data( 'landing' ) ) ); ?></td></tr>
 			</tbody>
 		</table>
 		<form id="pcs-import" style="margin-top:20px;max-width:760px">
@@ -99,7 +102,7 @@ function pcs_setup_page() {
 	(function () {
 		const form = document.getElementById('pcs-import');
 		const nonce = <?php echo wp_json_encode( wp_create_nonce( 'pcs_import' ) ); ?>;
-		const totals = { images: <?php echo (int) count( $images ); ?>, pages: <?php echo (int) count( $plan ); ?> };
+		const totals = { images: <?php echo (int) count( $images ); ?>, pages: <?php echo (int) count( $plan ); ?>, landing: <?php echo (int) ( count( pcs_landing_images() ) + count( pcs_data( 'landing' ) ) ); ?> };
 		const bar = document.getElementById('pcs-bar'), status = document.getElementById('pcs-status'), log = document.getElementById('pcs-log');
 		const say = (t) => { const li = document.createElement('li'); li.textContent = t; log.appendChild(li); log.scrollTop = log.scrollHeight; };
 		form.addEventListener('submit', async (e) => {
@@ -107,10 +110,10 @@ function pcs_setup_page() {
 			form.querySelector('button').disabled = true;
 			document.getElementById('pcs-progress').style.display = 'block';
 			const fd0 = new FormData(form);
-			let all = totals.images + totals.pages;
+			let all = totals.images + totals.pages + totals.landing;
 			let done = 0;
 			const blog = !!fd0.get('blog');
-			const steps = blog ? ['images', 'pages', 'blogprep', 'blogposts', 'finish'] : ['images', 'pages', 'finish'];
+			const steps = ['images', 'pages', 'landing_images', 'landing_pages'].concat(blog ? ['blogprep', 'blogposts'] : [], ['finish']);
 			for (const step of steps) {
 				let offset = 0;
 				while (true) {
@@ -176,6 +179,10 @@ add_action(
 			wp_send_json_success( pcs_import_images( $offset, $overwrite ) );
 		} elseif ( 'pages' === $step ) {
 			wp_send_json_success( pcs_import_pages( $offset, $overwrite, $content ) );
+		} elseif ( 'landing_images' === $step ) {
+			wp_send_json_success( pcs_import_landing_images( $offset ) );
+		} elseif ( 'landing_pages' === $step ) {
+			wp_send_json_success( pcs_import_landing_pages( $overwrite ) );
 		} elseif ( 'blogprep' === $step ) {
 			wp_send_json_success( pcs_blog_import_prepare( pcs_blog_source_from_request() ) );
 		} elseif ( 'blogposts' === $step ) {
