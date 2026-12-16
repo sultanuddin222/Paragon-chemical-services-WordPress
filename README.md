@@ -1,9 +1,8 @@
 # Paragon Chemical Services WordPress theme
 
-Custom WordPress theme for paragonchemicalservices.pk, built from the approved "website redesign" canvas.
+Custom WordPress theme for paragonchemicalservices.pk, built from the approved "website redesign" canvas. The /dev test site was removed on 16 Dec 2026; the theme is deployed to the live site only.
 
 - `paragon/` is the theme folder (it goes to `wp-content/themes/paragon/`).
-- `.github/workflows/deploy-dev.yml` uploads it to the **/dev** site over FTPS on every merge to `main`. It never touches the live site.
 - `.github/workflows/deploy-live.yml` uploads it to the **live** site, only when started by hand and approved (see "Deploy to the live site").
 
 ## What is in the theme
@@ -25,17 +24,9 @@ Custom WordPress theme for paragonchemicalservices.pk, built from the approved "
 - Images: the importer adds every theme photo to the Media Library with alt text and a title. Any new upload gets alt text and a title from its file name.
 - Ad landing pages: `/roof-waterproofing-landing-page/` and `/roof-waterproofing-landing-page-2/` use the "Ad landing page" template (no site menu, call and WhatsApp buttons). Their text is in `paragon/data/landing.json`. The importer copies their photos from the old site into the Media Library and creates the two pages where missing; an existing Elementor page with the same slug is never touched. Ad tracking code goes in Appearance > Customize > Paragon ad landing pages.
 
-## Set up the /dev site
-
-1. **Add the repository secrets** (GitHub: Settings > Secrets and variables > Actions > New repository secret):
-   `FTP_SERVER`, `FTP_PORT` (21), `FTP_USERNAME`, `FTP_PASSWORD`. Never put these in a file.
-2. **Deploy**: merge to `main`, or run "Deploy theme to /dev" from the Actions tab. It checks PHP syntax, then uploads `paragon/` to `wp-content/themes/paragon/` relative to the FTP account, which must be rooted at public_html/dev.
-3. In the /dev WordPress admin: install and activate **Yoast SEO**, then activate the **Paragon** theme (Appearance > Themes).
-4. Go to **Appearance > Paragon setup** and click **Run the import**. It runs in small batches and is safe to run again: it creates or updates the 80 pages, imports the photos, fills Yoast fields, copies the posts of the old blog (see "Blog" below), sets Home as the front page and Blogs (/blogs/) as the posts page, and sets pretty permalinks if none are set.
-5. Check contact details under **Appearance > Customize > Paragon contact details** (WhatsApp number, phones, email, address, Facebook, map).
-
 ## Deploy to the live site
 
+0. Yoast SEO must be active before Paragon setup (Appearance > Paragon setup) can run; check contact details under Appearance > Customize > Paragon contact details.
 1. **One-time setup.** In cPanel, create a separate FTP account whose directory is the live WordPress folder (`public_html`). In GitHub: Settings > Environments > New environment `production`, tick **Required reviewers** and add yourself, set **Deployment branches** to `main`, then add the environment secrets `LIVE_FTP_SERVER`, `LIVE_FTP_PORT` (21), `LIVE_FTP_USERNAME`, `LIVE_FTP_PASSWORD`.
 2. **Deploy.** Actions > **Deploy theme to LIVE site** > Run workflow, type `DEPLOY-LIVE`, then click **Review deployments > Approve**. It checks PHP and JSON, then uploads `paragon/` to `wp-content/themes/paragon/` and nothing else. It refuses to run from another branch, without the confirm word, or with the /dev FTP account.
 3. Uploading does not switch the theme. The site changes only when Paragon is activated in Appearance > Themes.
