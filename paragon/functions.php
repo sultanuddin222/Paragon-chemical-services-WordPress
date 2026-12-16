@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PCS_VERSION', '1.2.2' );
+define( 'PCS_VERSION', '1.2.3' );
 define( 'PCS_DIR', get_template_directory() );
 define( 'PCS_URI', get_template_directory_uri() );
 
